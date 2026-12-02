@@ -6,7 +6,7 @@
   </a>
 </p>
 
-> logo designed by [SAWARATSUKI](https://github.com/SAWARATSUKI/KawaiiLogos) ⭐ 6,862 | 🐛 157 | 📅 2026-05-06
+> logo designed by [SAWARATSUKI](https://github.com/SAWARATSUKI/KawaiiLogos) ⭐ 6,863 | 🐛 157 | 📅 2026-05-06
 
 This is the Awesome list of the Angular framework, and it contains intriguing libraries in the Angular ecosystem for all developers. Something missing? [PRs welcomed!](https://github.com/PatrickJS/awesome-angular/edit/gh-pages/README.md)
 
@@ -141,7 +141,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Official Resources
 
-* [GitHub Repo](https://github.com/angular/angular) ⭐ 101,642 | 🐛 987 | 🌐 TypeScript | 📅 2026-12-01
+* [GitHub Repo](https://github.com/angular/angular) ⭐ 101,700 | 🐛 986 | 🌐 TypeScript | 📅 2026-12-02
 * [Site](https://angular.dev)
 * [Blog](https://blog.angular.dev/)
 * [Getting Started Tutorial](https://angular.dev/tutorials/learn-angular)
@@ -149,15 +149,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Builders
 
-* [angular-rspack](https://github.com/nrwl/nx/tree/HEAD/packages/angular-rspack) ⭐ 29,498 | 🐛 403 | 🌐 TypeScript | 📅 2026-12-01 - [Rspack](https://github.com/web-infra-dev/rspack) ⭐ 13,008 | 🐛 249 | 🌐 Rust | 📅 2026-12-01 plugin and tooling for Angular applications.
-* [ng-packagr](https://github.com/ng-packagr/ng-packagr) ⭐ 1,855 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-30 - Compile and package Angular libraries in Angular Package Format (APF).
+* [angular-rspack](https://github.com/nrwl/nx/tree/HEAD/packages/angular-rspack) ⭐ 29,505 | 🐛 401 | 🌐 TypeScript | 📅 2026-12-02 - [Rspack](https://github.com/web-infra-dev/rspack) ⭐ 13,013 | 🐛 265 | 🌐 Rust | 📅 2026-12-02 plugin and tooling for Angular applications.
+* [ng-packagr](https://github.com/ng-packagr/ng-packagr) ⭐ 1,854 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-02 - Compile and package Angular libraries in Angular Package Format (APF).
 * [ngx-build-plus](https://github.com/manfredsteyer/ngx-build-plus) ⭐ 1,199 | 🐛 214 | 🌐 TypeScript | 📅 2025-10-07 - Extend the Angular CLI's default build behavior without ejecting, e. g. for Angular Elements.
-* [Angular Builders](https://github.com/just-jeb/angular-builders) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - This repo consolidates all the community builders (ES Build, Webpack, Jest, Bazel, and Timestamp) for the Angular build facade.
-* [Jest Builder](https://github.com/just-jeb/angular-builders/tree/master/packages/jest) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29
-* [Custom Webpack](https://github.com/just-jeb/angular-builders/tree/master/packages/custom-webpack) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29
-* [Custom esbuild](https://github.com/just-jeb/angular-builders/tree/master/packages/custom-esbuild) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29
-* [Bazel](https://github.com/just-jeb/angular-builders/tree/master/packages/bazel) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - Provides an Angular CLI Builder, which can execute Bazel when triggered by ng build, ng test, etc.
-* [Timestamp](https://github.com/just-jeb/angular-builders/tree/master/packages/timestamp) ⭐ 1,166 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-29 - This is explained in this [article](https://medium.com/angular-in-depth/angular-cli-under-the-hood-builders-demystified-v2-e73ee0f2d811).
+* [Angular Builders](https://github.com/just-jeb/angular-builders) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - This repo consolidates all the community builders (ES Build, Webpack, Jest, Bazel, and Timestamp) for the Angular build facade.
+* [Jest Builder](https://github.com/just-jeb/angular-builders/tree/master/packages/jest) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02
+* [Custom Webpack](https://github.com/just-jeb/angular-builders/tree/master/packages/custom-webpack) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02
+* [Custom esbuild](https://github.com/just-jeb/angular-builders/tree/master/packages/custom-esbuild) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02
+* [Bazel](https://github.com/just-jeb/angular-builders/tree/master/packages/bazel) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - Provides an Angular CLI Builder, which can execute Bazel when triggered by ng build, ng test, etc.
+* [Timestamp](https://github.com/just-jeb/angular-builders/tree/master/packages/timestamp) ⭐ 1,166 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - This is explained in this [article](https://medium.com/angular-in-depth/angular-cli-under-the-hood-builders-demystified-v2-e73ee0f2d811).
 * [dotenv-run](https://github.com/chihab/dotenv-run) ⭐ 313 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-12 - Seamlessly load environment variables. Supports cli, esbuild, Rollup, Vite, Webpack, Angular, ESM and Monorepos.
 * [ngx-electronify](https://github.com/bampakoa/ngx-electron/tree/master/packages/builder) ⭐ 123 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-12 - Angular CLI builder that runs your application in the desktop using Electron.
 * [angular-static-assets-hash](https://github.com/sitelint/angular-static-assets-hash) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-17 - Create a list of Angular static assets and a hash for each file.
@@ -168,16 +168,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### CLI Tools
 
-* [Official GitHub repository](https://github.com/angular/angular-cli) ⭐ 27,024 | 🐛 234 | 🌐 TypeScript | 📅 2026-11-30
-* [Better-Fullstack](https://github.com/Marve10s/Better-Fullstack) ⭐ 830 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Scaffold production-ready fullstack apps in seconds. Pick your stack from 425 options — the CLI wires everything together.
-* [Firebase App Hosting adapters](https://github.com/firebase/apphosting-adapters) ⭐ 488 | 🐛 268 | 🌐 TypeScript | 📅 2026-11-26 - Experimental addon to the [Firebase CLI](https://github.com/firebase/firebase-tools/) ⭐ 4,496 | 🐛 1,120 | 🌐 TypeScript | 📅 2026-12-01 to add web framework support.
+* [Official GitHub repository](https://github.com/angular/angular-cli) ⭐ 27,026 | 🐛 225 | 🌐 TypeScript | 📅 2026-12-02
+* [Better-Fullstack](https://github.com/Marve10s/Better-Fullstack) ⭐ 832 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Scaffold production-ready fullstack apps in seconds. Pick your stack from 425 options — the CLI wires everything together.
+* [Firebase App Hosting adapters](https://github.com/firebase/apphosting-adapters) ⭐ 488 | 🐛 268 | 🌐 TypeScript | 📅 2026-12-01 - Experimental addon to the [Firebase CLI](https://github.com/firebase/firebase-tools/) ⭐ 4,498 | 🐛 1,127 | 🌐 TypeScript | 📅 2026-12-02 to add web framework support.
 * [angular-cli-diff](https://github.com/cexbrayat/angular-cli-diff) ⭐ 342 | 🐛 0 | 🌐 Shell | 📅 2026-11-23 - Easily upgrade your Angular CLI applications from one version to another 🚀.
 * [ng-chrome-extension](https://github.com/larscom/ng-chrome-extension) ⭐ 190 | 🐛 6 | 🌐 JavaScript | 📅 2026-05-07 - Easily create Angular Chrome Extensions (manifest v3).
-* [svger-cli](https://github.com/faezemohades/svger-cli) ⭐ 26 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - A lightweight CLI that transforms SVGs into optimized Angular components with zero dependencies.
-* [tailwind-init-cli](https://github.com/ImLeoNova/tailwind-init-cli) ⭐ 19 | 🐛 0 | 🌐 JavaScript | 📅 2025-10-01 - A one-command setup tool for Tailwind CSS in Angular, React, or Next.js projects!
+* [svger-cli](https://github.com/faezemohades/svger-cli) ⭐ 26 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - A lightweight CLI that transforms SVGs into optimized Angular components with zero dependencies.
 * [angular-cli-helper](https://github.com/bibangjoseph/ng-cli-helper) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-24 - A CLI tool that can initialize a full project structure with a built-in API service, authentication system, and HTTP interceptor.
 * [angular-cli-ssr-diff](https://github.com/cexbrayat/angular-cli-ssr-diff) ⭐ 5 | 🐛 0 | 🌐 Shell | 📅 2026-11-23 - Easily upgrade your Angular CLI SSR applications from one version to another 🚀.
-* [Qodalis Web CLI](https://github.com/qodalis-solutions/web-cli) ⭐ 4 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30 - A flexible CLI tool designed to streamline workflows, automate tasks, and provide customizable utilities for developers.
+* [Qodalis Web CLI](https://github.com/qodalis-solutions/web-cli) ⭐ 4 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-01 - A flexible CLI tool designed to streamline workflows, automate tasks, and provide customizable utilities for developers.
 * [fanstack](https://github.com/PrestomediaLLC/fanstack) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-02 - A lightweight CLI and architecture that automatically watches your Firebase functions and generates a strictly typed Angular service.
 * [@MohamedBouattour/angular-clean-architecture](https://github.com/MohamedBouattour/angular-clean-architecture) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-20 - A CLI tool that generates Clean Architecture–based, production‑ready Angular features with clear, maintainable layers.
 * [i18n-fixer](https://github.com/zfurkandurum/i18n-fixer) ⭐ 2 | 🐛 3 | 🌐 Go | 📅 2026-07-21 - Framework-agnostic CLI tool that finds hardcoded strings, missing i18n keys, and unused translations.
@@ -209,12 +208,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Desktop Applications
 
-* [electron](https://github.com/electron/electron) ⭐ 124,225 | 🐛 820 | 🌐 C++ | 📅 2026-12-01 - Build cross-platform desktop apps with JavaScript, HTML, and CSS.
-* [nw.js](https://github.com/nwjs/nw.js) ⭐ 41,137 | 🐛 914 | 🌐 JavaScript | 📅 2026-11-28 - Chromium + Node.js runtime for native apps using HTML, JavaScript, and direct Node integration.
-* [wails](https://github.com/wailsapp/wails) ⭐ 37,233 | 🐛 428 | 🌐 Go | 📅 2026-11-30 - Build desktop applications using Go & web technologies, including [Angular](https://wails.io/docs/guides/angular/).
-* [neutralinojs](https://github.com/neutralinojs/neutralinojs) ⭐ 8,700 | 🐛 144 | 🌐 C | 📅 2026-12-01 - A lightweight, portable framework for building cross‑platform desktop apps with JavaScript, HTML, and CSS, running on Linux, macOS, Windows, Web, and Chrome.
-* [angular-electron](https://github.com/belnadris/angular-electron) ⭐ 5,705 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-07 - Ultra-fast bootstrapping with Angular and Electron.
-* [create-tauri-app](https://github.com/tauri-apps/create-tauri-app) ⭐ 1,658 | 🐛 28 | 🌐 Rust | 📅 2026-11-30 - Rapidly scaffold out a new Tauri app project.
+* [electron](https://github.com/electron/electron) ⭐ 124,268 | 🐛 820 | 🌐 C++ | 📅 2026-12-02 - Build cross-platform desktop apps with JavaScript, HTML, and CSS.
+* [nw.js](https://github.com/nwjs/nw.js) ⭐ 41,138 | 🐛 914 | 🌐 JavaScript | 📅 2026-11-28 - Chromium + Node.js runtime for native apps using HTML, JavaScript, and direct Node integration.
+* [wails](https://github.com/wailsapp/wails) ⭐ 37,253 | 🐛 434 | 🌐 Go | 📅 2026-12-02 - Build desktop applications using Go & web technologies, including [Angular](https://wails.io/docs/guides/angular/).
+* [neutralinojs](https://github.com/neutralinojs/neutralinojs) ⭐ 8,703 | 🐛 144 | 🌐 C | 📅 2026-12-02 - A lightweight, portable framework for building cross‑platform desktop apps with JavaScript, HTML, and CSS, running on Linux, macOS, Windows, Web, and Chrome.
+* [angular-electron](https://github.com/belnadris/angular-electron) ⭐ 5,706 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-07 - Ultra-fast bootstrapping with Angular and Electron.
+* [create-tauri-app](https://github.com/tauri-apps/create-tauri-app) ⭐ 1,658 | 🐛 30 | 🌐 Rust | 📅 2026-12-02 - Rapidly scaffold out a new Tauri app project.
 * [angular-tauri](https://github.com/belnadris/angular-tauri) ⭐ 217 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-07 - Ultra-fast bootstrapping with Angular and Tauri.
 * [nw-angular-example](https://github.com/nwutils/nw-angular-example) ⭐ 33 | 🐛 18 | 🌐 HTML | 📅 2026-09-01 - An example of integrating Angular with NW\.js.
 * [tauri](https://v2.tauri.app/) - Create small, fast, secure, cross-platform applications.
@@ -222,13 +221,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Mobile Applications
 
-* [Official Ionic GitHub repository](https://github.com/ionic-team/ionic-framework) ⭐ 52,782 | 🐛 461 | 🌐 TypeScript | 📅 2026-12-01
-* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,183 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30 - The official cross-platform native runtime that powers modern Ionic applications.
-* [awesome-cordova-plugins](https://github.com/danielsogl/awesome-cordova-plugins) ⭐ 2,450 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Native features for mobile apps built with Cordova/PhoneGap and open web technologies. Complete with TypeScript support.
-* [ng-native](https://github.com/ng-native/ng-native) ⭐ 656 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-30 - Angular apps rendered as real native iOS and Android views.
-* [symbiote-native](https://github.com/OneEyed1366/symbiote-native) ⭐ 77 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - A stable native runtime utilizing React Native's core engine to drive real iOS/Android stacks directly from Angular.
+* [Official Ionic GitHub repository](https://github.com/ionic-team/ionic-framework) ⭐ 52,785 | 🐛 455 | 🌐 TypeScript | 📅 2026-12-02
+* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,194 | 🐛 151 | 🌐 TypeScript | 📅 2026-11-30 - The official cross-platform native runtime that powers modern Ionic applications.
+* [awesome-cordova-plugins](https://github.com/danielsogl/awesome-cordova-plugins) ⭐ 2,450 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02 - Native features for mobile apps built with Cordova/PhoneGap and open web technologies. Complete with TypeScript support.
+* [ng-native](https://github.com/coralogix/ng-native) ⭐ 665 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-02 - Angular apps rendered as real native iOS and Android views.
+* [symbiote-native](https://github.com/OneEyed1366/symbiote-native) ⭐ 78 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - A stable native runtime utilizing React Native's core engine to drive real iOS/Android stacks directly from Angular.
 * [ionic-header-parallax](https://github.com/RaschidJFR/ionic-header-parallax) ⭐ 38 | 🐛 5 | 🌐 TypeScript | 📅 2026-01-16 - This directive enables a parallax effect on `ion-header` elements to display a cover photo while on top of the page and transition to the normal toolbar when scrolling down.
-* [AngularLynx](https://github.com/Blotch-Smart-Frames/AngularLynx) ⭐ 22 | 🐛 63 | 🌐 TypeScript | 📅 2026-12-01 - Renders Angular components to native iOS, Android, and Web UI via the [Lynx](https://lynxjs.org/) runtime by ByteDance.
+* [AngularLynx](https://github.com/Blotch-Smart-Frames/AngularLynx) ⭐ 22 | 🐛 54 | 🌐 TypeScript | 📅 2026-12-02 - Renders Angular components to native iOS, Android, and Web UI via the [Lynx](https://lynxjs.org/) runtime by ByteDance.
 * [ionic-angular-library](https://github.com/rdlabo-dev/ionic-angular-library) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - A collection of components and services that are useful for developing Ionic Angular applications.
 * [ionic-angular-collect-icons](https://github.com/rdlabo-dev/ionic-angular-collect-icons) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 - Library to group ionIcons and auto‑generate export files, simplifying addIcons() management in small projects.
 * [IDEA-Ionic8-extra](https://github.com/iter-idea/IDEA-Ionic8-extra) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - [IDEA's](https://www.iter-idea.com/) extra components and services built on Ionic 8, and distributed with different NPM packages.
@@ -244,8 +243,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Updating Angular
 
-* [ng-morph](https://github.com/taiga-family/ng-morph) ⭐ 158 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Code mutations in your project or schematics were never easier than now.
-* [ng-checkup](https://github.com/stefankuburovic/ng-checkup) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A one-minute modernization report for any Angular codebase.
+* [ng-morph](https://github.com/taiga-family/ng-morph) ⭐ 158 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02 - Code mutations in your project or schematics were never easier than now.
+* [ng-checkup](https://github.com/stefankuburovic/ng-checkup) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A one-minute modernization report for any Angular codebase.
 * [@fast-facts/ng-update](https://github.com/fast-facts/ng-update) ⭐ 3 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-27 - A GitHub Action that keeps your Angular CLI-based projects up-to-date via automated PRs based on `ng update`.
 * [migration-planificator](https://github.com/silvestv/migration-planificator-documentation) ⭐ 3 | 🐛 0 | 📅 2026-02-20 - Plan Angular migrations with precision AST analysis, calculate workload estimates, and generate interactive HTML dashboards.
 * [npx-app-updater](https://github.com/DSI-HUG/ngx-app-updater) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-24 - Alerts users to available updates when a new version is deployed.
@@ -262,10 +261,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Community
 
-* [Made with Angular](https://github.com/madewithangular/madewithangular.github.io) ⭐ 101 | 🐛 0 | 🌐 HTML | 📅 2026-11-04 - A showcase of web apps built with Angular.
+* [Made with Angular](https://github.com/madewithangular/madewithangular.github.io) ⭐ 101 | 🐛 5 | 🌐 HTML | 📅 2026-12-02 - A showcase of web apps built with Angular.
 * [angular-logos](https://github.com/maartentibau/angular-logos) ⭐ 77 | 🐛 8 | 📅 2024-06-11 - This repository collects all Angular badges and logos.
 * [Angular Hub](https://github.com/geromegrignon/angular-hub) ⭐ 60 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-28 - Curated list of Angular events and communities.
-* [Angularians](https://github.com/Angularians/angularians) ⭐ 43 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - The ultimate leaderboard for everyone who has contributed to Angular.
+* [Angularians](https://github.com/Angularians/angularians) ⭐ 43 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-02 - The ultimate leaderboard for everyone who has contributed to Angular.
 * [Angular Popularity Analysis](https://github.com/ProjectBay/angular-popularity-analysis) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-06-24 - An AI-era normalized statistical analysis of Angular’s popularity.
 * [Angular Discord Channel](https://discord.com/invite/angular)
 * [Angular Stack Overflow](https://stackoverflow.com/questions/tagged/angular)
@@ -380,7 +379,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Exercises
 
-* [angular-fundamental-lessons](https://github.com/MarkTechson/angular-fundamentals-lessons) ⭐ 124 | 🐛 4 | 🌐 TypeScript | 📅 2023-12-11
 * [Angular Challenges](https://angular-challenges.vercel.app/) - A repository of 60+ Angular, Nx, RxJS, NgRx, and TypeScript challenges designed to sharpen real-world skills.
 * [Codelabs](https://codelabs.developers.google.com/?text=angular) - Google Developers Codelabs offer guided, hands-on tutorials to build apps or add new features.
 * [rxjs-fruits](https://www.rxjs-fruits.com/) - Interactive lessons covering a range of operators in RxJS.
@@ -439,11 +437,11 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Feature Flags
 
 * [ngx-feature-toggle](https://github.com/willmendesneto/ngx-feature-toggle) ⭐ 99 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-15 - Simplify managing feature toggles with this Angular directive.
-* [ngx-feature-proxy](https://github.com/zenkiet/ngx-feature-proxy) ⭐ 33 | 🐛 6 | 🌐 SCSS | 📅 2026-11-30 - Angular feature flag library with Unleash; reactive and type-safe flag management with minimal setup.
+* [ngx-feature-proxy](https://github.com/zenkiet/ngx-feature-proxy) ⭐ 33 | 🐛 6 | 🌐 SCSS | 📅 2026-12-02 - Angular feature flag library with Unleash; reactive and type-safe flag management with minimal setup.
 * [flagrm](https://github.com/dino-cosic/flagrm) ⭐ 7 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27 - Safely remove feature flags with your AI coding agent.
-* [Toggly](https://github.com/ops-ai/Toggly.FeatureManagement) ⭐ 5 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Angular SDK for [Toggly](https://toggly.io/) feature flags.
+* [Toggly](https://github.com/ops-ai/Toggly.FeatureManagement) ⭐ 5 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - Angular SDK for [Toggly](https://toggly.io/) feature flags.
 * [@rollgate/sdk-angular](https://github.com/rollgate/sdks/tree/main/packages/sdk-angular) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-04 - Angular SDK for [Rollgate](https://rollgate.io), a feature‑flag platform with scheduled releases and gradual rollouts.
-* [@configcat/sdk](https://github.com/configcat/js-unified-sdk) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - ConfigCat SDK for JavaScript provides easy integration for your application to [ConfigCat](https://configcat.com/).
+* [@configcat/sdk](https://github.com/configcat/js-unified-sdk) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - ConfigCat SDK for JavaScript provides easy integration for your application to [ConfigCat](https://configcat.com/).
 * [flagtide](https://github.com/adiyy2001/flagtide) ⭐ 2 | 🐛 1 | 🌐 Java | 📅 2026-11-10 - A self-hosted feature flag service built with a Quarkus backend that pushes real-time updates via WebSockets to an Angular SDK for server-consistent local evaluation.
 * [@configcat-labs/feature-flags-in-angular-sample-app](https://github.com/configcat-labs/feature-flags-in-angular-sample-app) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-05 - Example app that uses ConfigCat.
 * [ngx-feature-flags](https://github.com/pavan-98/ngx-feature-flags) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-17 - An Angular‑first, enterprise‑ready feature‑flag layer that standardizes how flags are resolved, guarded, and rendered across Angular apps.
@@ -456,17 +454,16 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### GraphQL
 
-* [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) ⭐ 11,269 | 🐛 461 | 🌐 TypeScript | 📅 2026-11-29 - Code generator for GraphQL schemas and operations, with flexible plugin support.
+* [graphql-code-generator](https://github.com/dotansimha/graphql-code-generator) ⭐ 11,272 | 🐛 463 | 🌐 TypeScript | 📅 2026-12-02 - Code generator for GraphQL schemas and operations, with flexible plugin support.
 * [apollo-angular](https://github.com/the-guild-org/apollo-angular) ⭐ 1,511 | 🐛 32 | 🌐 TypeScript | 📅 2026-09-11 - A fully-featured, production ready caching GraphQL client for Angular and every GraphQL server.
 * [apollo-orbit](https://github.com/wassim-k/apollo-orbit) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-14 - A fully-featured GraphQL client for Angular with modular state management.
 * [apollo-dynamic-angular](https://github.com/giuliano-marinelli/apollo-dynamic-angular) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-19 - Variant of Apollo Angular that allows dynamic selection sets for queries, mutations and subscriptions via a decorated schema.
-* [ngx-graphql-client](https://github.com/Alevettih/ngx-graphql-client) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-25 - A typed GraphQL client for Angular applications with full TypeScript support.
 * [takeshape](https://www.takeshape.io/) - It's easy to build a GraphQL API using TakeShape. Follow this [guide](https://app.takeshape.io/docs/get-started/client/angular) to integrate with Angular.
 
 ### HTTP
 
-* [@connectrpc/connect-web](https://github.com/connectrpc/connect-es/tree/main/packages/connect-web) ⭐ 1,840 | 🐛 75 | 🌐 TypeScript | 📅 2026-12-01 - [Connect](https://connectrpc.com/) provides cross-platform API libraries. [@connectrpc/connect](https://www.npmjs.com/package/@connectrpc/connect) offers type-safe Protobuf APIs in TypeScript, and [@connectrpc/connect-web](https://www.npmjs.com/package/@connectrpc/connect-web) adds browser support. See the [Angular example](https://github.com/connectrpc/examples-es/tree/main/angular) ⭐ 166 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-02.
-* [ng-http-loader](https://github.com/mpalourdio/ng-http-loader) ⭐ 349 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-24 - Smart Angular HTTP interceptor - Intercepts automagically HTTP requests and shows a spinkit spinner / loader / progress bar.
+* [@connectrpc/connect-web](https://github.com/connectrpc/connect-es/tree/main/packages/connect-web) ⭐ 1,841 | 🐛 68 | 🌐 TypeScript | 📅 2026-12-01 - [Connect](https://connectrpc.com/) provides cross-platform API libraries. [@connectrpc/connect](https://www.npmjs.com/package/@connectrpc/connect) offers type-safe Protobuf APIs in TypeScript, and [@connectrpc/connect-web](https://www.npmjs.com/package/@connectrpc/connect-web) adds browser support. See the [Angular example](https://github.com/connectrpc/examples-es/tree/main/angular) ⭐ 166 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-02.
+* [ng-http-loader](https://github.com/mpalourdio/ng-http-loader) ⭐ 349 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Smart Angular HTTP interceptor - Intercepts automagically HTTP requests and shows a spinkit spinner / loader / progress bar.
 * [@ngify/http](https://github.com/ngify/ngify/tree/main/packages/http) ⭐ 141 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30 - Reactive Angular HTTP client with typed responses, streamlined errors, and request/response interception.
 * [ng-http-caching](https://github.com/nigrosimone/ng-http-caching) ⭐ 54 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14 - Cache for HTTP requests in Angular application.
 * [angular-odata](https://github.com/diegomvh/angular-odata) ⭐ 52 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-12 - A fluent API for querying, creating, updating and deleting OData resources in Angular.
@@ -474,15 +471,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-repository](https://github.com/paddls/ngx-repository) ⭐ 35 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-06 - Easily create a strongly typed data client (HTTP REST or Firestore) in your Angular project.
 * [@stitchapi/angular](https://github.com/rejifald/StitchAPI/tree/main/packages/angular) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30 - Streaming-first StitchAPI bindings that expose typed, validated calls as signals or observables with dynamic delta updates.
 * [ngx-api-client](https://github.com/ismailza/ngx-api-client) ⭐ 16 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - This configurable `ApiService` extracts and standardizes ad-hoc `HttpClient` logic for handling base URLs, errors, retries, and loading states.
-* [ng-speed-test](https://github.com/jrquick17/ng-speed-test) ⭐ 13 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-16 - A lightweight Angular library for checking internet speed.
-* [ngx-signal-query](https://github.com/dhutaryan/ngx-signal-query) ⭐ 13 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-30 - Signal-first data fetching, caching, and mutations for Angular — inspired by TanStack Query.
+* [ng-speed-test](https://github.com/jrquick17/ng-speed-test) ⭐ 13 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 - A lightweight Angular library for checking internet speed.
+* [ngx-signal-query](https://github.com/dhutaryan/ngx-signal-query) ⭐ 13 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-02 - Signal-first data fetching, caching, and mutations for Angular — inspired by TanStack Query.
 * [luminara](https://github.com/miller-28/luminara) ⭐ 12 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-03 - A modern, universal HTTP client built on native fetch, designed for reliable, scalable, and clear architecture.
 * [ngx-hal](https://github.com/infinum/ngx-hal) ⭐ 9 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-09 - A datastore library with support for handling [HAL-formatted](http://stateless.co/hal_specification.html) HTTP requests.
 * [ng-signal-query](https://github.com/Ali7040/ng-signal-query) ⭐ 8 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-01 - A type‑safe Angular querying library built on signals that streamlines server state, infinite queries, mutations, and caching with high performance.
-* [ngx-cachr](https://github.com/nulzo/ngx-cachr) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-25 - A slim, signal-based caching library for Angular.
 * [ngx-suspense-of](https://github.com/Celtian/ngx-suspense-of) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-27 - Angular directive that adds suspense to your app.
 * [ng-httpclient-easy-network-stub](https://github.com/NGneers/ng-httpclient-easy-network-stub) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - An easy class to mock a lot of network requests from the Angular HttpClient.
-* [mutation](https://github.com/ngsignal/mutation) ⭐ 6 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - An Angular low-level Signal-based primitive for mutations (POST/PUT/DELETE).
+* [mutation](https://github.com/ngsignal/mutation) ⭐ 6 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - An Angular low-level Signal-based primitive for mutations (POST/PUT/DELETE).
 * [trpc-angular](https://github.com/heddendorp/trpc-angular) ⭐ 5 | 🐛 9 | 🌐 TypeScript | 📅 2026-02-14 - This repository offers two tRPC-based Angular packages: `@heddendorp/trpc-link-angular` for HttpClient, and `@heddendorp/tanstack-angular-query` for reactive data fetching.
 * [ngx-esy-jsonapi](https://github.com/zFl4wless/ngx-esy-jsonapi) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A lightweight Angular v20+ adapter for JSON API.
 * [fetchquack](https://github.com/adrian-bueno/fetchquack) ⭐ 4 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - Angular‑ready HTTP client with an RxJS Observable wrapper and injection‑context support, offering lightweight Fetch‑based streaming, SSE, and upload/download progress handling.
@@ -494,7 +490,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-error-handling](https://github.com/ressurectit/ng-error-handling) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-05-18 - An Angular module designed for managing HTTP API error responses.
 * [active-connect](https://github.com/HiptJo/active-connect) ⭐ 2 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-23 - A connection framework for Node.js, Angular, and WebSockets that simplifies real-time client–server communication with decorators and utilities.
 * [ngx-http](https://github.com/OGS-GmbH/ngx-http) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-17 - A lightweight Angular library that enhances HTTP functionalities by providing types, static values, and utility functions.
-* [ngx-soap](https://github.com/seyfer/ngx-soap) ⭐ 2 | 🐛 7 | 🌐 TypeScript | 📅 2026-03-01 - A lightweight SOAP client built on [node‑soap](https://github.com/vpulim/node-soap) ⭐ 3,036 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-28, fully compatible with Angular’s signals, standalone components, and modern features.
+* [ngx-soap](https://github.com/seyfer/ngx-soap) ⭐ 2 | 🐛 7 | 🌐 TypeScript | 📅 2026-03-01 - A lightweight SOAP client built on [node‑soap](https://github.com/vpulim/node-soap) ⭐ 3,035 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-28, fully compatible with Angular’s signals, standalone components, and modern features.
 * [ngx-request-lock](https://github.com/SalvatoreDiGenua/ngx-request-lock-docs) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - An Angular library that binds a UI flow to the lifecycle of its HTTP requests.
 * [fetchwise](https://github.com/poluru-labs/fetchwise) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Simplify API integration with automatic retries, response validation, request and response interceptors, and generated API types.
 * [ngx-nest-http](https://github.com/SyntaxHertz/ngx-nest-http) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-19 - Angular HTTP client with Nest-style controllers, DTO validation, and declarative routing.
@@ -502,7 +498,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-rest-client](https://github.com/gizm0bill/gzm/tree/master/libs/ng-rest-client) ⭐ 1 | 🐛 12 | 🌐 TypeScript | 📅 2026-01-28 - This library simplifies HTTP requests by letting developers define RESTful API clients with method decorators.
 * [ngx-data-polling](https://github.com/antonio-spinelli/ngx-data-polling) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-06 - Angular library with utilities to handle data polling in a declarative and type-safe way.
 * [ziflux](https://github.com/neogenz/ziflux) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-18 - A zero‑dependency, signal‑native caching layer for Angular 21+ with stale‑while‑revalidate for resource()—instant navigations, background refreshes, no spinners.
-* [ngx-trpc-client](https://github.com/BeGj/ngx-trpc-client) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-21 - Reworked fork of Analog's [TRPC package](https://github.com/analogjs/analog/tree/beta/packages/trpc) ⭐ 3,217 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-30.
+* [ngx-trpc-client](https://github.com/BeGj/ngx-trpc-client) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-21 - Reworked fork of Analog's [TRPC package](https://github.com/analogjs/analog/tree/beta/packages/trpc) ⭐ 3,218 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02.
 * [zx-angular-lazy-resource](https://github.com/zxnc/zx-angular-lazy-resource) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-20 - Lazy helpers for Angular's signal-based `resource()` — defer loading until first access, and await the first settled value as a promise.
 * [@some-angular-utils/paginator](https://github.com/some-angular-utils/paginator) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-23 - Simple, reliable pagination with two inputs: sliding window, jump buttons, disabled edges, and CSS-variable theming.
 * [angular-query](https://github.com/klheb/angular-query) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-17 - An Angular-first data fetching library inspired by TanStack Query that uses Angular Signals for reactive queries, caching, and state management.
@@ -513,7 +509,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Micro Frontends
 
-* [luigi](https://github.com/luigi-project/luigi) ⭐ 929 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-01 - Enterprise-ready, technology-agnostic micro-frontend orchestration framework with out-of-the-box navigation and authorization features.
+* [luigi](https://github.com/luigi-project/luigi) ⭐ 929 | 🐛 31 | 🌐 JavaScript | 📅 2026-12-02 - Enterprise-ready, technology-agnostic micro-frontend orchestration framework with out-of-the-box navigation and authorization features.
 * [micro-frontends-mindmaps](https://github.com/santoshshinde2012/micro-frontends-mindmaps) ⭐ 40 | 🐛 0 | 📅 2026-11-20 - A mindmap summarizing micro-frontend concepts.
 * [angular-micro-frontends](https://nx.dev/docs/kb/angular-micro-frontends) - Micro-frontends with Angular and Nx.
 * [LoomWeaver](https://loomweaver.dev/?ref=awesome-angular) - Open-source plugin platform for Angular workbenches; an alternative to micro-frontends for products built as plugins.
@@ -527,7 +523,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Module Federation Webpack
 
-* [@module-federation/core](https://github.com/module-federation/core) ⭐ 2,693 | 🐛 135 | 🌐 JavaScript | 📅 2026-12-01 - Core library allowing developers to share code and resources dynamically across multiple JavaScript applications.
+* [@module-federation/core](https://github.com/module-federation/core) ⭐ 2,695 | 🐛 147 | 🌐 JavaScript | 📅 2026-12-02 - Core library allowing developers to share code and resources dynamically across multiple JavaScript applications.
 * [module-federation-plugin](https://github.com/angular-architects/module-federation-plugin) ⭐ 856 | 🐛 410 | 🌐 TypeScript | 📅 2026-09-11 - Plugin integrating Module Federation with Angular CLI for loading micro-frontends or plugins.
 * [webpack-module-federation-with-angular](https://github.com/edumserrano/webpack-module-federation-with-angular) ⭐ 31 | 🐛 0 | 🌐 TypeScript | 📅 2024-04-30 - Guide to learn about Webpack Module Federation with several Angular code demos.
 * [ngx-mfe](https://github.com/dkhrunov/ngx-mfe) ⭐ 24 | 🐛 0 | 🌐 TypeScript | 📅 2025-04-07 - Angular library for working with micro-frontends in Webpack 5 and the Module Federation plugin.
@@ -538,16 +534,16 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Monorepos
 
-* [Turborepo](https://github.com/vercel/turborepo) ⭐ 31,407 | 🐛 45 | 🌐 Rust | 📅 2026-12-01 - Build system optimized for JavaScript and TypeScript, written in Rust.
-* [Nx](https://github.com/nrwl/nx) ⭐ 29,498 | 🐛 403 | 🌐 TypeScript | 📅 2026-12-01 - A build system with integrated tools and advanced CI features for maintaining and scaling monorepos locally and in CI.
+* [Turborepo](https://github.com/vercel/turborepo) ⭐ 31,415 | 🐛 29 | 🌐 Rust | 📅 2026-12-02 - Build system optimized for JavaScript and TypeScript, written in Rust.
+* [Nx](https://github.com/nrwl/nx) ⭐ 29,505 | 🐛 401 | 🌐 TypeScript | 📅 2026-12-02 - A build system with integrated tools and advanced CI features for maintaining and scaling monorepos locally and in CI.
 * [Moon](https://moonrepo.dev/docs/guides/examples/angular) - A Rust-based build and monorepo management tool for the web.
 
 ### Server-Side Rendering
 
 * [angular-prerender](https://github.com/chrisguttandin/angular-prerender) ⭐ 128 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-24 - A command line tool to prerender Angular Apps.
 * [analog-tools](https://github.com/MrBacony/analog-tools) ⭐ 11 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-25 - A collection of utilities and libraries designed to enhance and extend AnalogJS.
-* [Angular SSR Monitor-Mode Example](https://github.com/WebDecoy/node/tree/main/examples/angular-monitor) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A runnable Angular 22 and Express 5 example for observing bot decisions and testing middleware on the built server without an API key.
-* [bot-ssr](https://github.com/patrikx3/bot-ssr) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-06 - SSR for bots, instant CSR for users — fast loads and clean prerendered HTML for major crawlers, powered by [isbot](https://github.com/omrilotan/isbot) ⭐ 1,169 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30.
+* [Angular SSR Monitor-Mode Example](https://github.com/WebDecoy/node/tree/main/examples/angular-monitor) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A runnable Angular 22 and Express 5 example for observing bot decisions and testing middleware on the built server without an API key.
+* [bot-ssr](https://github.com/patrikx3/bot-ssr) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-06 - SSR for bots, instant CSR for users — fast loads and clean prerendered HTML for major crawlers, powered by [isbot](https://github.com/omrilotan/isbot) ⭐ 1,170 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30.
 * [ngx-sitemaps](https://github.com/json-derulo/ngx-sitemaps) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Generate sitemaps from Angular prerendered routes.
 * [ngx-bun](https://github.com/quinnjr/ngx-bun) ⭐ 2 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-05 - High-performance SSR/SSG adapter for Angular 19+ using Bun's built-in server.
 * [ng-ssr-caching](https://github.com/nigrosimone/ng-ssr-caching) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-12 - Cache for server-side rendered pages in Angular SSR.
@@ -579,22 +575,20 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### AI
 
-* [context7](https://github.com/upstash/context7) ⭐ 65,717 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-01 - MCP Server with up-to-date code documentation for LLMs and AI code editors.
-* [CopilotKit](https://github.com/CopilotKit/CopilotKit) ⭐ 39,072 | 🐛 504 | 🌐 TypeScript | 📅 2026-12-01 - Generative UI, shared state, and human-in-the-loop workflows for React, Angular, Vue, React Native, and in Slack and Microsoft Teams.
-* [repomix](https://github.com/yamadashy/repomix) ⭐ 29,543 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-30 - A tool that packs your entire repository into a single, AI-friendly file.
-* [a2ui](https://github.com/a2ui-project/a2ui) ⭐ 19,128 | 🐛 544 | 🌐 TypeScript | 📅 2026-12-01 - Open-source generative UI framework that lets agents stream layout data rendered with native Angular components.
-* [deep-chat](https://github.com/OvidijusParsiunas/deep-chat) ⭐ 3,757 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-30 - Fully customizable AI chatbot component for your website.
-* [Official Angular Skills](https://github.com/angular/skills) ⭐ 740 | 🐛 0 | 📅 2026-12-01
+* [context7](https://github.com/upstash/context7) ⭐ 65,788 | 🐛 73 | 🌐 TypeScript | 📅 2026-12-02 - MCP Server with up-to-date code documentation for LLMs and AI code editors.
+* [CopilotKit](https://github.com/CopilotKit/CopilotKit) ⭐ 39,091 | 🐛 507 | 🌐 TypeScript | 📅 2026-12-02 - Generative UI, shared state, and human-in-the-loop workflows for React, Angular, Vue, React Native, and in Slack and Microsoft Teams.
+* [repomix](https://github.com/yamadashy/repomix) ⭐ 29,571 | 🐛 184 | 🌐 TypeScript | 📅 2026-12-02 - A tool that packs your entire repository into a single, AI-friendly file.
+* [a2ui](https://github.com/a2ui-project/a2ui) ⭐ 19,198 | 🐛 541 | 🌐 TypeScript | 📅 2026-12-02 - Open-source generative UI framework that lets agents stream layout data rendered with native Angular components.
+* [deep-chat](https://github.com/OvidijusParsiunas/deep-chat) ⭐ 3,760 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02 - Fully customizable AI chatbot component for your website.
+* [Official Angular Skills](https://github.com/angular/skills) ⭐ 742 | 🐛 0 | 📅 2026-12-02
 * [hashbrown](https://github.com/liveloveapp/hashbrown) ⭐ 735 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-26 - Framework for building joyful, AI-powered user experiences.
-* [Official Angular Examples Repo](https://github.com/angular/examples) ⚠️ Archived - Angular Examples using [GenKit](https://firebase.google.com/docs/genkit) and AI.
 * [Threadplane](https://github.com/cacheplane/threadplane) ⭐ 165 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-22 - Angular-native agent UI framework: streaming chat, durable threads, interrupts, subagents, planning, memory, and generative UI for LangGraph and AG-UI backends.
 * [ngx-ai-devtools](https://github.com/ahmedkhan1/ngx-ai-devtools) ⭐ 156 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-19 -  See every prompt, response, token, and dollar your app spends without leaving the browser tab.
-* [agentskit](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-30 - Composable toolkit and headless chat components for building AI agents in Angular, with streaming, tools, memory and RAG.
-* [agent-rules-kit](https://github.com/tecnomanu/agent-rules-kit) ⭐ 36 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-14 - A CLI tool for AI that installs and configures rules to guide agents in technology stack best practices.
+* [agentskit](https://github.com/AgentsKit-io/agentskit) ⭐ 42 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-02 - Composable toolkit and headless chat components for building AI agents in Angular, with streaming, tools, memory and RAG.
+* [angular-anything](https://github.com/erkamyaman/angular-anything) ⭐ 24 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-02 - Move your app or library to Angular with agents, and prove it still behaves the same.
 * [superconnect](https://github.com/bitovi/superconnect) ⭐ 24 | 🐛 1 | 🌐 JavaScript | 📅 2026-01-20 - An AI-powered tool that scans your Figma file, explores your React or Angular repo, generates `.figma.tsx` or `.figma.ts` mappings, and publishes them back via Figma’s CLI.
-* [angular-anything](https://github.com/erkamyaman/angular-anything) ⭐ 22 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30 - Move your app or library to Angular with agents, and prove it still behaves the same.
 * [ng-agentic-skills](https://github.com/L-X-T/ng-agentic-skills) ⭐ 15 | 🐛 0 | 🌐 Markdown | 📅 2026-11-30 - Agent skills for Angular development. The official companion repo for the [Agentic Engineering series](https://www.angulararchitects.io/blog/best-llms-for-angular/).
-* [context7-widget-angular](https://github.com/DeSource-Labs/context7-widget/tree/main/packages/angular) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-15 - Embed custom-styled Angular widgets to deliver real-time Context7 documentation answers directly inside your application.
+* [context7-widget-angular](https://github.com/DeSource-Labs/context7-widget/tree/main/packages/angular) ⭐ 13 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Embed custom-styled Angular widgets to deliver real-time Context7 documentation answers directly inside your application.
 * [reangular](https://github.com/AleksanderBodurri/reangular) ⭐ 13 | 🐛 0 | 📅 2026-07-14 - A coding-agent skill that converts a React library into a modern Angular library with full feature parity, automated browser validation, and a side-by-side parity review.
 * [ng-point](https://github.com/abiramcodes/ng-point) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - Dev-mode Angular package for capturing LLM-ready element context via `Alt+Click`.
 * [MacroQuest](https://github.com/Soverius-AI/angular-a2ui-macroquest) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-07 - An Angular demo application showcasing CopilotKit Angular A2UI, CopilotKit chat controls, NgRx Signal Store, and a local Gemma 4 model server.
@@ -603,10 +597,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-beautiful-ui](https://github.com/djordjejanjic/ngx-beautiful-ui) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-28 - Signal-based Angular components for AI chat interfaces: prompt bar, streaming markdown, thinking states, tool calls and approval cards. Unofficial port of Beautiful UI, no Tailwind or UI framework required.
 * [ago-sdk](https://github.com/useago/ago-sdk) ⭐ 5 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-30 - By embedding AI agents directly into your frontend stack, AGO streams responses, triggers workflows, and interactively operates your UI.
 * [aparté](https://github.com/apartejs/aparte) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - AI chat UI as Web Components with an Angular wrapper: streaming Markdown, tool calls a user approves, AG-UI agents and any LLM backend.
-* [Feature Search Agent - Angular PR Scout](https://github.com/dnlrbz/feature_search_agent) ⭐ 5 | 🐛 1 | 🌐 Python | 📅 2025-11-29 - An AI-powered agent built with Google's Agent Development Kit (ADK) that automatically searches and analyzes Angular's GitHub pull requests for new features.
 * [rxjs-mcp-server](https://github.com/shuji-bonji/rxjs-mcp-server) ⭐ 5 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Execute, debug, and visualize RxJS streams directly from AI assistants like Claude.
 * [visual-ai-editor](https://github.com/bruno-gs-dev/visual-ai-editor) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-11 - Edit existing HTML with AI using natural language.
-* [mushi-mushi](https://github.com/kensaurus/mushi-mushi) ⭐ 4 | 🐛 30 | 🌐 TypeScript | 📅 2026-12-01 - Plain-English AI app debugger delivering in-editor diagnoses and fixes.
+* [mushi-mushi](https://github.com/kensaurus/mushi-mushi) ⭐ 4 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-02 - Plain-English AI app debugger delivering in-editor diagnoses and fixes.
 * [ngx-agents-md](https://github.com/suprasannaojha/ngx-agents-md) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-01 - Add Angular documentation to your project for AI coding agents (Claude Code, Cursor, etc).
 * [angular-nest-ai-kit](https://github.com/eusouwilson/angular-nest-ai-kit) ⭐ 3 | 🐛 0 | 📅 2026-10-11 - Skills and AI agents for standalone Angular + PrimeNG (frontend) and NestJS + Prisma (backend) monorepos, organized in Nx.
 * [ng-mocks-testing-skill](https://github.com/mintarasss/ng-mocks-testing-skill) ⭐ 3 | 🐛 1 | 📅 2026-04-21 - A collection of Claude Code skills for writing high-quality Angular unit tests with Jest and `ng-mocks`.
@@ -620,7 +613,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [@full-stack-skills/angular-skills](https://github.com/full-stack-skills/angular-skills) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-03 - Angular framework development skills for AI coding agents.
 * [ngx-json-render](https://github.com/shteynu/ngx-json-render) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-23 - Angular renderer for Vercel's json-render — an LLM streams a JSON spec constrained to your component catalog, rendered progressively as real Angular components with signals.
 * [ngx-quill-ink](https://github.com/AhsanAyaz/ngx-quill-ink) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-24 - TypeScript engine and Angular wrapper animating text streams as handwriting and capturing pen strokes for Vision LLMs.
-* [ngx-transformers](https://github.com/qwertymuzaffar/ngx-transformers) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-24 - Run Hugging Face [Transformers.js](https://github.com/huggingface/transformers.js) ⭐ 16,462 | 🐛 309 | 🌐 JavaScript | 📅 2026-11-30 models in Angular - on-device ML with a signals API.
+* [ngx-transformers](https://github.com/qwertymuzaffar/ngx-transformers) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Run Hugging Face [Transformers.js](https://github.com/huggingface/transformers.js) ⭐ 16,465 | 🐛 311 | 🌐 JavaScript | 📅 2026-12-02 models in Angular - on-device ML with a signals API.
 * [Official AI docs](https://angular.dev/ai)
 * [Official Angular CLI MCP Server Setup](https://angular.dev/ai/mcp)
 * [Official llms.txt file](https://angular.dev/llms.txt)
@@ -642,15 +635,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Analytics
 
-* [plausible](https://github.com/plausible/analytics) ⭐ 29,980 | 🐛 53 | 🌐 Elixir | 📅 2026-12-01 - Lightweight, open‑source, privacy‑friendly analytics with SPA support—see [SPA support](https://plausible.io/docs/spa-support).
-* [rybbit](https://github.com/rybbit-io/rybbit) ⭐ 13,375 | 🐛 209 | 🌐 TypeScript | 📅 2026-12-01 - A privacy-friendly alternative to Google Analytics; see this [guide](https://www.rybbit.io/docs/guides/angular) for Angular integration.
+* [plausible](https://github.com/plausible/analytics) ⭐ 29,988 | 🐛 56 | 🌐 Elixir | 📅 2026-12-02 - Lightweight, open‑source, privacy‑friendly analytics with SPA support—see [SPA support](https://plausible.io/docs/spa-support).
+* [rybbit](https://github.com/rybbit-io/rybbit) ⭐ 13,381 | 🐛 203 | 🌐 TypeScript | 📅 2026-12-01 - A privacy-friendly alternative to Google Analytics; see this [guide](https://www.rybbit.io/docs/guides/angular) for Angular integration.
 * [litlyx](https://github.com/Litlyx/litlyx) ⭐ 1,747 | 🐛 6 | 🌐 TypeScript | 📅 2025-12-03 - An open-source analytics tool — set up with one line of code.
-* [swetrix](https://github.com/Swetrix/swetrix) ⭐ 1,232 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-26 - [Integrate Swetrix with your Angular application](https://swetrix.com/docs/angular-integration) to track page views, monitor errors, and capture custom events — all while staying privacy-friendly and GDPR-compliant.
+* [swetrix](https://github.com/Swetrix/swetrix) ⭐ 1,233 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-26 - [Integrate Swetrix with your Angular application](https://swetrix.com/docs/angular-integration) to track page views, monitor errors, and capture custom events — all while staying privacy-friendly and GDPR-compliant.
 * [ngx-matomo-client](https://github.com/EmmanuelRoux/ngx-matomo-client) ⭐ 95 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-18 - Matomo analytics client for Angular applications.
-* [clickstream-analytics-on-aws-web-sdk](https://github.com/aws-solutions-library-samples/clickstream-analytics-on-aws-web-sdk) ⭐ 22 | 🐛 3 | 🌐 TypeScript | 📅 2025-07-30 - Enables collection of browser clickstream data to AWS via the provided data pipeline.
 * [inspect-ng-collector](https://github.com/oneteme/inspect-ng-collector) ⭐ 7 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-27 - A comprehensive front-end telemetry and monitoring library for Angular applications.
 * [ngx-umami](https://github.com/mitsuru17/ngx-umami) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Angular integration for [Umami Analytics](https://umami.is/) — a lightweight, privacy‑first tracking solution tailored for Angular applications.
-* [ngx-piwik-pro](https://github.com/PiwikPRO/ngx-piwik-pro) ⭐ 4 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-20 - A dedicated [Piwik PRO](https://piwik.pro/) Angular library for implementing Tag Manager and tracking.
+* [ngx-piwik-pro](https://github.com/PiwikPRO/ngx-piwik-pro) ⭐ 4 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - A dedicated [Piwik PRO](https://piwik.pro/) Angular library for implementing Tag Manager and tracking.
 * [@blue-cardinal/ngx-google-analytics](https://github.com/blue-cardinal/ngx-google-analytics) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-03-30 - Angular module for injecting Google Analytics script, with safeguards to prevent use in dev environments.
 * [ngx-material-tracking](https://github.com/Service-Soft/ngx-material-tracking) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-06 - Provides GDPR-compliant tracking for Angular sites with built-in Google Analytics, Meta Pixel, and custom options.
 * [consent-analytics](https://github.com/clearideas/consent-analytics) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-18 - An MIT-licensed, privacy-focused browser analytics client with a built-in consent banner.
@@ -668,9 +660,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Code Analysis
 
-* [enola](https://github.com/enola-labs/enola) ⭐ 321 | 🐛 4 | 🌐 C | 📅 2026-12-01 - Architecture intelligence for developers, coding agents, and CI - understand codebases, analyze change impact, and catch architectural regressions.
-* [oxc-angular-compiler](https://github.com/voidzero-dev/oxc-angular-compiler) ⭐ 251 | 🐛 9 | 🌐 Rust | 📅 2026-11-30 - A high-performance Angular template compiler written in Rust, leveraging the [Oxc](https://github.com/oxc-project/oxc) ⭐ 23,688 | 🐛 1,319 | 🌐 Rust | 📅 2026-12-01 infrastructure for blazing-fast compilation.
-* [ide-byebye](https://github.com/bo-516/ide-byebye) ⭐ 31 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-19 - Click an element in the running app, describe the change, and send its template source location to AI coding agents such as Claude Code, Codex and Cursor.
+* [enola](https://github.com/enola-labs/enola) ⭐ 322 | 🐛 5 | 🌐 C | 📅 2026-12-02 - Architecture intelligence for developers, coding agents, and CI - understand codebases, analyze change impact, and catch architectural regressions.
+* [oxc-angular-compiler](https://github.com/voidzero-dev/oxc-angular-compiler) ⭐ 251 | 🐛 5 | 🌐 Rust | 📅 2026-12-02 - A high-performance Angular template compiler written in Rust, leveraging the [Oxc](https://github.com/oxc-project/oxc) ⭐ 23,719 | 🐛 1,315 | 🌐 Rust | 📅 2026-12-02 infrastructure for blazing-fast compilation.
+* [ide-byebye](https://github.com/bo-516/ide-byebye) ⭐ 31 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Click an element in the running app, describe the change, and send its template source location to AI coding agents such as Claude Code, Codex and Cursor.
 * [angular-compiler-output](https://github.com/JeanMeche/angular-compiler-output) ⭐ 26 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - See the JS output of the Angular compiler for a given Angular template.
 * [angular-doctor](https://github.com/antonygiomarxdev/angular-doctor) ⭐ 25 | 🐛 1 | 🌐 TypeScript | 📅 2026-03-28 - Scans your project for Angular-specific lint issues and dead code, then produces a 0–100 health score plus actionable diagnostics.
 * [ngx-genie](https://github.com/SparrowVic/ngx-genie) ⭐ 24 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-12 - A tool to visualize the dependency injection tree, analyze service states, track component relationships, and identify memory or architectural issues.
@@ -695,8 +687,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [Pangular Inspector](https://github.com/pangular-inspector/devtools) ⭐ 91 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-26 - Inspects a running Angular app (components, signals, DI, router, forms, HTTP, SSR and NgRx) in a browser panel, and serves the same data to AI agents over MCP.
 * [ngx-dev-toolbar](https://github.com/alfredoperez/ngx-dev-toolbar) ⭐ 42 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-04 - A powerful development toolbar for Angular applications to improve your developer productivity directly in the browser.
-* [ngrx-devtool](https://github.com/AmadeusITGroup/ngrx-devtool) ⭐ 41 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-15 - A development tool for visualizing and debugging NgRx state management.
-* [GenClass](https://github.com/genclass-dev/GenClass) ⭐ 12 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - Reports race conditions in the browser while they happen (duplicate submits, failure storms and, once signal state is registered by hand, stale responses); one import in `main.ts`, a small on-device model, report-only by default.
+* [ngrx-devtool](https://github.com/AmadeusITGroup/ngrx-devtool) ⭐ 41 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-02 - A development tool for visualizing and debugging NgRx state management.
+* [GenClass](https://github.com/genclass-dev/GenClass) ⭐ 12 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - Reports race conditions in the browser while they happen (duplicate submits, failure storms and, once signal state is registered by hand, stale responses); one import in `main.ts`, a small on-device model, report-only by default.
 * [angular-scan](https://github.com/husseinAbdElaziz/angular-scan) ⭐ 6 | 🐛 5 | 🌐 TypeScript | 📅 2026-06-30 - Automatically detects and highlights Angular components that are re-rendering.
 * [angular-render-scan](https://github.com/edisonaugusthy/angular-render-scan) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-13 - A visual debugging overlay for Angular change detection.
 * [ngx-debug-console](https://github.com/andrerds/ngx-debug-console) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-27 - A floating debug console overlay for Angular 14+ applications.
@@ -705,18 +697,18 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [allstak-angular](https://github.com/AllStak/allstak-angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-29 - Captures exceptions, logs, navigation, HTTP requests, and render timings with standalone and NgModule support.
 * [ng-perf-inspector](https://github.com/VitalieCondorache/ng-perf-inspector) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-07 - A lightweight debugging and performance monitoring toolkit for modern Angular applications.
 * [ngx-nudge](https://github.com/thedevumair/ngx-nudge) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - Browser-based visual UI editor for Angular that syncs layout, style, and text tweaks directly to your source files as unsaved VS Code edits.
-* [ng-origin](https://github.com/alexander-spies/ng-origin) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - `Alt+Click` any element in an Angular dev app to copy where it comes from: route, component, file, library and search anchors.
+* [ng-origin](https://github.com/alexander-spies/ng-origin) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - `Alt+Click` any element in an Angular dev app to copy where it comes from: route, component, file, library and search anchors.
 * [omelet-angular-debug-panel](https://github.com/maycuatroi1/omelet-angular-debug-panel) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-23 - Angular debug dashboard providing visibility into SQL activity, server timing, and authentication debugging.
 * [inspect-value](https://github.com/HuakunShen/inspect-value) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-29 - Web Component value inspector — works in React, Vue, Angular, Svelte, or vanilla JavaScript.
 * [Bugfender](https://bugfender.com/platforms/angular-logging/) - A cloud service to collect logs and Angular errors in Real-Time.
 
 ### Documentation Tools
 
-* [Storybook](https://github.com/storybookjs/storybook) ⭐ 91,818 | 🐛 1,881 | 🌐 TypeScript | 📅 2026-12-01 - The UI development environment you'll love to use.
-* [Compodoc](https://github.com/compodoc/compodoc) ⭐ 4,116 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-30 - The missing documentation tool for your Angular application.
+* [Storybook](https://github.com/storybookjs/storybook) ⭐ 91,849 | 🐛 1,899 | 🌐 TypeScript | 📅 2026-12-02 - The UI development environment you'll love to use.
+* [Compodoc](https://github.com/compodoc/compodoc) ⭐ 4,116 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-02 - The missing documentation tool for your Angular application.
 * [ng-doc](https://github.com/ng-doc/ng-doc) ⭐ 329 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-18 - The documentation engine for Angular projects.
-* [story-ui](https://github.com/southleft/story-ui) ⭐ 247 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-13 - Automate component documentation by generating Storybook stories through AI-powered conversations, compatible with many LLM providers.
-* [docgeni](https://github.com/docgeni/docgeni) ⭐ 200 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-16 - A modern, powerful and out of the box documentation generator for Angular components lib and markdown docs.
+* [story-ui](https://github.com/southleft/story-ui) ⭐ 248 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02 - Automate component documentation by generating Storybook stories through AI-powered conversations, compatible with many LLM providers.
+* [docgeni](https://github.com/docgeni/docgeni) ⭐ 200 | 🐛 25 | 🌐 TypeScript | 📅 2026-12-01 - A modern, powerful and out of the box documentation generator for Angular components lib and markdown docs.
 * [ng-prism](https://github.com/ng-prism/ng-prism) ⭐ 37 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-14 - A component showcase for modern Angular, without story files.
 * [ngmd](https://github.com/erkamyaman/ngmd) ⭐ 27 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - Angular docs starter. Drop a markdown file, get a route.
 * [FeastDocs](https://github.com/Mindfeast/feastdocs) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-08 - Docusaurus-style documentation framework built on Angular, with live Angular components inside Markdown. [FeastDocsDemo](https://feastdocs.feast-labs.com/).
@@ -726,7 +718,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Redux DevTools](https://github.com/reduxjs/redux-devtools/) ⭐ 14,376 | 🐛 149 | 🌐 TypeScript | 📅 2026-12-01 - Can be used in combination with `@ngrx/store-devtools` to inspect the state of your NgRx app.
 * [zed-angular](https://github.com/nathansbradshaw/zed-angular) ⭐ 160 | 🐛 18 | 🌐 Rust | 📅 2026-09-13 - This extension integrates the Angular Language Service into [Zed](https://zed.dev/).
 * [GraphLens](https://github.com/GraphLens/graphlens) ⭐ 34 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-11 - Interactive architecture visualizer for Angular projects.
-* [vscode-angulartools](https://github.com/CoderAllan/vscode-angulartools) ⭐ 21 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - You can explore an Angular project, enhance documentation, reverse engineer code, and do refactoring with [AngularTools](https://marketplace.visualstudio.com/items?itemName=coderAllan.vscode-angulartools).
+* [vscode-angulartools](https://github.com/CoderAllan/vscode-angulartools) ⭐ 21 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - You can explore an Angular project, enhance documentation, reverse engineer code, and do refactoring with [AngularTools](https://marketplace.visualstudio.com/items?itemName=coderAllan.vscode-angulartools).
 * [ngx-html-syntax](https://github.com/princemaple/ngx-html-syntax) ⭐ 18 | 🐛 0 | 🌐 HTML | 📅 2026-03-26 - Angular HTML Syntax for [Sublime Text](https://www.sublimetext.com/).
 * [angular-code-quality-toolkit](https://github.com/Arul1998/angular-code-quality-toolkit) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-01 - [VS Code extension](https://marketplace.visualstudio.com/items?itemName=arul1998.angular-code-quality-toolkit) to run Angular code-quality tools (depcheck, ts-prune, ESLint) and help clean unused code and dependencies.
 * [mini-typescript-hero](https://github.com/angular-schule/mini-typescript-hero) ⭐ 4 | 🐛 2 | 🌐 TypeScript | 📅 2026-03-14 - A lightweight, modern VSCode extension that automatically manages your import statements.
@@ -745,12 +737,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Generators and Scaffolding
 
-* [abp](https://github.com/abpframework/abp) ⭐ 14,474 | 🐛 300 | 🌐 C# | 📅 2026-12-01 - Open‑source ASP.NET Core framework for enterprise apps with opinionated architecture.
-* [orval](https://github.com/orval-labs/orval) ⭐ 6,667 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-01 - Generate, validate, cache and mock in your frontend applications, based on your OpenAPI specification.
+* [abp](https://github.com/abpframework/abp) ⭐ 14,472 | 🐛 299 | 🌐 C# | 📅 2026-12-02 - Open‑source ASP.NET Core framework for enterprise apps with opinionated architecture.
+* [orval](https://github.com/orval-labs/orval) ⭐ 6,668 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-02 - Generate, validate, cache and mock in your frontend applications, based on your OpenAPI specification.
 * [teleport-code-generators](https://github.com/teleporthq/teleport-code-generators) ⭐ 1,118 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-25 - A collection of code generators for modern JavaScript applications.
 * [generator-jhipster-ionic](https://github.com/jhipster/generator-jhipster-ionic) ⭐ 195 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-01 - You can use it to generate an Ionic app that talks to a JHipster backend.
 * [ng-openapi](https://github.com/ng-openapi/ng-openapi) ⭐ 76 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-22 - Angular OpenAPI Client Generator.
-* [spiderly](https://github.com/filiptrivan/spiderly) ⭐ 60 | 🐛 234 | 🌐 C# | 📅 2026-12-01 - A `.NET` (C#) generator that turns your EF Core model into a customizable `.NET` and Angular app.
+* [spiderly](https://github.com/filiptrivan/spiderly) ⭐ 60 | 🐛 238 | 🌐 C# | 📅 2026-12-02 - A `.NET` (C#) generator that turns your EF Core model into a customizable `.NET` and Angular app.
 * [tmf](https://github.com/tripsnek/tmf) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-12 - A lightweight TypeScript port of Eclipse Modeling Framework (EMF) for model-driven, type-safe data models across Node.js, Java, and Angular/React.
 * [enterprise-java-saas-starter-kit](https://github.com/zukovlabs/enterprise-java-saas-starter-kit) ⭐ 14 | 🐛 0 | 🌐 Java | 📅 2026-10-12 - Production-ready SaaS starter with Java 21, Spring Boot 3.4, Angular 21 (Standalone + Signals), MSSQL, JWT auth, and Docker Compose.
 * [AutoFormsBuilderFilesGenerator](https://github.com/XHAlawa/AutoFormsBuilderFilesGenerator) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Generate Angular forms from OpenAPI/Swagger with `ng-openapi-gen`, featuring strong typing, validation, and UI helpers.
@@ -778,20 +770,20 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Internationalization
 
 * [ngx-translate](https://github.com/ngx-translate/core) ⭐ 4,661 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-30 - The internationalization (i18n) library for Angular.
-* [transloco](https://github.com/jsverse/transloco) ⭐ 2,289 | 🐛 162 | 🌐 TypeScript | 📅 2026-11-08 - The internationalization (i18n) library for Angular.
-* [transloco-keys-manager](https://github.com/jsverse/transloco/tree/master/libs/transloco-keys-manager) ⭐ 2,289 | 🐛 162 | 🌐 TypeScript | 📅 2026-11-08 - Extract translatable keys from projects that use Transloco.
-* [angular-intlayer](https://www.npmjs.com/package/angular-intlayer) - This [intlayer](https://github.com/aymericzip/intlayer) ⭐ 868 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 package allows you to internationalize your Angular application. It provides context providers and hooks for Angular internationalization.
-* [ngx-tolgee](https://github.com/tolgee/tolgee-js/tree/main/packages/ngx/projects/ngx-tolgee) ⭐ 261 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-27 - Web-based localization tool enabling users to translate directly in the Angular app they develop.
+* [transloco](https://github.com/jsverse/transloco) ⭐ 2,290 | 🐛 163 | 🌐 TypeScript | 📅 2026-11-08 - The internationalization (i18n) library for Angular.
+* [transloco-keys-manager](https://github.com/jsverse/transloco/tree/master/libs/transloco-keys-manager) ⭐ 2,290 | 🐛 163 | 🌐 TypeScript | 📅 2026-11-08 - Extract translatable keys from projects that use Transloco.
+* [angular-intlayer](https://www.npmjs.com/package/angular-intlayer) - This [intlayer](https://github.com/aymericzip/intlayer) ⭐ 868 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02 package allows you to internationalize your Angular application. It provides context providers and hooks for Angular internationalization.
+* [ngx-tolgee](https://github.com/tolgee/tolgee-js/tree/main/packages/ngx/projects/ngx-tolgee) ⭐ 261 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02 - Web-based localization tool enabling users to translate directly in the Angular app they develop.
 * [ng-extract-i18n-merge](https://github.com/daniel-sc/ng-extract-i18n-merge) ⭐ 224 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-20 - Extract and merge i18n xliff translation files for Angular projects.
 * [angular-i18next](https://github.com/Romanchuk/angular-i18next) ⭐ 135 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Angular integration for [i18next](https://www.i18next.com/).
 * [ngx-translate-messageformat-compiler](https://github.com/lephyrus/ngx-translate-messageformat-compiler) ⭐ 104 | 🐛 12 | 🌐 TypeScript | 📅 2026-06-24 - Compiler for `ngx-translate` that uses [messageformat.js](https://github.com/messageformat/messageformat) ⭐ 1,777 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-09 to compile translations using ICU syntax for handling pluralization and gender.
-* [I18N](https://github.com/soluling/I18N) ⭐ 80 | 🐛 72 | 🌐 C# | 📅 2026-11-30 - Soluling has implemented a collection of internationalization (I18N) APIs for `.NET`, Angular and Delphi.
+* [I18N](https://github.com/soluling/I18N) ⭐ 80 | 🐛 72 | 🌐 C# | 📅 2026-12-01 - Soluling has implemented a collection of internationalization (I18N) APIs for `.NET`, Angular and Delphi.
 * [localess](https://github.com/Lessify/localess) ⭐ 75 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-25 - A powerful translation management tool and content management system built using Angular and Firebase.
-* [Transifex](https://github.com/transifex/transifex-javascript/tree/master/packages/angular/projects/tx-native-angular-sdk) ⭐ 52 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-26 - You can easily localize Angular components using the [Transifex library extension](https://www.npmjs.com/package/@transifex/angular). This library extends the functionality of [Transifex Native JavaScript SDK](https://developers.transifex.com/docs/javascript-sdk).
+* [Transifex](https://github.com/transifex/transifex-javascript/tree/master/packages/angular/projects/tx-native-angular-sdk) ⭐ 52 | 🐛 10 | 🌐 JavaScript | 📅 2026-12-02 - You can easily localize Angular components using the [Transifex library extension](https://www.npmjs.com/package/@transifex/angular). This library extends the functionality of [Transifex Native JavaScript SDK](https://developers.transifex.com/docs/javascript-sdk).
 * [ngx-translate-lint](https://github.com/romanrostislavovich/ngx-translate-lint) ⭐ 34 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-03 - Simple CLI tools for check `ngx-translate` keys.
-* [ngx-translate-module-loader](https://github.com/larscom/ngx-translate-module-loader) ⭐ 34 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-30 - Highly configurable and flexible translations loader for `@ngx-translate/core`.
+* [ngx-translate-module-loader](https://github.com/larscom/ngx-translate-module-loader) ⭐ 34 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Highly configurable and flexible translations loader for `@ngx-translate/core`.
 * [angular-ecmascript-intl](https://github.com/json-derulo/angular-ecmascript-intl) ⭐ 19 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Contains pipes to transform internationalization data using Intl.\* browser APIs.
-* [intl-tel-input-ng](https://github.com/mpalourdio/intl-tel-input-ng) ⭐ 18 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-24 - An Angular component to easily integrate [intl-tel-input](https://github.com/jackocnr/intl-tel-input) ⭐ 8,261 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25.
+* [intl-tel-input-ng](https://github.com/mpalourdio/intl-tel-input-ng) ⭐ 18 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - An Angular component to easily integrate [intl-tel-input](https://github.com/jackocnr/intl-tel-input) ⭐ 8,262 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25.
 * [ngx-translate-cut](https://github.com/bartholomej/ngx-translate-cut) ⭐ 12 | 🐛 15 | 🌐 TypeScript | 📅 2026-06-07 - Angular pipe for cutting translations ✂️ 🌍 (plugin for `@ngx-translate`).
 * [ngx-directo](https://github.com/ahmaed0hakam/ngx-directo) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-29 - Angular 18+ Signals-based library for RTL/LTR directionality, Arabic localization, and Google Font orchestration.
 * [ngx-translate-routes](https://github.com/darioegb/ngx-translate-routes) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-27 - This service translates titles and route paths.
@@ -800,8 +792,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [localive](https://github.com/Arigatouz/localive) ⭐ 4 | 🐛 3 | 🌐 HTML | 📅 2026-06-30 - Update text directly inside running React, Vue, Angular, or Svelte apps, saving changes instantly to your locale files without searching JSON keys.
 * [ngx-translate-phraseapp](https://github.com/phrase/ngx-translate-phraseapp) ⭐ 4 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-01 - The official library for integrating [Phrase Strings In-Context Editor](https://support.phrase.com/hc/articles/5784095916188-In-Context-Editor-Strings) with `ngx-translate` in your Angular application.
 * [xlf-sync](https://github.com/atheodosiou/xlf-sync) ⭐ 4 | 🐛 2 | 🌐 TypeScript | 📅 2026-02-03 - A CLI tool for synchronizing Angular XLIFF (1.2 & 2.0) locale files.
-* [ngx-runtime-i18n](https://github.com/AshwinSathian/ngx-runtime-i18n) ⭐ 3 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-24 - Runtime internationalization for Angular — signals-first, SSR-safe, and framework-agnostic core.
-* [ngx-translate-version](https://github.com/Celtian/ngx-translate-version) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2025-11-15 - Angular module that provides version to your language files.
+* [ngx-runtime-i18n](https://github.com/AshwinSathian/ngx-runtime-i18n) ⭐ 3 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01 - Runtime internationalization for Angular — signals-first, SSR-safe, and framework-agnostic core.
 * [KeyLint](https://github.com/Wigtertainment-Ltd/key-lint) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-23 - Catch missing, unused and inconsistent Angular translation keys before they reach production.
 * [ngx-easy-i18n-js](https://github.com/gabrie-allaigre/ngx-easy-i18n-js) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-19 - The easy internationalization (i18n) library for Angular.
 * [ngx-i18n-extract-regex-cli](https://github.com/Celtian/ngx-i18n-extract-regex-cli) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-29 - Tool for extracting translations from Angular app using regex.
@@ -822,17 +813,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Linting
 
-* [angular-eslint](https://github.com/angular-eslint/angular-eslint) ⭐ 1,794 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30 - Monorepo for all the tooling which enables ESLint to lint Angular projects.
+* [angular-eslint](https://github.com/angular-eslint/angular-eslint) ⭐ 1,794 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-02 - Monorepo for all the tooling which enables ESLint to lint Angular projects.
 * [eslint-config-neon](https://github.com/iCrawl/eslint-config-neon) ⭐ 61 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-23 - A comprehensive shareable ESLint configuration.
 * [angular-estree-parser](https://github.com/prettier/angular-estree-parser) ⭐ 18 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-22 - A parser that converts Angular template expressions and bindings into an ESTree-compatible AST.
 * [linters](https://github.com/developer239/linters) ⭐ 11 | 🐛 13 | 🌐 JavaScript | 📅 2026-07-05 - Collection of super strict configurations for ESLint / StyleLint and other code quality tools.
 * [@ni/javascript-styleguide](https://github.com/ni/javascript-styleguide) ⭐ 9 | 🐛 26 | 🌐 JavaScript | 📅 2026-11-18 -  NI's JavaScript and TypeScript linter rules for ESLint.
 * [eslint-plugin-angular-modern](https://github.com/cyrilletuzi/eslint-plugin-angular-modern) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - ESLint rules for modern and safe Angular.
+* [shadcn-lint-angular](https://github.com/ChernyshovA/shadcn-lint-angular) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Checks Tailwind design system rules in Angular templates and suggests fixes based on your theme and component variants.
 * [eslint-config-angular-strict](https://github.com/Jbz797/eslint-config-angular-strict) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Modern ESLint configuration with strict rules for Angular development.
 * [eslint-plugin-ng-module-sort](https://github.com/ducktordanny/eslint-plugin-ng-module-sort) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-12 - Auto-sorts Angular and NestJS module arrays to keep your modules clean and organized.
-* [shadcn-lint-angular](https://github.com/ChernyshovA/shadcn-lint-angular) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Checks Tailwind design system rules in Angular templates and suggests fixes based on your theme and component variants.
 * [eslint-config-spartan](https://github.com/glitch452/eslint-config-spartan) ⭐ 4 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - An opinionated ESLint configuration with separate configs (called mixins) for various eslint plugins.
-* [stylelint-angular-inline-styles](https://github.com/artembelik/stylelint-angular-inline-styles) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - This package lets Stylelint check and fix string literals in `@Component({ styles })` on top-level classes.
+* [stylelint-angular-inline-styles](https://github.com/artembelik/stylelint-angular-inline-styles) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - This package lets Stylelint check and fix string literals in `@Component({ styles })` on top-level classes.
 * [eslint-config-angular](https://github.com/noneforge/eslint-config-angular) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-07 - Comprehensive Angular ESLint configuration with TypeScript support, component/template rules, accessibility, and CSS linting.
 * [ngx-html-bridge-markuplint](https://github.com/nagashimam/ngx-html-bridge-markuplint) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-02 - This library links Markuplint to Angular templates by reverse‑compiling them into HTML, enabling accurate linting with proper source‑mapped reporting.
 * [lint-a-lot](https://github.com/JanKru/lint-a-lot) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-22 - An opinionated ESLint and Stylelint configuration for Angular projects using modern Flat Config.
@@ -845,11 +836,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Performance
 
 * [sonda](https://github.com/filipsobol/sonda) ⭐ 790 | 🐛 15 | 🌐 TypeScript | 📅 2026-09-28 - Universal visualizer and analyzer for JavaScript and CSS.
-* [microwave](https://github.com/jscutlery/devkit/tree/main/packages/microwave) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - Optimize Angular change detection effortlessly.
+* [microwave](https://github.com/jscutlery/devkit/tree/main/packages/microwave) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - Optimize Angular change detection effortlessly.
 * [detective](https://github.com/angular-architects/detective) ⭐ 169 | 🐛 18 | 🌐 TypeScript | 📅 2026-06-06 - Uses forensic code analysis at the architectural level to reveal hidden patterns within your codebase.
 * [ng-event-plugins](https://github.com/taiga-family/ng-event-plugins) ⭐ 103 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A tiny library for optimizing change detection cycles for performance sensitive events.
 * [ngx-unused](https://github.com/wgrabowski/ngx-unused) ⭐ 42 | 🐛 6 | 🌐 TypeScript | 📅 2026-03-29 - Find declared but unused Angular classes in your codebase.
-* [hawkeye](https://github.com/angular-experts-io/hawkeye) ⭐ 18 | 🐛 3 | 🌐 HTML | 📅 2025-01-10 - A tool that visualizes and optimizes JavaScript bundles, revealing modules, dependencies, and assets affecting performance.
 * [rere-benchmark](https://github.com/NullVoxPopuli/rere-benchmark) ⭐ 15 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-04 - Performance benchmark evaluating reactivity and rendering across frontend frameworks.
 * [ng-reactive-lint](https://github.com/Shrinivassab/ng-reactive-lint) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-08 - An Angular-specific linter enforcing optimal reactivity patterns with Signals and RxJS.
 * [ngx-performance-diagnostics](https://github.com/maciekv/ngx-performance-diagnostics) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-11 - Spot performance bottlenecks, excessive change‑detection cycles, and memory leaks in Angular apps with zero setup.
@@ -864,7 +854,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [angular-compile](https://github.com/patrikx3/angular-compile) ⭐ 89 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-06 - Angular Dynamic Compile. Convert strings to Angular components.
 * [runtime-config-loader](https://github.com/pjlamb12/runtime-config-loader) ⭐ 36 | 🐛 22 | 🌐 TypeScript | 📅 2026-05-27 - Angular library that provides an easy way to load a configuration JSON file for runtime configuration.
 * [ng-noop](https://github.com/joeskeen/ng-noop) ⭐ 13 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-14 - A minimal, DOM‑less Angular platform for custom runtimes, CLIs, servers, and experimental renderers.
-* [ng-eval](https://github.com/zvenigora/ng-eval) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Expression parsing and evaluation for Angular applications.
+* [ng-eval](https://github.com/zvenigora/ng-eval) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Expression parsing and evaluation for Angular applications.
 * [deepequalspure](https://github.com/puckowski/deepequalspure) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-01-20 - JavaScript object deep equals service for Angular projects.
 * [dx-bind-js](https://github.com/okzgn/dx-bind-js) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-31 - A lightweight, framework-agnostic, zero-dependency utility designed to simplify dynamic dependency injection and property binding.
 * [ngx-api-mimic](https://github.com/mateuszbilicz/ngx-api-mimic) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-08 - This library allows you to mock data and simulate a fake API using Angular’s HTTP Interceptor.
@@ -874,21 +864,18 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### SEO
 
-* [unhead](https://github.com/unjs/unhead) ⭐ 1,313 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-01 - Full-stack `<head>` management for Angular applications.
+* [unhead](https://github.com/unjs/unhead) ⭐ 1,314 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-02 - Full-stack `<head>` management for Angular applications.
 * [Angular SEO](https://github.com/ganatan/angular-seo) ⭐ 77 | 🐛 11 | 🌐 HTML | 📅 2026-06-25 - Angular & React Examples SEO (Search engine optimization).
 * [ngx-seo-kit](https://github.com/CesurPolat/ngx-seo-kit) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-02 - A type-safe SEO toolkit that generates `sitemap.xml` and `robots.txt` files for Angular applications at build time.
 * [@davidlj95/ngx-meta](https://ngx-meta.dev) - Quickly set Angular site metadata (meta tags, Open Graph, X Cards, JSON-LD) with SSR support.
 
 ### Styling
 
-* [panda](https://github.com/chakra-ui/panda) ⭐ 6,264 | 🐛 11 | 🌐 Rust | 📅 2026-12-01 - Easily use Panda, CSS-in-JS Framework, with Angular with its dedicated [integration](https://panda-css.com/docs/get-started/angular).
+* [panda](https://github.com/chakra-ui/panda) ⭐ 6,264 | 🐛 5 | 🌐 Rust | 📅 2026-12-01 - Easily use Panda, CSS-in-JS Framework, with Angular with its dedicated [integration](https://panda-css.com/docs/get-started/angular).
 * [ngx-mq](https://github.com/martsinlabs/ngx-mq) ⭐ 61 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-05 - A declarative library that uses signals and the native [matchMedia API](https://developer.mozilla.org/en-US/docs/Web/API/Window/matchMedia) to manage media queries, with built-in breakpoint presets for Tailwind, Bootstrap, and Angular Material.
 * [prime-ng-theme-fe](https://github.com/mkccl/prime-ng-theme-fe) ⭐ 50 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-26 - A visual theme designer for PrimeNG.
 * [tokiforge](https://github.com/TokiForge/tokiforge) ⭐ 33 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Framework-agnostic design token engine for React, Vue, Angular, Svelte & vanilla JS.
-* [Angular-Material-Tailwind-Integration](https://github.com/adandedjan-stephane/Angular-Material-Tailwind-Integration) ⭐ 19 | 🐛 0 | 🌐 CSS | 📅 2025-09-12 - A stable, themeable set of CSS custom properties mapping Material Design System tokens to Tailwind CSS utility classes.
-* [Super JSS](https://github.com/rsantoyo-dev/super-jss-workspace) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-04 - A tiny Angular runtime library that generates atomic CSS with breakpoints and theming.
 * [themvora](https://github.com/themvora/themvora) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - A framework-agnostic theming runtime with semantic tokens, theme families, SSR-safe integrations, transitions, scoped themes, adapters, and CLI tooling.
-* [ngx-classed](https://github.com/lukonik/ngx-classed) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-26 - A library allows you to dynamically add or remove classes based on state.
 * [ngx-css](https://github.com/squidit/ngx-css) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-07-28 - An Angular abstraction for [Squid CSS](https://github.com/squidit/css) ⭐ 1 | 🐛 1 | 🌐 CSS | 📅 2026-06-01.
 * [ngx-theme-stack](https://github.com/WanderleeDev/ngx-theme-stack) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-06 - Modern, SSR-safe Angular library for managing dark mode, light mode, and custom themes via Angular Signals.
 * [ngx-themes-plus](https://github.com/fzankl/ngx-themes-plus) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-03 - An Angular theme engine with an integrated switcher that supports system preferences and custom themes.
@@ -903,26 +890,26 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Authentication
 
-* [appwrite](https://github.com/appwrite/appwrite) ⭐ 58,692 | 🐛 629 | 🌐 TypeScript | 📅 2026-12-01 - Integrate your [Angular app](https://appwrite.io/docs/quick-starts/angular) with [Appwrite](https://appwrite.io/) for auth, database, storage, functions, and more.
-* [hanko](https://github.com/teamhanko/hanko) ⭐ 9,081 | 🐛 83 | 🌐 Go | 📅 2026-12-01 - Follow this [quickstart](https://docs.hanko.io/quickstarts/frontend/angular) to integrate [Hanko](https://www.hanko.io/), an open source authentication and user management solution, into your Angular app.
-* [angularfire](https://github.com/angular/angularfire) ⭐ 7,792 | 🐛 166 | 🌐 TypeScript | 📅 2026-11-27 - Angular + Firebase.
-* [msal-angular](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular) ⭐ 4,154 | 🐛 212 | 🌐 TypeScript | 📅 2026-12-01 - Authenticates users via Microsoft or social accounts and acquires tokens for secure Microsoft services like [Graph](https://developer.microsoft.com/en-us/graph).
+* [appwrite](https://github.com/appwrite/appwrite) ⭐ 58,756 | 🐛 637 | 🌐 TypeScript | 📅 2026-12-02 - Integrate your [Angular app](https://appwrite.io/docs/quick-starts/angular) with [Appwrite](https://appwrite.io/) for auth, database, storage, functions, and more.
+* [hanko](https://github.com/teamhanko/hanko) ⭐ 9,082 | 🐛 81 | 🌐 Go | 📅 2026-12-01 - Follow this [quickstart](https://docs.hanko.io/quickstarts/frontend/angular) to integrate [Hanko](https://www.hanko.io/), an open source authentication and user management solution, into your Angular app.
+* [angularfire](https://github.com/angular/angularfire) ⭐ 7,792 | 🐛 164 | 🌐 TypeScript | 📅 2026-12-02 - Angular + Firebase.
+* [msal-angular](https://github.com/AzureAD/microsoft-authentication-library-for-js/tree/dev/lib/msal-angular) ⭐ 4,157 | 🐛 216 | 🌐 TypeScript | 📅 2026-12-02 - Authenticates users via Microsoft or social accounts and acquires tokens for secure Microsoft services like [Graph](https://developer.microsoft.com/en-us/graph).
 * [angular2-jwt](https://github.com/auth0/angular2-jwt) ⭐ 2,619 | 🐛 30 | 🌐 TypeScript | 📅 2026-10-26 - Helper library for handling JWTs in Angular apps.
 * [angular-oauth2-oidc](https://github.com/manfredsteyer/angular-oauth2-oidc) ⭐ 1,982 | 🐛 313 | 🌐 TypeScript | 📅 2026-07-05 - Support for OAuth 2 and OpenId Connect (OIDC) in Angular.
-* [angular-auth-oidc-client](https://github.com/damienbod/angular-auth-oidc-client) ⭐ 1,234 | 🐛 282 | 🌐 TypeScript | 📅 2026-12-01 - NPM package for OpenID Connect, OAuth Code Flow with PKCE, Refresh tokens, and Implicit Flow.
-* [keycloak-angular](https://github.com/mauriciovigolo/keycloak-angular) ⭐ 863 | 🐛 53 | 🌐 TypeScript | 📅 2026-09-28 - Easy Keycloak setup for Angular applications.
+* [angular-auth-oidc-client](https://github.com/damienbod/angular-auth-oidc-client) ⭐ 1,234 | 🐛 284 | 🌐 TypeScript | 📅 2026-12-01 - NPM package for OpenID Connect, OAuth Code Flow with PKCE, Refresh tokens, and Implicit Flow.
+* [keycloak-angular](https://github.com/mauriciovigolo/keycloak-angular) ⭐ 863 | 🐛 55 | 🌐 TypeScript | 📅 2026-09-28 - Easy Keycloak setup for Angular applications.
 * [angularx-social-login](https://github.com/abacritt/angularx-social-login) ⭐ 661 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-28 - Social login and authentication module for Angular 17.
 * [angular-authentication](https://github.com/nikosanif/angular-authentication) ⭐ 292 | 🐛 2 | 🌐 TypeScript | 📅 2026-01-22 - An Angular application that demonstrates best practices for user authentication & authorization flows.
 * [@serhiisol/ngx-auth](https://github.com/serhiisol/ngx-auth) ⭐ 238 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-31 - Angular 20+ Authentication Module.
-* [auth0-angular](https://github.com/auth0/auth0-angular) ⭐ 202 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Auth0 SDK for Angular Single Page Applications.
+* [auth0-angular](https://github.com/auth0/auth0-angular) ⭐ 202 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 - Auth0 SDK for Angular Single Page Applications.
 * [passlock](https://github.com/passlock-dev/passlock) ⭐ 190 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Frictionless passkey authentication for Angular and other frameworks.
-* [ngx-better-auth](https://github.com/thomasorgeval/ngx-better-auth) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-26 - An Angular 20+ wrapper for [Better Auth](https://github.com/better-auth/better-auth) ⭐ 30,948 | 🐛 1,010 | 🌐 TypeScript | 📅 2026-11-30. Provides reactive session handling with signals, clean DI provider setup with observables, and modern guards.
+* [ngx-better-auth](https://github.com/thomasorgeval/ngx-better-auth) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-26 - An Angular 20+ wrapper for [Better Auth](https://github.com/better-auth/better-auth) ⭐ 30,964 | 🐛 1,014 | 🌐 TypeScript | 📅 2026-12-02. Provides reactive session handling with signals, clean DI provider setup with observables, and modern guards.
 * [@badisi/ngx-auth](https://github.com/Badisi/auth-js/tree/main/libs/ngx-auth) ⭐ 16 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-15 - Authentication and authorization support for Angular based desktop and mobile applications.
 * [frontegg-angular](https://github.com/frontegg/frontegg-angular) ⭐ 5 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-26 - Hosted login SDK for Angular; see the [quickstart](https://developers.frontegg.com/ciam/sdks/frontend/angular/hosted-login).
 * [omni-auth](https://github.com/ngx-addons/omni-auth) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-17 - Angular authentication library providing core functionality for authentication flows, guards, and error handling.
 * [awesome-angular-auth](https://github.com/awesome-lang-auth/awesome-angular-auth) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-08 - Angular Interceptor and Guards for [awesome-node-auth](https://github.com/awesome-lang-auth/awesome-node-auth) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-12.
 * [ngx-auth-client](https://github.com/ismailza/ngx-auth-client) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - Angular authentication layer providing signal-based state management, functional route protection, and Keycloak integration.
-* [ngxfire](https://github.com/teve-no/ngxfire) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Zoneless AngularFire replacement.
+* [ngxfire](https://github.com/teve-no/ngxfire) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Zoneless AngularFire replacement.
 * [ngx-webauthn](https://github.com/JonnyHeavey/ngx-webauthn) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-29 - An Angular library offering a type-safe, streamlined abstraction of the native WebAuthn API, with built-in support for standard types and optional presets for common use cases.
 * [authon-sdk](https://github.com/mikusnuz/authon-sdk/tree/main/packages/angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14 - Angular SDK for [Authon](https://authon.dev/) — service, guard, and interceptor.
 * [ngx-cognito-auth](https://github.com/SamsonGross/ngx-cognito-auth) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Angular 21+ library for AWS Cognito authentication using the OAuth 2.0 Authorization Code flow with PKCE.
@@ -941,7 +928,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [google-pay-button](https://github.com/google-pay/google-pay-button) ⭐ 308 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-13 - Google Pay button - React, Angular, and custom element.
 * [ngx-stripe](https://github.com/richnologies/ngx-stripe) ⭐ 243 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Angular bindings for StripeJS and [Stripe Elements](https://stripe.com/docs/stripe-js).
-* [openreceive](https://github.com/openreceive/openreceive) ⭐ 32 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control ([website](https://openreceive.org)).
+* [openreceive](https://github.com/openreceive/openreceive) ⭐ 32 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-02 - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control ([website](https://openreceive.org)).
 * [adyen-angular-online-payments](https://github.com/adyen-examples/adyen-angular-online-payments) ⭐ 13 | 🐛 12 | 🌐 TypeScript | 📅 2026-06-16 - Accept payments on your Angular/Express-based website with cards, wallets, and key local payment methods.
 * [ngx-mp-payments](https://github.com/JosemaCeballos/ngx-mp-payments) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Angular library for integration with [Mercado Pago](https://www.mercadopago.com.ar/).
 * [solidgate](https://github.com/solidgate-tech/angular-sdk) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - With its Angular SDK, you can add Solidgate Payment Form.
@@ -951,14 +938,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Role-Based Access Control
 
-* [casl-angular](https://github.com/stalniy/casl/tree/master/packages/casl-angular) ⭐ 7,124 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - Module which integrates isomorphic permissions management library [CASL](https://github.com/stalniy/casl) ⭐ 7,124 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 with Angular.
+* [casl-angular](https://github.com/stalniy/casl/tree/master/packages/casl-angular) ⭐ 7,127 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02 - Module which integrates isomorphic permissions management library [CASL](https://github.com/stalniy/casl) ⭐ 7,127 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02 with Angular.
 * [ngx-permissions](https://github.com/AlexKhymenko/ngx-permissions) ⭐ 946 | 🐛 29 | 🌐 TypeScript | 📅 2025-12-30 - Permission and roles based access control for your Angular applications(AOT, lazy modules compatible).
 * [urbac](https://github.com/kasoir/urbac) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-10 - A complete, production-ready boilerplate designed to help you scaffold secure, multi-level access control systems in minutes.
 * [ngxsmk-gatekeeper](https://github.com/NGXSMK/ngxsmk-gatekeeper) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-05 - A lightweight, developer‑friendly middleware engine for Angular that secures routes and HTTP requests through one composable setup.
-* [ngx-signal-permissions](https://github.com/levart/ngx-signal-permissions) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-27 - A modern, signal-based Angular library for managing permissions and roles with full TypeScript support.
 * [ng-ability](https://github.com/topaxi/ng-ability) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-12 - Define access control lists in Angular.
 * [rulegate](https://github.com/fotbiler-lab/rulegate) ⭐ 1 | 🐛 6 | 🌐 C# | 📅 2026-10-31 - Local-first, provider-independent authorization for `.NET` and Angular.
-* [SailPoint Angular SDK](https://github.com/sailpoint-oss/angular-sdk) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Use this SDK to interface between [SailPoint](https://developer.sailpoint.com/) APIs and your Angular applications.
+* [SailPoint Angular SDK](https://github.com/sailpoint-oss/angular-sdk) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Use this SDK to interface between [SailPoint](https://developer.sailpoint.com/) APIs and your Angular applications.
 * [nblocks](https://www.nblocks.dev/) - A control center for seamless management of Authentication, Payments, Subscriptions, Feature, and Role management.
 * [permit](https://www.permit.io/) - An authorization-as-a-service solution that can be used with [Angular](https://www.permit.io/blog/how-to-implement-role-based-access-control-rbac-in-angular).
 
@@ -980,8 +966,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### NgRx
 
-* [Official GitHub repository](https://github.com/ngrx/platform) ⭐ 8,341 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-25 - Reactive State for Angular.
-* [angular-ngrx-nx-realworld-example-app](https://github.com/stefanoslig/angular-ngrx-nx-realworld-example-app) ⭐ 1,042 | 🐛 31 | 🌐 TypeScript | 📅 2026-08-05 - Real world application built with Angular 21, NgRx 21, and Nx 22.
+* [Official GitHub repository](https://github.com/ngrx/platform) ⭐ 8,340 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-25 - Reactive State for Angular.
+* [angular-ngrx-nx-realworld-example-app](https://github.com/stefanoslig/angular-ngrx-nx-realworld-example-app) ⭐ 1,041 | 🐛 31 | 🌐 TypeScript | 📅 2026-08-05 - Real world application built with Angular 21, NgRx 21, and Nx 22.
 * [ngrx-store-localstorage](https://github.com/btroncone/ngrx-store-localstorage) ⭐ 626 | 🐛 52 | 🌐 TypeScript | 📅 2026-01-02 - Simple syncing between `@ngrx/store` and local storage.
 * [ngrx-course](https://github.com/angular-university/ngrx-course) ⭐ 426 | 🐛 19 | 🌐 TypeScript | 📅 2026-09-30 - Angular University Complete Guide.
 * [ngrx-toolkit](https://github.com/ngrx-toolkit/core) ⭐ 331 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-14 - Various Extensions for the NgRx Signal Store.
@@ -989,7 +975,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngrx-immer](https://github.com/timdeschryver/ngrx-immer) ⭐ 124 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-05 - Immer wrappers around NgRx methods createReducer, on, and ComponentStore.
 * [ngrx-traits](https://github.com/gabrielguerrero/ngrx-traits) ⭐ 114 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-07 - A library to help you compose and reuse a set of NgRx actions, selectors, effects, and reducers across your app.
 * [ngrx-rtk-query](https://github.com/SaulMoro/ngrx-rtk-query) ⭐ 70 | 🐛 4 | 🌐 TypeScript | 📅 2026-05-07 - Make RTK Query with Hooks works in Angular Applications.
-* [ngrx-store-storagesync](https://github.com/larscom/ngrx-store-storagesync) ⭐ 41 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-30 - Highly configurable state sync library between localStorage/sessionStorage and `@ngrx/store`.
+* [ngrx-store-storagesync](https://github.com/larscom/ngrx-store-storagesync) ⭐ 41 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - Highly configurable state sync library between localStorage/sessionStorage and `@ngrx/store`.
 * [store-service](https://github.com/ngxp/store-service) ⭐ 24 | 🐛 17 | 🌐 TypeScript | 📅 2026-04-08 - Adds an abstraction layer / facade between Angular components and the NgRx store.
 * [SmartNgRX](https://github.com/DaveMBush/SmartNgRX) ⭐ 16 | 🐛 6 | 🌐 TypeScript | 📅 2026-10-13 - A library that simplifies CRUD operations by abstracting NgRx, while still leveraging and supporting existing NgRx code.
 * [ngx-signal-store-query](https://github.com/k3nsei/ngx-signal-store-query) ⭐ 8 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Signal Store feature that bridges with [Angular Query](https://tanstack.com/query/latest/docs/framework/angular/overview).
@@ -1006,8 +992,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### NGXS
 
-* [Official GitHub repository](https://github.com/ngxs/store) ⭐ 3,540 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-30 - NGXS aims to simplify state management with minimal boilerplate and maintenance.
-* [emitter](https://github.com/ngxs-labs/emitter) ⭐ 109 | 🐛 11 | 🌐 TypeScript | 📅 2025-05-13 - New pattern that provides the opportunity to feel free from actions.
+* [Official GitHub repository](https://github.com/ngxs/store) ⭐ 3,539 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-02 - NGXS aims to simplify state management with minimal boilerplate and maintenance.
 * [actions-executing](https://github.com/ngxs-labs/actions-executing) ⭐ 28 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-12 - This plugin allows you to easily know if an action is being executed and control UI elements or control flow of your code to execute.
 * [firestore-plugin](https://github.com/ngxs-labs/firestore-plugin) ⭐ 20 | 🐛 4 | 🌐 TypeScript | 📅 2026-08-03 - Firestore plugin for NGXS.
 * [ngxs-synchronizers](https://github.com/lVlyke/ngxs-synchronizers) ⭐ 7 | 🐛 8 | 🌐 TypeScript | 📅 2026-05-08 - Simplifies synchronizing your NGXS-based application state with external data sources.
@@ -1017,13 +1002,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Other State Libraries
 
-* [TanStack Query](https://github.com/TanStack/query) ⭐ 50,732 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-30 - Powerful asynchronous state management, server-state utilities and data fetching for the web.
-* [xstate](https://github.com/statelyai/xstate) ⭐ 30,592 | 🐛 90 | 🌐 TypeScript | 📅 2026-12-01 - Actor-based state management & orchestration for complex app logic.
-* [@tanstack/angular-db](https://github.com/TanStack/db/tree/main/packages/angular-db) ⭐ 3,998 | 🐛 233 | 🌐 TypeScript | 📅 2026-12-01 - Angular hooks for TanStack DB, a reactive client store that lets you build fast, sync‑driven apps with a backend‑agnostic real‑time data layer.
+* [TanStack Query](https://github.com/TanStack/query) ⭐ 50,779 | 🐛 140 | 🌐 TypeScript | 📅 2026-12-01 - Powerful asynchronous state management, server-state utilities and data fetching for the web.
+* [xstate](https://github.com/statelyai/xstate) ⭐ 30,601 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-02 - Actor-based state management & orchestration for complex app logic.
+* [@tanstack/angular-db](https://github.com/TanStack/db/tree/main/packages/angular-db) ⭐ 3,998 | 🐛 234 | 🌐 TypeScript | 📅 2026-12-02 - Angular hooks for TanStack DB, a reactive client store that lets you build fast, sync‑driven apps with a backend‑agnostic real‑time data layer.
 * [state-adapt](https://github.com/state-adapt/state-adapt) ⭐ 307 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Declarative, incremental state management library.
-* [exome](https://github.com/Marcisbee/exome) ⭐ 282 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-16 - Simple proxy based state manager for deeply nested states, works with Angular Signals and RxJS.
+* [exome](https://github.com/Marcisbee/exome) ⭐ 282 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Simple proxy based state manager for deeply nested states, works with Angular Signals and RxJS.
 * [mini-rx](https://github.com/mini-rx/mini-rx) ⭐ 169 | 🐛 22 | 🌐 TypeScript | 📅 2026-07-17 - Reactive state management platform.
-* [editate](https://github.com/inokawa/editate) ⭐ 135 | 🐛 48 | 🌐 TypeScript | 📅 2026-11-30 - An experimental, type-safe, framework agnostic and small (5kB+) contenteditable state manager.
+* [editate](https://github.com/inokawa/editate) ⭐ 135 | 🐛 47 | 🌐 TypeScript | 📅 2026-12-01 - An experimental, type-safe, framework agnostic and small (5kB+) contenteditable state manager.
 * [tansu](https://github.com/AmadeusITGroup/tansu) ⭐ 100 | 🐛 10 | 🌐 TypeScript | 📅 2025-11-02 - A lightweight, push-based state management library. It works well with [the Angular ecosystem](https://amadeusitgroup.github.io/tansu/#md:tansu-works-well-with-the-angular-ecosystem).
 * [coaction](https://github.com/coactionjs/coaction) ⭐ 88 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-11 - An efficient and flexible state management library for building high-performance, multithreading web applications.
 * [@tethys/store](https://github.com/worktile/store) ⭐ 61 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-20 - A mini, yet powerful state management library for Angular.
@@ -1033,17 +1018,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-collection](https://github.com/e-oz/ngx-collection) ⭐ 33 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - Collection State Management Service for Angular.
 * [signaltree](https://github.com/JBorgia/signaltree) ⭐ 22 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-24 - A powerful, type-safe, modular signal-based state management solution for Angular applications.
 * [@ng-state/store](https://github.com/ng-state/store) ⭐ 14 | 🐛 6 | 🌐 TypeScript | 📅 2026-04-23 - RxJS and Immer (or ImmutableJs) powered nested state management for Angular applications inspired by NgRx.
-* [ngx-stashr](https://github.com/nulzo/ngx-stashr) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-31 - A lightweight, signal-driven state management library for Angular 21, inspired by React’s [Zustand](https://github.com/pmndrs/zustand) ⭐ 59,092 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30.
+* [ngx-stashr](https://github.com/nulzo/ngx-stashr) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-31 - A lightweight, signal-driven state management library for Angular 21, inspired by React’s [Zustand](https://github.com/pmndrs/zustand) ⭐ 59,131 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30.
 * [ngx-sherlock](https://github.com/politie/ngx-sherlock) ⭐ 6 | 🐛 20 | 🌐 TypeScript | 📅 2026-09-13 - An Angular tooling library to be used with the [@politie/sherlock](https://github.com/politie/sherlock) ⭐ 39 | 🐛 13 | 🌐 TypeScript | 📅 2026-10-17 distributed reactive state management library.
 * [craft-ts](https://github.com/craft-ts/craft-ts) ⭐ 5 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - A Signal-based Angular toolkit for modeling state, asynchronous work, services, forms, dependency injection, and routes with explicit dependencies and strong TypeScript inference.
-* [ng-simple-state-management](https://github.com/LionMarc/ng-simple-state-management) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Simple state management implementation for Angular applications.
+* [ng-simple-state-management](https://github.com/LionMarc/ng-simple-state-management) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Simple state management implementation for Angular applications.
 * [flurryx](https://github.com/fmflurry/flurryx) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-04 - A signal-first reactive state toolkit for Angular that bridges RxJS streams into structured, cache-aware stores.
 * [ngStato](https://github.com/becher/ngStato) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-13 - State management for Angular that uses async/await instead of RxJS.
 * [sdux-vault](https://github.com/sdux-vault/vault) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-13 - A framework-agnostic, deterministic state management system.
 * [ngx-mxstore](https://github.com/MaxxtonGroup/ngx-mxstore) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-29 - Simplifies state management by moving logic into pure, testable methods and connecting components to the store via decorators.
 * [rs-x](https://github.com/robert-sanders-software-ontwikkeling/rs-x) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-14 - A reactive engine that unifies sync and async data into one transparent model, giving Angular fine‑grained automatic change detection without manual async handling.
 * [ngx-state-crafter](https://github.com/irvrodflo/ngx-state-crafter) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-22 - A lightweight, signal‑driven state library for Angular with a clean, boilerplate‑free API.
-* [homeostate](https://github.com/mixedrays/homeostate) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Keep the store you already use in sync with any CRDT.
+* [homeostate](https://github.com/mixedrays/homeostate) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Keep the store you already use in sync with any CRDT.
 * [soucouyant](https://github.com/julienetie/soucouyant) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - A simple, framework-agnostic JavaScript state management library with optional time travel and animation support.
 * [chain-store](https://github.com/graverok/chain-store) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - Event-based state manager with an Angular adapter.
 * [ngx-simple-signal-store](https://github.com/adamcsk1/ngx-simple-signal-store) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 - A simple way to create signal stores with a read-only interface.
@@ -1062,13 +1047,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### E2E
 
-* [Puppeteer Angular Schematic](https://pptr.dev/guides/ng-schematics) - Adds [Puppeteer-based](https://github.com/puppeteer/puppeteer) ⭐ 95,924 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-30 e2e tests to your Angular project.
-* [playwright-mcp](https://github.com/microsoft/playwright-mcp) ⭐ 40,370 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright.
-* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,531 | 🐛 156 | 🌐 TypeScript | 📅 2026-12-01 - End-to-end testing with natural-language agent steps and locator assertions, with an Angular example.
-* [webdriverio](https://github.com/webdriverio/webdriverio) ⭐ 9,887 | 🐛 294 | 🌐 TypeScript | 📅 2026-12-01 - Next-gen browser and mobile automation test framework for Node.js.
-* [serenity-js](https://github.com/serenity-js/serenity-js) ⭐ 624 | 🐛 105 | 🌐 TypeScript | 📅 2026-12-01 - A TypeScript-native acceptance testing framework that gives your Playwright Test, WebdriverIO, or Cucumber test suite the architecture it needs to scale.
-* [cypress-harness](https://github.com/jscutlery/devkit/tree/main/packages/cypress-harness) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - This library provides Cypress support to Component Test Harnesses.
-* [twd](https://github.com/BRIKEV/twd) ⭐ 69 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - In‑browser test runner with instant feedback, Testing Library support, Vite discovery, and built‑in API mocking—framework‑agnostic and easy to use in Angular.
+* [Puppeteer Angular Schematic](https://pptr.dev/guides/ng-schematics) - Adds [Puppeteer-based](https://github.com/puppeteer/puppeteer) ⭐ 95,934 | 🐛 185 | 🌐 TypeScript | 📅 2026-12-02 e2e tests to your Angular project.
+* [playwright-mcp](https://github.com/microsoft/playwright-mcp) ⭐ 40,428 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-01 - A Model Context Protocol (MCP) server that provides browser automation capabilities using Playwright.
+* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,600 | 🐛 144 | 🌐 TypeScript | 📅 2026-12-02 - End-to-end testing with natural-language agent steps and locator assertions, with an Angular example.
+* [webdriverio](https://github.com/webdriverio/webdriverio) ⭐ 9,891 | 🐛 299 | 🌐 TypeScript | 📅 2026-12-02 - Next-gen browser and mobile automation test framework for Node.js.
+* [serenity-js](https://github.com/serenity-js/serenity-js) ⭐ 624 | 🐛 106 | 🌐 TypeScript | 📅 2026-12-02 - A TypeScript-native acceptance testing framework that gives your Playwright Test, WebdriverIO, or Cucumber test suite the architecture it needs to scale.
+* [cypress-harness](https://github.com/jscutlery/devkit/tree/main/packages/cypress-harness) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - This library provides Cypress support to Component Test Harnesses.
+* [twd](https://github.com/BRIKEV/twd) ⭐ 69 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02 - In‑browser test runner with instant feedback, Testing Library support, Vite discovery, and built‑in API mocking—framework‑agnostic and easy to use in Angular.
 * [playwright-coverage](https://github.com/bgotink/playwright-coverage) ⭐ 51 | 🐛 9 | 🌐 TypeScript | 📅 2025-03-10 - Report coverage on Playwright tests using v8 coverage, without requiring any instrumentation.
 * [ngx-playwright](https://github.com/bgotink/ngx-playwright) ⭐ 30 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-19 - Tools to run Playwright e2e tests in an Angular workspace.
 * [playwright-ng-schematics](https://github.com/jfgreffier/playwright-ng-schematics) ⭐ 21 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-07 - Adds Playwright Test to your Angular project.
@@ -1082,14 +1067,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Component
 
-* [ts-jest](https://github.com/kulshekhar/ts-jest) ⭐ 7,069 | 🐛 76 | 🌐 TypeScript | 📅 2026-12-01 - A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript.
+* [ts-jest](https://github.com/kulshekhar/ts-jest) ⭐ 7,068 | 🐛 77 | 🌐 TypeScript | 📅 2026-12-01 - A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript.
 * [jest-preview](https://github.com/nvh95/jest-preview) ⭐ 2,388 | 🐛 50 | 🌐 TypeScript | 📅 2026-04-25 - Debug your Jest tests. Effortlessly.
-* [jest-preset-angular](https://github.com/thymikee/jest-preset-angular) ⭐ 917 | 🐛 31 | 🌐 TypeScript | 📅 2026-12-01 - Jest configuration preset for Angular projects.
+* [jest-preset-angular](https://github.com/thymikee/jest-preset-angular) ⭐ 917 | 🐛 33 | 🌐 TypeScript | 📅 2026-12-02 - Jest configuration preset for Angular projects.
 * [jest-codemods](https://github.com/skovhus/jest-codemods) ⭐ 887 | 🐛 31 | 🌐 TypeScript | 📅 2026-12-01 - Codemods for migrating to Jest.
-* [@jscutlery/playwright-ct-angular](https://github.com/jscutlery/devkit/tree/main/packages/playwright-ct-angular) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - Playwright Angular component testing.
-* [swc-angular](https://github.com/jscutlery/devkit/tree/main/packages/swc-angular) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - This is a set of Angular presets that enable you to use SWC (Speedy Web Compiler) with Jest or Vitest.
-* [swc-angular-plugin](https://github.com/jscutlery/devkit/tree/main/packages/swc-angular-plugin) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - An SWC plugin that adds Angular support to the lightning-fast JavaScript/TypeScript compiler.
-* [jest-marbles](https://github.com/just-jeb/jest-marbles) ⭐ 115 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Helpers library for marbles testing with Jest.
+* [@jscutlery/playwright-ct-angular](https://github.com/jscutlery/devkit/tree/main/packages/playwright-ct-angular) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - Playwright Angular component testing.
+* [swc-angular](https://github.com/jscutlery/devkit/tree/main/packages/swc-angular) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - This is a set of Angular presets that enable you to use SWC (Speedy Web Compiler) with Jest or Vitest.
+* [swc-angular-plugin](https://github.com/jscutlery/devkit/tree/main/packages/swc-angular-plugin) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - An SWC plugin that adds Angular support to the lightning-fast JavaScript/TypeScript compiler.
+* [jest-marbles](https://github.com/just-jeb/jest-marbles) ⭐ 115 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - Helpers library for marbles testing with Jest.
 * [ngx-speculoos](https://github.com/Ninja-Squad/ngx-speculoos) ⭐ 78 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Simpler, cleaner Angular unit tests.
 * [testronaut](https://github.com/testronaut/testronaut) ⭐ 74 | 🐛 32 | 🌐 TypeScript | 📅 2026-07-20 - By removing mocks and guesswork, [Testronaut](https://testronaut.github.io/testronaut/) enables developers to visually inspect output and write precise tests with Playwright’s robust API.
 * [docker-ng-cli-karma](https://github.com/trion-development/docker-ng-cli-karma) ⭐ 61 | 🐛 0 | 🌐 Dockerfile | 📅 2026-11-19 - Angular Docker image capable of running Karma with Chrome.
@@ -1105,24 +1090,20 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Helpers
 
-* [msw](https://github.com/mswjs/msw) ⭐ 18,372 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-26 - Seamless REST/GraphQL API mocking library for browser and Node.js.
-* [stryker-js](https://github.com/stryker-mutator/stryker-js) ⭐ 3,458 | 🐛 166 | 🌐 TypeScript | 📅 2026-11-30 - Mutation testing for JavaScript and friends.
-* [ng-mocks](https://github.com/help-me-mom/ng-mocks) ⭐ 1,165 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-01 - Angular testing library for mocking components, directives, pipes, services and facilitating TestBed setup.
-* [ArchUnitTS](https://github.com/LukasNiessen/ArchUnitTS) ⭐ 524 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-17 - Enforce architecture rules, detect circular dependencies, and validate code standards in JS/TS projects with easy setup and seamless test framework integration.
+* [msw](https://github.com/mswjs/msw) ⭐ 18,371 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-26 - Seamless REST/GraphQL API mocking library for browser and Node.js.
+* [stryker-js](https://github.com/stryker-mutator/stryker-js) ⭐ 3,463 | 🐛 171 | 🌐 TypeScript | 📅 2026-11-30 - Mutation testing for JavaScript and friends.
+* [ng-mocks](https://github.com/help-me-mom/ng-mocks) ⭐ 1,165 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-02 - Angular testing library for mocking components, directives, pipes, services and facilitating TestBed setup.
+* [ArchUnitTS](https://github.com/LukasNiessen/ArchUnitTS) ⭐ 526 | 🐛 30 | 🌐 TypeScript | 📅 2026-12-01 - Enforce architecture rules, detect circular dependencies, and validate code standards in JS/TS projects with easy setup and seamless test framework integration.
 * [shallow-render](https://github.com/getsaf/shallow-render) ⭐ 273 | 🐛 13 | 🌐 TypeScript | 📅 2026-02-14 - Angular testing made easy with shallow rendering and easy mocking.
-* [spectacular](https://github.com/ngworker/ngworker/tree/main/packages/spectacular) ⭐ 37 | 🐛 12 | 🌐 TypeScript | 📅 2025-11-19 - Offers test harnesses for Angular applications and libraries.
-* [ngx-page-object-model](https://github.com/FrancescoBorzi/ngx-page-object-model) ⭐ 36 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - This library simplifies Angular UI component testing using the Page Object Model (POM), separating test logic from DOM manipulation for better abstraction.
+* [ngx-page-object-model](https://github.com/FrancescoBorzi/ngx-page-object-model) ⭐ 36 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - This library simplifies Angular UI component testing using the Page Object Model (POM), separating test logic from DOM manipulation for better abstraction.
 * [ngtx](https://github.com/Centigrade/ngtx) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-29 - A small set of functions that make your life easier when testing Angular components.
 * [vitest-auto-spy](https://github.com/ASDAlexey/vitest-auto-spy) ⭐ 10 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - A drop-in replacement for [jest-auto-spies](https://github.com/hirezio/auto-spies) ⭐ 184 | 🐛 11 | 🌐 TypeScript | 📅 2025-09-22.
-* [ng-mocks-sandbox](https://github.com/help-me-mom/ng-mocks-sandbox) ⭐ 5 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - A repo with guides and examples for unit tests in Angular applications using ng-mocks.
+* [ng-mocks-sandbox](https://github.com/help-me-mom/ng-mocks-sandbox) ⭐ 5 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02 - A repo with guides and examples for unit tests in Angular applications using ng-mocks.
 * [ngx-testbox](https://github.com/kirill-kolomin/ngx-testbox) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-13 - A comprehensive Angular testing library that simplifies and secures unit, integration, and E2E tests.
 * [ng-automocks](https://github.com/MillerSvt/ng-automocks) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-25 - It simplifies Angular testing by auto-generating mocks for components, directives, pipes, modules, and services using Jest, removing manual stubbing.
 * [ngx-testing-tools](https://github.com/remscodes/ngx-testing-tools) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-01-31 - Provides high-level utilities and reduces boilerplate for testing Angular applications.
-* [jest-angular-test-verifier](https://github.com/Neizan93/jest-angular-test-verifier) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-09 - Jest reporter that verifies Angular components, services, directives, and other file types have matching test files.
-* [ngx-api-mocks-interceptor](https://github.com/MaloPolese/ngx-api-mocks-interceptor) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-06 - A powerful Angular HTTP interceptor for mocking API responses with support for dynamic data generation, path matching, response delays, and simulated file operations.
 * [msw-lens](https://github.com/hypertheory-labs/msw-lens) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-26 - A tool that generates AI‑readable project state snapshots so any model can understand your mocked APIs, active scenarios, and context without manual explanation.
 * [testing-library-queries](https://github.com/thomasmikava/testing-library-queries) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-16 - Streamlines DOM querying with a composable, chainable API, TypeScript support, CSS selector helpers, concise syntax, reusable query logic, and framework-agnostic compatibility.
-* [qc-auto-package](https://github.com/KareemMostafa77/qc-auto-package) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-10-29 - Effortless, reliable test IDs for Angular — managed by testers, independent of code.
 * [ng-magic-test-bed](https://github.com/peejay-solutions/ng-magic-test-bed) ⭐ 1 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-29 - Angular test bed wrapper that allows you to remove a lot of bloat code from your spec files.
 * [schmock](https://github.com/khalic-lab/schmock) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Create callable mock APIs from OpenAPI specs or hand-crafted routes using a plugin pipeline and framework adapters.
 * [Official Angular Material CDK Testing](https://material.angular.dev/cdk/testing/overview) - `@angular/cdk/testing` provides infrastructure to help with testing Angular components.
@@ -1131,32 +1112,32 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Free Templates
 
-* [angular-realworld-example-app](https://github.com/realworld-apps/angular-realworld-example-app) ⭐ 5,649 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-20 - Angular codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the [RealWorld](https://github.com/realworld-apps/realworld) ⭐ 84,421 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-20 spec and API.
-* [coreui-free-angular-admin-template](https://github.com/coreui/coreui-free-angular-admin-template) ⭐ 1,824 | 🐛 0 | 🌐 HTML | 📅 2026-11-19 - Admin template based on Bootstrap 5.
+* [angular-realworld-example-app](https://github.com/realworld-apps/angular-realworld-example-app) ⭐ 5,649 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-20 - Angular codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the [RealWorld](https://github.com/realworld-apps/realworld) ⭐ 84,422 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-20 spec and API.
+* [coreui-free-angular-admin-template](https://github.com/coreui/coreui-free-angular-admin-template) ⭐ 1,824 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Admin template based on Bootstrap 5.
 * [ng-matero](https://github.com/ng-matero/ng-matero) ⭐ 1,474 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-01 - Angular Material admin dashboard template.
 * [QuickApp](https://github.com/emonney/QuickApp) ⭐ 1,353 | 🐛 11 | 🌐 TypeScript | 📅 2026-09-01 - ASP.NET Core / Angular startup project template with complete login, user and role management. Plus other useful services for Quick Application Development.
 * [angular-tailwind](https://github.com/lannodev/angular-tailwind) ⭐ 519 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-19 - Angular & Tailwind CSS Admin Dashboard Starter Kit.
 * [@wlucha/angular-starter](https://github.com/wlucha/angular-starter) ⭐ 429 | 🐛 0 | 🌐 HTML | 📅 2026-08-08 - Angular 19 Starter with Storybook, Transloco, Jest, Cypress, Docker, ESLint, Material, & Prettier.
-* [free-tailwind-admin-dashboard-template](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template) ⭐ 294 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-26 - A free, open-source Tailwind CSS admin dashboard template built for modern web developers.
+* [free-tailwind-admin-dashboard-template](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template) ⭐ 295 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-26 - A free, open-source Tailwind CSS admin dashboard template built for modern web developers.
 * [zen](https://github.com/ZenSoftware/zen) ⭐ 218 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-14 - Nest + Prisma + Apollo + Angular Full Stack GraphQL Starter Kit.
 * [realworld-angular](https://github.com/realworld-angular/realworld-angular) ⭐ 198 | 🐛 21 | 🌐 TypeScript | 📅 2026-07-17 - Real world Angular example apps showcasing Angular libraries in action.
 * [extreme-angular](https://github.com/joematthews/extreme-angular) ⭐ 191 | 🐛 2 | 🌐 HTML | 📅 2026-09-12 - A starter template with pre-configured dev tools that enforce best practices for creating clean, maintainable, and accessible web apps.
 * [material-pro-angular-lite](https://github.com/wrappixel/material-pro-angular-lite) ⭐ 138 | 🐛 2 | 🌐 HTML | 📅 2026-05-20 - A high-quality Angular Material theme from WrapPixel, free for both personal and commercial projects.
-* [nx-ng-starter](https://github.com/rfprod/nx-ng-starter) ⭐ 134 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Monorepo starter with workflow automation: Nx, Angular, Angular Elements, Electron, Node, Nest, Firebase.
-* [free-angular-tailwind-dashboard](https://github.com/TailAdmin/free-angular-tailwind-dashboard) ⭐ 126 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-17 - Free, open-source Angular + Tailwind CSS admin dashboard with essential UI components and pre-built pages for a sleek, modern interface.
+* [nx-ng-starter](https://github.com/rfprod/nx-ng-starter) ⭐ 134 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Monorepo starter with workflow automation: Nx, Angular, Angular Elements, Electron, Node, Nest, Firebase.
+* [free-angular-tailwind-dashboard](https://github.com/TailAdmin/free-angular-tailwind-dashboard) ⭐ 127 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-17 - Free, open-source Angular + Tailwind CSS admin dashboard with essential UI components and pre-built pages for a sleek, modern interface.
 * [devextreme-angular-template](https://github.com/DevExpress/devextreme-angular-template) ⭐ 120 | 🐛 16 | 🌐 CSS | 📅 2026-11-29 - Responsive Application Layout Templates​ based on DevExtreme Angular Components.
-* [spike-angular-pro-starter](https://github.com/juwairiyah09/spike-angular-pro-starter) ⭐ 115 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Spike Angular 2026: Ultimate Free Material Admin Template for Modern Dashboards.
+* [spike-angular-pro-starter](https://github.com/juwairiyah09/spike-angular-pro-starter) ⭐ 115 | 🐛 0 | 🌐 HTML | 📅 2026-12-02 - Spike Angular 2026: Ultimate Free Material Admin Template for Modern Dashboards.
 * [jet](https://github.com/karmasakshi/jet) ⭐ 100 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30 - Angular starter-kit for building quality web apps fast.
 * [LightNap](https://github.com/SharpLogic/LightNap) ⭐ 95 | 🐛 1 | 🌐 C# | 📅 2026-06-14 - A full-stack SPA starter kit with `ASP.NET` Core Identity, JWT management, and admin identity features.
 * [ngXpress](https://github.com/angularcafe/ngXpress) ⭐ 82 | 🐛 3 | 🌐 TypeScript | 📅 2026-09-08 - The Full-Stack Angular Starter Kit (SSR, Zoneless, Express 5, Prisma, better-auth, Tailwind CSS 4).
-* [spartan-admin-dashboard](https://github.com/Oussemasahbeni/spartan-admin-dashboard) ⭐ 63 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - A production-ready, Angular admin dashboard template built with Spartan UI components and Tailwind CSS.
+* [spartan-admin-dashboard](https://github.com/Oussemasahbeni/spartan-admin-dashboard) ⭐ 64 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - A production-ready, Angular admin dashboard template built with Spartan UI components and Tailwind CSS.
 * [angular-sample-app](https://github.com/descope-sample-apps/angular-sample-app) ⭐ 46 | 🐛 10 | 🌐 HTML | 📅 2026-11-22 - A sample Angular app integrating [Descope](https://www.descope.com) with login, user dashboard, and dynamic navigation.
 * [mantis-free-angular-admin-template](https://github.com/codedthemes/mantis-free-angular-admin-template) ⭐ 41 | 🐛 0 | 🌐 SCSS | 📅 2026-06-09
 * [template-angular](https://github.com/phaserjs/template-angular) ⭐ 39 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-10 - Phaser 3 TypeScript project template that uses the Angular framework and Vite for bundling.
 * [datta-able-free-angular-admin-template](https://github.com/codedthemes/datta-able-free-angular-admin-template) ⭐ 34 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-13
 * [berry-free-angular-admin-template](https://github.com/codedthemes/berry-free-angular-admin-template) ⭐ 29 | 🐛 0 | 🌐 CSS | 📅 2026-09-29 - A free Angular + Bootstrap 5 admin dashboard with customizable, feature-rich pages for optimal UX.
 * [gradient-able-free-admin-template](https://github.com/codedthemes/gradient-able-free-admin-template) ⭐ 27 | 🐛 1 | 🌐 SCSS | 📅 2026-07-25 - Gradient able free Bootstrap, Angular, React admin template.
-* [angular-quickstart](https://github.com/netlify-templates/angular-quickstart) ⭐ 26 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-29 - A bare-bones Angular template to get you deployed to Netlify fast!
+* [angular-quickstart](https://github.com/netlify-templates/angular-quickstart) ⭐ 26 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - A bare-bones Angular template to get you deployed to Netlify fast!
 * [spike-angular-free](https://github.com/wrappixel/spike-angular-free) ⭐ 23 | 🐛 0 | 🌐 HTML | 📅 2026-05-20 - The most powerful & comprehensive free Angular admin template based on Material Angular.
 * [angular-templates](https://github.com/hawkgs/angular-templates) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - A set of Angular templates for common web apps.
 * [AngularTemplate](https://github.com/EmmanuelLefevre/AngularTemplate) ⭐ 19 | 🐛 13 | 🌐 TypeScript | 📅 2026-08-04 - This Angular template delivers a production‑ready project setup with structured architecture, tooling, testing, CI/CD, styling, schematics, and clear rule documentation.
@@ -1170,14 +1151,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [elements-template](https://github.com/giacomo/elements-template) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-13 - A modern, opinionated starter kit for building custom Web Components powered by Angular 21, Tailwind CSS v4, and Vitest.
 * [exo-dash-angular](https://github.com/exouidev/exo-dash-angular) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-21 - A modern Angular and Tailwind CSS admin dashboard template.
 * [tailkit-starter-kit-angular](https://github.com/pixelcave/tailkit-starter-kit-angular) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-11-19 - Angular Starter Kit for using `Tailkit UI` components out of the box in your project.
-* [angular-starter-kit](https://github.com/svierk/angular-starter-kit) ⭐ 2 | 🐛 1 | 🌐 HTML | 📅 2026-11-30 - Angular project template with Prettier, Linter, Git-Hooks and VS Code settings.
+* [angular-starter-kit](https://github.com/svierk/angular-starter-kit) ⭐ 2 | 🐛 1 | 🌐 HTML | 📅 2026-12-01 - Angular project template with Prettier, Linter, Git-Hooks and VS Code settings.
 * [startup-template-angular](https://github.com/dataclouder-dev/startup-template-angular) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - A ready-to-use Angular/Ionic template with Firebase Authentication integration.
 * [ng-ultimate-base](https://github.com/Beszt/ng-ultimate-base) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-15 - Angular 20 template with Angular Material UI, Tailwind CSS, i18n, ESLint, Prettier, Husky, and CI/CD.
 * [appblink](https://github.com/workern/appblink-workspace) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - Production-ready Angular + Flutter + Firebase monorepo starter. Web, mobile & backend in one repo.
 * [fractal-boilerplate-lua-angular](https://github.com/FRACTAL-GAME-STUDIOS/fractal_boilerplate_lua_angular) ⭐ 1 | 🐛 15 | 🌐 Lua | 📅 2026-04-16 - Basic Angular & Lua - FiveM Boilerplate: A streamlined starter kit for web and in-game development with hot builds and utility scripts.
 * [hanko-angular-express-starter](https://github.com/teamhanko/hanko-angular-express-starter) ⭐ 1 | 🐛 15 | 🌐 TypeScript | 📅 2026-02-14 - Starter integrating Hanko authentication with Angular and Express.
 * [electron-angular-boilerplate](https://github.com/skelesp/electron-angular-boilerplate) ⭐ 1 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-13 - An Angular and Electron desktop app utilizing a SQLite database via TypeORM, connected by a shared, runtime-validated API.
-* [angular-starter-ui](https://github.com/JoanRoucoux/angular-starter-ui) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop.
+* [angular-starter-ui](https://github.com/JoanRoucoux/angular-starter-ui) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop.
 * [ngx-blog](https://github.com/quinnjr/ngx-blog) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-15 - A modern Angular-based blogging CMS with theme support and SEO optimization.
 * [Colorlib](https://colorlib.com/wp/free-angular-templates/)
 * [HTMLrev](https://htmlrev.com/free-angular-templates.html)
@@ -1204,32 +1185,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-countUp](https://github.com/inorganik/ngx-countUp) ⭐ 141 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-20 - Animates a numerical value by counting to it.
 * [ngx-digit-flow](https://github.com/ayangabryl/ngx-digit-flow) ⭐ 36 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-15 - Individual digit animations for Angular. Each digit has a vertical reel (0-9) that scrolls to the new value when the number changes - slot-machine / odometer style.
 * [ngx-typed-writer](https://github.com/SkyZeroZx/ngx-typed-writer) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-20 - A Native Angular 2+ Typing Animation Library (Angular SSR and Angular Universal Friendly).
-* [ng-motion](https://github.com/ScriptType/ng-motion) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-16 - Angular animation library built on [motion-dom](https://github.com/motiondivision/motion) ⭐ 35,911 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01.
+* [ng-motion](https://github.com/ScriptType/ng-motion) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-16 - Angular animation library built on [motion-dom](https://github.com/motiondivision/motion) ⭐ 35,996 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02.
 * [ng-auto-animate](https://github.com/ajitzero/ng-auto-animate) ⭐ 14 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-13 - Angular Directive (library) for FormKit's [Auto Animate](https://auto-animate.formkit.com).
-* [ngx-aurora](https://github.com/omnedia/ngx-aurora) ⭐ 10 | 🐛 0 | 🌐 SCSS | 📅 2025-11-29 - An Angular library for a customizable, animated aurora background with gradient effects and two animation styles.
-* [ngx-typewriter](https://github.com/omnedia/ngx-typewriter) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A lightweight and easy-to-use library for creating typewriter effects. It uses RxJS to manage the typewriting effect, ensuring smooth and customizable animations.
 * [ngx-easy-view-transitions](https://github.com/DerStimmler/ngx-easy-view-transitions) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-19 - Angular library for easier use of the View Transitions API.
-* [ngx-shine-border](https://github.com/omnedia/ngx-shine-border) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that provides a dynamic and customizable animated border effect for Angular components.
-* [ngx-connection-beam](https://github.com/omnedia/ngx-connection-beam) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular component that dynamically renders animated connection lines between two elements.
-* [ngx-word-morph](https://github.com/omnedia/ngx-word-morph) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library designed to facilitate word morphing animations within Angular applications.
-* [ngx-number-ticker](https://github.com/omnedia/ngx-number-ticker) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple number ticker effect to animate counting.
-* [ngx-border-beam](https://github.com/omnedia/ngx-border-beam) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - This component allows you to create a glowing, animated border that can be customized in terms of colors, border radius, and animation duration.
-* [Motionary](https://github.com/HarrisonCN/Motionary) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Scroll animations, animated Web Components and a zero-dependency motion runtime for the web.
-* [ngx-gradient-text](https://github.com/omnedia/ngx-gradient-text) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library for smooth, animated text gradients with customizable color transitions.
-* [ngx-ripple](https://github.com/omnedia/ngx-ripple) ⭐ 3 | 🐛 0 | 🌐 SCSS | 📅 2025-11-29 - A customizable ripple effect component for interactive, engaging backgrounds or containers.
-* [ngx-background-beams](https://github.com/omnedia/ngx-background-beams) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular component that generates dynamic animated background beams with customizable gradients and motion paths.
-* [ngx-particles](https://github.com/omnedia/ngx-particles) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library for interactive particle animations that respond to mouse movements, creating customizable backgrounds.
+* [Motionary](https://github.com/HarrisonCN/Motionary) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Scroll animations, animated Web Components and a zero-dependency motion runtime for the web.
 * [ngx-gsap](https://github.com/marcos-velasquez/ngx-gsap) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - A lightweight, customizable Angular animation library powered by GSAP that's declarative and easy to use.
-* [ngx-animations](https://github.com/bananalasmari/ngx-animations) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - Angular animation library inspired by GSAP, offering high-performance directives, components, and a timeline service with full RTL support.
-* [ngx-meteors](https://github.com/omnedia/ngx-meteors) ⭐ 2 | 🐛 0 | 🌐 SCSS | 📅 2025-11-29 - An Angular library that adds a mesmerizing meteor shower animation effect to your components.
-* [ngx-spotlight](https://github.com/omnedia/ngx-spotlight) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library for SVG spotlight effects that highlight page sections with customizable colors and animations.
-* [ngx-starry-sky](https://github.com/omnedia/ngx-starry-sky) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that creates a beautiful starry sky background with optional shooting star effects.
 * [ngx-unicode-spinners](https://github.com/neogenz/ngx-unicode-spinners) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-22 - 18 braille-based Unicode spinner animations for Angular. Zero runtime dependencies.
-* [ngx-word-rotation](https://github.com/omnedia/ngx-word-rotation) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library designed to facilitate word rotation animations within Angular applications.
-* [ngx-cryptic-text](https://github.com/omnedia/ngx-cryptic-text) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that provides a cryptic text animation effect. The component animates text by randomly switching letters until the correct characters appear.
-* [ngx-word-pullup](https://github.com/omnedia/ngx-word-pullup) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that provides a smooth pull-up animation effect for words. This component is designed to sequentially pull up and reveal words with a customizable delay.
-* [ngx-shiny-text](https://github.com/omnedia/ngx-shiny-text) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that provides a shimmering text animation effect.
-* [ngx-dotpattern](https://github.com/omnedia/ngx-dotpattern) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular library that provides a customizable dot pattern background effect for your Angular components.
 * [ngx-spring](https://github.com/angular-threejs/ngx-spring) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-11 - Create fluid, natural-feeling animations using spring physics instead of durations and easing curves.
 * [angular-movement](https://github.com/Andersseen/angular-movement) ⭐ 1 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-30 - An Angular motion ecosystem combining a reusable animation‑directive library with a demo and documentation site in one repository.
 * [ngx-transition-content](https://github.com/ciriousjoker/ngx-transition-content) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-08 - An Angular library to seamlessly transition dialog content by fading out old content, animating to new dimensions, and fading in new content.
@@ -1240,10 +1201,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Calendars
 
 * [angular-calendar](https://github.com/mattlewis92/angular-calendar) ⭐ 2,809 | 🐛 100 | 🌐 TypeScript | 📅 2026-04-08 - A flexible calendar component for Angular 15+ that can display events on a month, week, or day view.
-* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-30 - Material design event calendar.
+* [schedule-x](https://github.com/schedule-x/schedule-x) ⭐ 2,614 | 🐛 69 | 🌐 TypeScript | 📅 2026-12-01 - Material design event calendar.
 * [fullcalendar-angular](https://github.com/fullcalendar/fullcalendar-angular) ⭐ 1,166 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-15 - The official Angular component for FullCalendar.
 * [CalendarJS](https://github.com/componade/calendarjs) ⭐ 50 | 🐛 3 | 🌐 JavaScript | 📅 2025-12-23 - Open source JavaScript calendar and scheduling component that can be integrated into Angular projects.
-* [RevoGrid Scheduler](https://github.com/revolist/scheduler) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Event and resource scheduling with calendar and timeline views. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/event-scheduler/introduction/).
+* [RevoGrid Scheduler](https://github.com/revolist/scheduler) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Event and resource scheduling with calendar and timeline views. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/event-scheduler/introduction/).
 * [hss-calendar](https://github.com/HawkerSoftwares/hss-calendar) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-28 - A premium, lightweight, and fully customizable calendar library for Angular 19+.
 * [ngx-modern-calendar](https://github.com/angx-libs/ngx-modern-calendar) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-03 - A small, themeable, multi-language calendar component for Angular.
 * [cyrus-calendar](https://github.com/mhmfofa/cyrus-calendar) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-26 - A lightweight, multi-calendar Angular date picker supporting Gregorian, Shamsi (Jalali / Persian), and Imperial calendars.
@@ -1256,9 +1217,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Captcha
 
-* [altcha](https://github.com/altcha-org/altcha) ⭐ 2,929 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-20 - GDPR, WCAG 2.2 AA, and EAA compliant, self-hosted CAPTCHA alternative with PoW mechanism and advanced anti-spam filter.
+* [altcha](https://github.com/altcha-org/altcha) ⭐ 2,931 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - GDPR, WCAG 2.2 AA, and EAA compliant, self-hosted CAPTCHA alternative with PoW mechanism and advanced anti-spam filter.
 * [ngx-turnstile](https://github.com/verto-health/ngx-turnstile) ⭐ 82 | 🐛 7 | 🌐 TypeScript | 📅 2026-07-21 - Cloudflare Turnstile for Angular.
-* [ng-hcaptcha](https://github.com/leNicDev/ng-hcaptcha) ⭐ 73 | 🐛 31 | 🌐 TypeScript | 📅 2026-06-03 - Provides an easy to use component for [hCaptcha](https://hcaptcha.com/).
+* [ng-hcaptcha](https://github.com/leNicDev/ng-hcaptcha) ⭐ 74 | 🐛 31 | 🌐 TypeScript | 📅 2026-06-03 - Provides an easy to use component for [hCaptcha](https://hcaptcha.com/).
 * [ng-recaptcha-2](https://github.com/LakhveerChahal/ng-recaptcha-2) ⭐ 23 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-13 - Angular 18 fork of [ng-recaptcha](https://github.com/DethAriel/ng-recaptcha) ⭐ 474 | 🐛 25 | 🌐 TypeScript | 📅 2024-06-15. Alternatively, you create your own service that implements Google's reCAPTCHA with the help of this [article](https://ben-5.azurewebsites.net/2024/9/5/google-recaptcha-v3-with-angular/#google_vignette).
 * [ng-cloudflare-turnstile](https://github.com/pangz-lab/ng-cloudflare-turnstile) ⭐ 12 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-28 - An intuitive, lightweight and easy to integrate [Cloudflare turnstile](https://developers.cloudflare.com/turnstile/) component for Angular.
 * [go-captcha-angular](https://github.com/wenlng/go-captcha-angular) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-14 - A simple, easy-to-use, interactive, and secure behavioral verification code that implements verification modes such as text/graphic clicking, sliding/dragging, and rotation.
@@ -1276,14 +1237,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-drag-scroll](https://github.com/bfwg/ngx-drag-scroll) ⭐ 345 | 🐛 41 | 🌐 TypeScript | 📅 2026-04-23 - A lightweight responsive Angular carousel library.
 * [angular2-image-gallery](https://github.com/BenjaminBrandmeier/angular2-image-gallery) ⭐ 307 | 🐛 18 | 🌐 TypeScript | 📅 2026-02-08 - Image Gallery built with Angular 17+, Node.js and GraphicsMagick.
 * [ngx-owl-carousel-o](https://github.com/vitalii-andriiovskyi/ngx-owl-carousel-o) ⭐ 195 | 🐛 117 | 🌐 TypeScript | 📅 2026-07-14 - `owl-carousel` for Angular >=6.
-* [ngx-slick-carousel](https://github.com/leo6104/ngx-slick-carousel) ⭐ 116 | 🐛 60 | 🌐 TypeScript | 📅 2025-10-01 - Angular 17+ wrapper for slick plugin.
-* [@reelkit/angular](https://github.com/KonstantinKai/reelkit/tree/main/packages/reelkit-angular) ⭐ 49 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - Virtualized full-screen Angular slider: 3 slides in the DOM for 10,000+ items, with ready-made reel, stories and lightbox players.
-* [embla-carousel-angular](https://github.com/donaldxdonald/embla-carousel-angular) ⭐ 40 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-03 - Angular wrapper for [Embla Carousel](https://github.com/davidjerleke/embla-carousel) ⭐ 8,523 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-01.
+* [ngx-slick-carousel](https://github.com/leo6104/ngx-slick-carousel) ⭐ 116 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-02 - Angular 17+ wrapper for slick plugin.
+* [@reelkit/angular](https://github.com/KonstantinKai/reelkit/tree/main/packages/reelkit-angular) ⭐ 49 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Virtualized full-screen Angular slider: 3 slides in the DOM for 10,000+ items, with ready-made reel, stories and lightbox players.
+* [embla-carousel-angular](https://github.com/donaldxdonald/embla-carousel-angular) ⭐ 40 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-03 - Angular wrapper for [Embla Carousel](https://github.com/davidjerleke/embla-carousel) ⭐ 8,525 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-01.
 * [ngx-stories](https://github.com/Gauravdarkslayer/ngx-stories) ⭐ 22 | 🐛 14 | 🌐 TypeScript | 📅 2026-01-14 - An Angular component to render Instagram like stories.
 * [@daelmaak/ngx-gallery](https://github.com/daelmaak/ngx-gallery) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-14 - Small, performant, responsive, dependency free, easy to use Angular 8+ gallery.
 * [carousel-library](https://github.com/GreenFlag31/carousel-library) ⭐ 18 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-21 - A versatile Angular library providing a feature-rich, simple, and performant carousel component.
 * [rm-image-slider](https://github.com/malikrajat/rm-image-slider) ⭐ 18 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-04 - Standalone Angular image slider with lightbox, lazy loading, and video support (YouTube/MP4).
-* [ngx-darkbox-gallery-library](https://github.com/failed-successfully/ngx-darkbox-gallery-library) ⭐ 5 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-28 - A highly configurable lightbox themed gallery library for Angular applications using the Ivy engine (Angular 15+).
+* [ngx-darkbox-gallery-library](https://github.com/failed-successfully/ngx-darkbox-gallery-library) ⭐ 5 | 🐛 37 | 🌐 TypeScript | 📅 2026-12-02 - A highly configurable lightbox themed gallery library for Angular applications using the Ivy engine (Angular 15+).
 * [whirli-ng](https://github.com/babbage42/whirli-ng) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-11 - Angular carousel with drag, looping, virtual slides, projected content, thumbs, SSR‑friendly responsive layouts, external controls, and a rich event API.
 * [ngx-simple-gallery](https://github.com/zolcsi/ngx-simple-gallery) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-29 - A lightweight gallery library for Angular 18 that presents all images as thumbnails, expanding them to full size upon clicking or tapping.
 * [ngx-cdk-lightbox](https://github.com/miskith/ngx-cdk-lightbox/tree/master/projects/ngx-cdk-lightbox) ⭐ 1 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-29 - Tailored CDK-based solution for rendering an image gallery with lightbox functionality in Angular.
@@ -1294,26 +1255,26 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Charts
 
 * [ngx-charts](https://github.com/swimlane/ngx-charts) ⭐ 4,356 | 🐛 894 | 🌐 TypeScript | 📅 2026-11-25 - Declarative Charting Framework for Angular2 and beyond!
-* [unovis](https://github.com/f5/unovis) ⭐ 2,875 | 🐛 106 | 🌐 TypeScript | 📅 2026-11-24 - Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript.
+* [unovis](https://github.com/f5/unovis) ⭐ 2,875 | 🐛 104 | 🌐 TypeScript | 📅 2026-12-02 - Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript.
 * [sequential-workflow-designer](https://github.com/nocode-js/sequential-workflow-designer) ⭐ 1,487 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-24 - Customizable no-code component for building flow-based programming applications or workflow automation. Zero external dependencies.
 * [org-chart](https://github.com/bumbeishvili/org-chart) ⭐ 1,226 | 🐛 137 | 🌐 HTML | 📅 2026-07-08 - Highly customizable org chart. Integrations available for Angular, React, and Vue.
-* [ngx-echarts](https://github.com/xieziyu/ngx-echarts) ⭐ 1,189 | 🐛 148 | 🌐 TypeScript | 📅 2026-06-11 - Angular directive for [Apache ECharts](https://github.com/apache/echarts) ⭐ 67,841 | 🐛 1,478 | 🌐 TypeScript | 📅 2026-11-25.
+* [ngx-echarts](https://github.com/xieziyu/ngx-echarts) ⭐ 1,189 | 🐛 148 | 🌐 TypeScript | 📅 2026-06-11 - Angular directive for [Apache ECharts](https://github.com/apache/echarts) ⭐ 67,856 | 🐛 1,482 | 🌐 TypeScript | 📅 2026-11-25.
 * [carbon-charts](https://github.com/carbon-design-system/carbon-charts/tree/master/packages/angular) ⭐ 1,054 | 🐛 276 | 🌐 HTML | 📅 2026-11-05 - A thin Angular wrapper around the vanilla JavaScript @carbon/charts component library.
 * [ngx-graph](https://github.com/swimlane/ngx-graph) ⭐ 996 | 🐛 114 | 🌐 TypeScript | 📅 2026-07-29 - Graph visualization library for Angular.
-* [ng-diagram](https://github.com/synergycodes/ng-diagram) ⭐ 592 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-12 - Angular library for building interactive, customizable diagrams, node-based editors, and visual workflows.
+* [ng-diagram](https://github.com/synergycodes/ng-diagram) ⭐ 592 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-01 - Angular library for building interactive, customizable diagrams, node-based editors, and visual workflows.
 * [Foblex Flow](https://github.com/Foblex/f-flow) ⭐ 541 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-25 - Angular-native library for node editors, workflow builders and interactive diagrams: drag-and-drop nodes and connections, minimap, auto-layout, virtualization, and a keyboard accessibility layer.
-* [ag-charts](https://github.com/ag-grid/ag-charts/tree/latest/packages/ag-charts-angular) ⭐ 491 | 🐛 29 | 🌐 TypeScript | 📅 2026-12-01 - Fully-featured and highly customizable JavaScript charting library.
-* [amcharts5](https://github.com/amcharts/amcharts5) ⭐ 451 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - Charting library for JavaScript and TypeScript apps. Check out the [Angular integration guide](https://www.amcharts.com/docs/v5/getting-started/integrations/angular/).
-* [highcharts-angular](https://github.com/highcharts/highcharts-angular) ⭐ 444 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-26 - Official minimal [Highcharts](https://www.highcharts.com/) integration for Angular.
+* [ag-charts](https://github.com/ag-grid/ag-charts/tree/latest/packages/ag-charts-angular) ⭐ 491 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-02 - Fully-featured and highly customizable JavaScript charting library.
+* [amcharts5](https://github.com/amcharts/amcharts5) ⭐ 450 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - Charting library for JavaScript and TypeScript apps. Check out the [Angular integration guide](https://www.amcharts.com/docs/v5/getting-started/integrations/angular/).
+* [highcharts-angular](https://github.com/highcharts/highcharts-angular) ⭐ 444 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-01 - Official minimal [Highcharts](https://www.highcharts.com/) integration for Angular.
 * [ng-apexcharts](https://github.com/apexcharts/ng-apexcharts) ⭐ 358 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27 - Angular wrapper for ApexCharts to build interactive visualizations.
 * [ngx-gantt](https://github.com/worktile/ngx-gantt) ⭐ 302 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-10 - A modern and powerful gantt chart component for Angular.
-* [angular-google-charts](https://github.com/FERNman/angular-google-charts) ⭐ 277 | 🐛 17 | 🌐 TypeScript | 📅 2026-07-10 - A wrapper for the Google Charts library written in Angular.
+* [angular-google-charts](https://github.com/FERNman/angular-google-charts) ⭐ 278 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - A wrapper for the Google Charts library written in Angular.
 * [ng-flowchart](https://github.com/joel-wenzel/ng-flowchart) ⭐ 151 | 🐛 11 | 🌐 TypeScript | 📅 2026-05-10 - A lightweight Angular library for building drag and drop flow charts.
-* [ng-chartist](https://github.com/willsoto/ng-chartist) ⭐ 124 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Angular component for [Chartist.js](https://github.com/chartist-js/chartist) ⭐ 13,467 | 🐛 59 | 🌐 TypeScript | 📅 2026-12-01.
-* [ng-draw-flow](https://github.com/taiga-family/ng-draw-flow) ⭐ 46 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - A library for creating interfaces based on displaying data as nodes.
+* [ng-chartist](https://github.com/willsoto/ng-chartist) ⭐ 124 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Angular component for [Chartist.js](https://github.com/chartist-js/chartist) ⭐ 13,468 | 🐛 59 | 🌐 TypeScript | 📅 2026-12-02.
+* [ng-draw-flow](https://github.com/taiga-family/ng-draw-flow) ⭐ 46 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-01 - A library for creating interfaces based on displaying data as nodes.
 * [angular-chrts](https://github.com/dennisadriaans/angular-chrts) ⭐ 35 | 🐛 3 | 🌐 TypeScript | 📅 2026-03-23 - A high-performance, developer-friendly data visualization library for modern Angular applications.
 * [ngx-interactive-org-chart](https://github.com/zeyadelshaf3y/ngx-interactive-org-chart) ⭐ 16 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-13 - Modern Angular organizational chart component with interactive panning and zooming.
-* [RevoGrid Gantt](https://github.com/revolist/gantt) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Gantt charts for project tasks, dependencies, and timelines. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/gantt/).
+* [RevoGrid Gantt](https://github.com/revolist/gantt) ⭐ 11 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Gantt charts for project tasks, dependencies, and timelines. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/gantt/).
 * [ngx-simple-charts](https://github.com/Angular2Guy/ngx-simple-charts) ⭐ 8 | 🐛 21 | 🌐 TypeScript | 📅 2026-10-17 - Angular 17+ library for D3 based line, bar, donut and date/timeline charts with multiple entry points. A configurable service for token handling is provided.
 * [ng-charts](https://github.com/AleksanderBodurri/ng-charts) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-14 - Reangular port of `recharts`.
 * [ngx-recharts](https://github.com/wook95/ngx-recharts) ⭐ 5 | 🐛 11 | 🌐 TypeScript | 📅 2026-03-13 - Build composable charts with Angular components using the same API as [Recharts](https://recharts.github.io/).
@@ -1324,8 +1285,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-circle-chart](https://github.com/angx-libs/ngx-circle-chart) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-03 - Beautiful, auto-scaling circle (doughnut) progress chart for Angular.
 * [silverpoint](https://github.com/ecrespo/silverpoint) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - React and Angular charting components featuring a historical drafting aesthetic.
 * [RevoGrid Charts](https://github.com/revolist/charts) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - Interactive charts with zoom, annotations, and export. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/charts/).
+* [angular-knowledge-graph](https://github.com/F-mahmoodi/angular-knowledge-graph) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Interactive knowledge graph viewer component with force, orbit, cluster, timeline and arc layouts, search, shortest-path highlighting, themes and RTL support. No dependencies beyond Angular.
 * [apexstock](https://github.com/apexcharts/apexstock) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - A comprehensive, feature-rich stock chart library built on top of ApexCharts.
-* [mochart-angular](https://github.com/mocharts/mochart/blob/main/packages/mochart-angular/README.md) ⭐ 1 | 🐛 4 | 🌐 HTML | 📅 2026-11-30 - Angular components for the [@mochart/core](https://github.com/mocharts/mochart) ⭐ 1 | 🐛 4 | 🌐 HTML | 📅 2026-11-30 charting library.
+* [mochart-angular](https://github.com/mocharts/mochart/blob/main/packages/mochart-angular/README.md) ⭐ 1 | 🐛 4 | 🌐 HTML | 📅 2026-12-01 - Angular components for the [@mochart/core](https://github.com/mocharts/mochart) ⭐ 1 | 🐛 4 | 🌐 HTML | 📅 2026-12-01 charting library.
 * [ngx-flexmonster](https://github.com/flexmonster/ngx-flexmonster) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A powerful and fully customizable JavaScript component for web reporting and data visualization.
 * [schedula-core-angular](https://github.com/RGabGH/schedula-core/tree/main/integrations/packages/angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-20 - Official Angular wrapper for [SchedulaCore](https://www.npmjs.com/package/schedula-core) — a fast, lightweight Gantt chart & resource scheduler component.
 * [ngx-linear-pie](https://github.com/feature23/ngx-linear-pie) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - A linear "pie" chart component for Angular Material.
@@ -1334,7 +1296,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Cookies
 
-* [cookieconsent](https://github.com/orestbida/cookieconsent) ⭐ 5,786 | 🐛 39 | 🌐 JavaScript | 📅 2026-11-22 - Simple cross-browser cookie-consent plugin written in vanilla js that can be added to [Angular](https://cookieconsent.orestbida.com/essential/getting-started.html#angular).
+* [cookieconsent](https://github.com/orestbida/cookieconsent) ⭐ 5,790 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-22 - Simple cross-browser cookie-consent plugin written in vanilla js that can be added to [Angular](https://cookieconsent.orestbida.com/essential/getting-started.html#angular).
 * [ngx-cookie-service](https://github.com/stevermeister/ngx-cookie-service) ⭐ 562 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Angular service for cookies. Originally based on the [ng2-cookies](https://github.com/BCJTI/ng2-cookies) ⭐ 64 | 🐛 9 | 🌐 TypeScript | 📅 2021-06-10 library.
 * [smallest-cookie-banner](https://github.com/DreadfulCode/smallest-cookie-banner) ⭐ 6 | 🐛 2 | 🌐 TypeScript | 📅 2026-01-09 - Minimal framework-agnostic cookie consent banner.
 * [ngrithms-cookie-consent](https://github.com/aboudbadra/ngrithms-cookie-consent) ⭐ 2 | 🐛 16 | 🌐 TypeScript | 📅 2026-08-09 - Modern Angular cookie consent — standalone components, signal-based state, `provideCookieConsent()` functional setup, SSR-safe, and zero runtime dependencies.
@@ -1348,25 +1310,25 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Data Grids
 
-* [Jspreadsheet CE](https://github.com/jspreadsheet/ce) ⭐ 7,249 | 🐛 156 | 🌐 JavaScript | 📅 2026-10-14 - Open source JavaScript spreadsheet and data grid component, can be used in Angular apps when wrapped or consumed via Angular elements.
-* [virtua](https://github.com/inokawa/virtua) ⭐ 3,774 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-30 - A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.
-* [active-table](https://github.com/OvidijusParsiunas/active-table) ⭐ 327 | 🐛 29 | 🌐 TypeScript | 📅 2026-02-26 - Framework agnostic table component for editable data experience.
-* [simple-table](https://github.com/petera2c/simple-table) ⭐ 235 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Framework-agnostic data grid and table component for building modern, scalable applications.
-* [slickgrid-universal](https://github.com/ghiscoding/slickgrid-universal) ⭐ 181 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - A monorepo which includes all editors, filters, extensions, and services related to framework agnostic [SlickGrid](https://github.com/6pac/SlickGrid) ⭐ 2,091 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-25 usage.
-* [uiGrid](https://github.com/orneryd/uiGrid) ⭐ 142 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-02 - Open‑source, multi‑platform data grid with modern Angular signals, Web Components, React, and Rust.
+* [Jspreadsheet CE](https://github.com/jspreadsheet/ce) ⭐ 7,250 | 🐛 156 | 🌐 JavaScript | 📅 2026-10-14 - Open source JavaScript spreadsheet and data grid component, can be used in Angular apps when wrapped or consumed via Angular elements.
+* [virtua](https://github.com/inokawa/virtua) ⭐ 3,776 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-02 - A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.
+* [active-table](https://github.com/OvidijusParsiunas/active-table) ⭐ 328 | 🐛 29 | 🌐 TypeScript | 📅 2026-02-26 - Framework agnostic table component for editable data experience.
+* [simple-table](https://github.com/petera2c/simple-table) ⭐ 236 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Framework-agnostic data grid and table component for building modern, scalable applications.
+* [slickgrid-universal](https://github.com/ghiscoding/slickgrid-universal) ⭐ 181 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-02 - A monorepo which includes all editors, filters, extensions, and services related to framework agnostic [SlickGrid](https://github.com/6pac/SlickGrid) ⭐ 2,091 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-25 usage.
+* [uiGrid](https://github.com/orneryd/uiGrid) ⭐ 143 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-02 - Open‑source, multi‑platform data grid with modern Angular signals, Web Components, React, and Rust.
 * [gp-grid](https://github.com/GioPat/gp-grid) ⭐ 141 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-07 - Data grid library built with a modular architecture that cleanly separates core logic from framework integrations to efficiently handle massive datasets with millions of rows.
 * [ZingGrid](https://github.com/ZingGrid/zinggrid) ⭐ 105 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-02 - A JavaScript Web Component that integrates seamlessly with [Angular](https://www.zinggrid.com/docs/integrations/js-frameworks-&-libs/angular) and many other frameworks.
 * [angular-generic-table](https://github.com/hjalmers/angular-generic-table) ⭐ 103 | 🐛 86 | 🌐 TypeScript | 📅 2026-10-04 - Angular table component supporting sorting, pagination, search highlighting, keyboard navigation, custom templates, and footer calculations.
 * [ngx-flamegraph](https://github.com/mgechev/ngx-flamegraph) ⭐ 71 | 🐛 17 | 🌐 TypeScript | 📅 2026-08-06 - Flame graph for stack trace visualization written in Angular.
 * [angular2-smart-table](https://github.com/dj-fiorex/angular2-smart-table) ⭐ 57 | 🐛 17 | 🌐 TypeScript | 📅 2026-10-01 - Angular Smart Data Table component.
-* [toolbox](https://github.com/OysteinAmundsen/toolbox) ⭐ 56 | 🐛 159 | 🌐 TypeScript | 📅 2026-12-01 - High-performance, framework-agnostic web components for data-intensive applications.
+* [toolbox](https://github.com/OysteinAmundsen/toolbox) ⭐ 56 | 🐛 161 | 🌐 TypeScript | 📅 2026-12-02 - High-performance, framework-agnostic web components for data-intensive applications.
 * [ngx-multi-sort-table](https://github.com/ngx-multi-sort/ngx-multi-sort-table) ⭐ 41 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-28 - This library features a multiple sortable table based on Angular Material Design, with a focus on server-side loaded and sorted data.
 * [cerious-grid](https://github.com/ryoucerious/cerious-widgets) ⭐ 33 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-14 - A seriously powerful Angular grid for developers who demand control, flexibility, and performance.
-* [angular-datagrid](https://github.com/revolist/angular-datagrid) ⭐ 32 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Powerful Angular Data Grid component built on top of [RevoGrid](https://github.com/revolist/revogrid) ⭐ 3,469 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30.
+* [angular-datagrid](https://github.com/revolist/angular-datagrid) ⭐ 32 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Powerful Angular Data Grid component built on top of [RevoGrid](https://github.com/revolist/revogrid) ⭐ 3,472 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02.
 * [PivotHead](https://github.com/mindfiredigital/PivotHead) ⭐ 30 | 🐛 8 | 🌐 TypeScript | 📅 2026-04-23 - A powerful and flexible library for creating interactive pivot tables in JavaScript/TypeScript applications.
 * [ngx-datatables-net](https://github.com/ascentspark/ngx-datatables-net) ⭐ 20 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-24 - Angular wrapper for `DataTables.net` supporting Angular 20+.
 * [@witqq/spreadsheet](https://github.com/witqq/spreadsheet) ⭐ 13 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-01 - Canvas‑based spreadsheet/datagrid engine with zero dependencies, 100K+ rows at 60fps, full editing, and real‑time collaboration. Check their [website](https://spreadsheet.witqq.dev/).
-* [RevoGrid Pivot](https://github.com/revolist/pivot) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Pivot tables with grouping, aggregation, subtotals, and grand totals. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/pivot/).
+* [RevoGrid Pivot](https://github.com/revolist/pivot) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Pivot tables with grouping, aggregation, subtotals, and grand totals. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/pivot/).
 * [ngx-panemu-table](https://github.com/panemu/ngx-panemu-table) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-06 - An easy-to-use Angular table component configured primarily in TypeScript, requiring only a simple `panemu-table` tag in your HTML.
 * [TabularJS](https://github.com/jspreadsheet/tabularjs) ⭐ 9 | 🐛 1 | 🌐 JavaScript | 📅 2026-10-29 - Lightweight JavaScript table and data grid library for advanced table features in Angular.
 * [uni-table](https://github.com/Unify-India/uni-table) ⭐ 7 | 🐛 14 | 🌐 TypeScript | 📅 2026-09-22 - Angular data grid built on signals for zero‑lag performance, combining advanced server‑side features with a streamlined configuration API.
@@ -1378,9 +1340,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ogrid](https://github.com/alaarab/ogrid) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29 - The lightweight, multi-framework data grid with enterprise features and zero enterprise cost.
 * [@some-angular-utils/table](https://github.com/some-angular-utils/table) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-06 - Remote or local data, pagination, filters, responsive layouts and full template control — wired into one declarative `<sau-table>` element.
 * [ngx-bs-grid](https://github.com/BlockSurvey/bs-grid) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - A zero-dependency MIT-licensed Angular data grid.
-* [argus-table](https://github.com/Joessst-Dev/argus-table) ⭐ 3 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - A framework-agnostic, virtualized data table web component built with Lit and TanStack.
-* [GuiExpert Table](https://github.com/guiexperttable/mono/tree/main/packages/angular-table) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-11-26 - Framework-agnostic table library featuring seamless, built-in [Angular integration](https://gui.expert/getstarted/angular/) alongside support for other major frameworks.
-* [mat-datatable](https://github.com/BePo65/mat-datatable) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-15 - A simple data table with virtual scrolling using Angular Material.
+* [argus-table](https://github.com/Joessst-Dev/argus-table) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A framework-agnostic, virtualized data table web component built with Lit and TanStack.
+* [GuiExpert Table](https://github.com/guiexperttable/mono/tree/main/packages/angular-table) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Framework-agnostic table library featuring seamless, built-in [Angular integration](https://gui.expert/getstarted/angular/) alongside support for other major frameworks.
+* [mat-datatable](https://github.com/BePo65/mat-datatable) ⭐ 2 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - A simple data table with virtual scrolling using Angular Material.
 * [@Trixwell/data-grid](https://github.com/Trixwell/data-grid) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - An Angular data table component with filtering, sorting, pagination, CSV export, sub-grids, and Material integration.
 * [ngx-column-filter](https://github.com/DevShivamSharma/ngx-column-filter) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-31 - A powerful, reusable Angular column filter component with support for multiple field types, advanced filtering rules, and customizable match modes.
 * [ngx-powerful-tree](https://github.com/raknjarasoa/ngx-powerful-tree) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-06-01 - A virtualized tree with HTML5 drag‑and‑drop, fast search, locked subtrees, and file‑picker modes, built on `@angular/cdk/scrolling` for smooth performance at 100k+ rows.
@@ -1388,7 +1350,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-simple-datatables](https://github.com/rinturaj/ngx-simple-datatables) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-07 - A lightweight, high-performance Angular data table component with features like virtual scrolling, column freezing, and customizable templates.
 * [angular-datatables.net](https://github.com/Vinccool96/angular-datatables.net) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - Angular plus [DataTables](https://datatables.net/).
 * [agrid](https://github.com/thkl/agrid) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-16 - Angular data grid with spreadsheet-like editing, virtual scrolling, filtering, sorting, grouping, clipboard workflows, row operations, pagination, and custom cell renderers.
-* [angular-advanced-table](https://github.com/VaggelisKa/angular-advanced-table) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 -  Angular monorepo featuring `ng-advanced-table`—a signals-first, accessible data table library—and its documentation site.
+* [angular-advanced-table](https://github.com/VaggelisKa/angular-advanced-table) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02 -  Angular monorepo featuring `ng-advanced-table`—a signals-first, accessible data table library—and its documentation site.
 * [DataGrid](https://github.com/Laczynski/DataGrid) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-12 - Server-driven pagination, filtering, and sorting for .NET and Angular — as a standalone, reusable library.
 * [fastgrid-angular](https://github.com/coqsoft/fastgrid-frameworks/tree/main/fastgrid-angular) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25 - The official Angular wrapper for [FastGrid](https://www.treegrid.com/FDoc/FastGridAngular.html) and FastSheet by COQsoft.
 * [ngx-deebodata-community](https://github.com/deebodata/ngx-deebodata-community) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-22 - Open-source data grid with virtual scroll, column resizing, cell editing, tab accessibility, row selection, sorting, and filtering.
@@ -1403,7 +1365,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [ngx-daterangepicker-material](https://github.com/fetrarij/ngx-daterangepicker-material) ⭐ 253 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-22 - Date range picker with predefined ranges, a time picker and a Material look, for Angular 16+ with SSR and zoneless support.
 * [ngx-date-fns](https://github.com/joanllenas/ngx-date-fns) ⭐ 166 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - [Date-fns](https://date-fns.org/) pipes for Angular.
-* [mat-datetimepicker](https://github.com/kuhnroyal/mat-datetimepicker) ⭐ 153 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-17 - Material datetimepicker for `@angular/material`.
+* [mat-datetimepicker](https://github.com/kuhnroyal/mat-datetimepicker) ⭐ 153 | 🐛 48 | 🌐 TypeScript | 📅 2026-12-01 - Material datetimepicker for `@angular/material`.
 * [date-time-picker](https://github.com/danielmoncada/date-time-picker) ⭐ 151 | 🐛 50 | 🌐 TypeScript | 📅 2026-08-05 - Angular date time picker.
 * [ngx-mat-timepicker](https://github.com/tonysamperi/ngx-mat-timepicker) ⭐ 137 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-20 - A true material timepicker.
 * [@dhutaryan/ngx-mat-timepicker](https://github.com/dhutaryan/ngx-mat-timepicker) ⭐ 85 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-15 - Material timepicker based on material design.
@@ -1413,12 +1375,11 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [date-time-picker-moment-adapter](https://github.com/danielmoncada/date-time-picker-moment-adapter) ⭐ 10 | 🐛 6 | 🌐 TypeScript | 📅 2026-03-08 - Moment.js Adapter for `@danielmoncada/date-time-picker`.
 * [ngx-mat-multi-date-picker](https://github.com/ali79heidari/ngx-mat-multi-date-picker) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-17 - A comprehensive, standalone Angular library providing high-quality Gregorian, Jalali (Persian), and Hijri (Islamic) date pickers.
 * [ngx-chronica](https://github.com/klajdm/ngx-chronica) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-10 - A comprehensive Angular library providing six specialized date and time picker components that fill critical gaps in the Angular ecosystem.
-* [ngx-timeline](https://github.com/omnedia/ngx-timeline) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to add an animated timeline view.
 * [ngx-vertical-timeline](https://github.com/callyafiune/ngx-vertical-timeline) ⭐ 3 | 🐛 8 | 🌐 CSS | 📅 2026-02-20 - An Angular component for creating a responsive vertical timeline.
 * [lifecycle-timeline](https://github.com/ericreboisson/lifecycle-timeline) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-16 - An interactive Vanilla JS component for visualizing product lifecycle stages, accompanied by an Angular integration guide.
 * [date-interceptors](https://github.com/AdaskoTheBeAsT/date-interceptors) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-30 - This library provides a robust solution for converting date and duration strings from JSON payloads into native Date objects and Duration objects, respectively.
 * [time2blocks-ngx](https://github.com/antonioconselheiro/time2blocks-ngx) ⭐ 1 | 🐛 1 | 🌐 HTML | 📅 2026-01-19 - An Angular library to identify and format the timestamp of past Blockchain blocks.
-* [ngx-custom-daterangepicker](https://github.com/nedpuganti/ngx-custom-daterangepicker) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-15 - An Angular Material date range picker with configurable options, supporting advanced features and straightforward integration.
+* [ngx-custom-daterangepicker](https://github.com/nedpuganti/ngx-custom-daterangepicker) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - An Angular Material date range picker with configurable options, supporting advanced features and straightforward integration.
 * [ng-laydate](https://github.com/lanxuexing/ng-laydate) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-14 - A simple yet robust date & time picker for Angular 18+.
 * [weekly-availability-picker](https://github.com/squareetlabs/weekly-availability-picker) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-10 - A standalone Angular weekly availability picker with drag & resize support.
 * [ng-date-hour-range-selector](https://github.com/deciosfernandes/ng-date-hour-range-selector) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-22 - A flexible Angular date / date-time range selector built on Angular CDK Overlay.
@@ -1433,13 +1394,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-copypaste](https://github.com/JsDaddy/ngx-copypaste) ⭐ 31 | 🐛 19 | 🌐 TypeScript | 📅 2026-02-07 - A pure and awesome copy paste directive for Angular.
 * [ng-for-track-by-property](https://github.com/nigrosimone/ng-for-track-by-property) ⭐ 28 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-26 - Angular global `trackBy` property directive with strict type checking.
 * [ng-click-outside](https://github.com/Kr0san89/ng-click-outside) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Angular directive for handling click events outside of an element.
-* [ngx-overflow-reveal](https://github.com/hosembafer/ngx-overflow-reveal) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2025-11-26 - An Angular directive that elegantly reveals truncated text on hover.
-* [ngx-cut](https://github.com/Celtian/ngx-cut) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2025-10-21 - Angular directive for cutting texts with responsive options.
 * [ngx-digits-only](https://github.com/Sepehr-Aghdasi/ngx-digits-only/tree/master/projects/digits-only) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14 - Angular directive for smart numeric inputs — digit filtering, formatting, and validation without pulling in a full masking library like `ngx-mask`.
 * [ngx-app-version](https://github.com/Celtian/ngx-app-version) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2026-11-10 - Angular directive for writing version into DOM.
 * [ngx-copy-to-clipboard](https://github.com/andreasnicolaou/ngx-copy-to-clipboard) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-27 - An Angular directive that enables easy text copying to the clipboard with a single click. It supports customizable success/error messages and triggers events on copy actions.
 * [ngx-fixed-footer](https://github.com/Celtian/ngx-fixed-footer) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - Angular directive that adds a fixed footer without overlap.
-* [ngx-if-platform](https://github.com/Celtian/ngx-if-platform) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2025-10-21 - Directive for conditional display based on platform.
 * [ngx-repeat](https://github.com/Celtian/ngx-repeat) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2026-11-10 - Angular directive for repeating HTML element by count.
 * [ngx-clamp](https://github.com/Chitova263/ngx-clamp) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-01-21 - Angular directive for multi-line or height-based text clamping with legacy-browser support.
 * [ngx-nullable](https://github.com/Celtian/ngx-nullable) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - This library provides a way to make properties nullable in Angular templates.
@@ -1451,7 +1409,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### DOM
 
-* [ng-dynamic-component](https://github.com/gund/ng-dynamic-component) ⭐ 562 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-17 - Dynamic components with full life-cycle support for inputs and outputs for Angular.
+* [ng-dynamic-component](https://github.com/gund/ng-dynamic-component) ⭐ 561 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-17 - Dynamic components with full life-cycle support for inputs and outputs for Angular.
 * [ngx-sharebuttons](https://github.com/MurhafSousli/ngx-sharebuttons) ⭐ 534 | 🐛 16 | 🌐 TypeScript | 📅 2026-02-07 - Angular share buttons.
 * [ngx-highlightjs](https://github.com/MurhafSousli/ngx-highlightjs) ⭐ 294 | 🐛 27 | 🌐 TypeScript | 📅 2026-07-01 - Instant code highlighting, auto-detect language, super easy to use!
 * [ngx-ellipsis](https://github.com/lentschi/ngx-ellipsis) ⭐ 96 | 🐛 8 | 🌐 TypeScript | 📅 2025-12-26 - Multiline text with ellipsis for Angular 9+.
@@ -1466,17 +1424,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-gd](https://github.com/luisalejandrofigueredo/ng-gd) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-07 - An easy way to manage a canvas element with support for mouse or tablet events.
 * [viewport-truth](https://github.com/AntonVoronezh/viewport-truth) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-10 - A tiny VisualViewport‑first store for accurate CSS‑pixel viewport size that detects virtual keyboards, reduces resize/scroll jitter, and works with SSR across frameworks.
 * [ngx-view-morph](https://github.com/UeberTimei/ngx-view-morph) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - Shared-element morph transitions for Angular built on the native View Transition API.
-* [ngx-fade](https://github.com/omnedia/ngx-fade) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - An Angular component for smooth fade-and-slide viewport transitions using the Intersection Observer API.
 * [ngx-mentions](https://github.com/m1z23r/ngx-mentions) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-13 - Signals-first mentions wrapper using non-editable atomic DOM pills inside contenteditable elements.
 
 ### Drag and Drop
 
-* [ngx-drag-drop](https://github.com/ChristofFritz/ngx-drag-drop) ⭐ 333 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-30 - Angular directives using the native HTML Drag And Drop API.
+* [ngx-drag-drop](https://github.com/ChristofFritz/ngx-drag-drop) ⭐ 334 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-30 - Angular directives using the native HTML Drag And Drop API.
 * [ngx-puzzle](https://github.com/zhongmiao-org/ngx-puzzle) ⭐ 191 | 🐛 7 | 🌐 TypeScript | 📅 2026-04-23 - Drag-and-drop dashboard builder for Angular applications.
 * [ng-dnd](https://github.com/ng-dnd/ng-dnd) ⭐ 130 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-14 - Drag and Drop for Angular.
 * [@hackingharold/ngx-dropzone](https://github.com/hackingharold/ngx-dropzone) ⭐ 56 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27 - The missing file input component for Angular Material.
 * [angular-mixed-cdk-drag-drop](https://github.com/rosejoe47/angular-mixed-cdk-drag-drop) ⭐ 32 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-04 - Angular Directive to support mixed orientation drag drop using Angular CDK.
-* [ngx-swapy](https://github.com/omnedia/ngx-swapy) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to get a drag and drop DOM through the help of [Swapy](https://github.com/TahaSh/swapy) ⭐ 8,489 | 🐛 51 | 🌐 TypeScript | 📅 2025-01-19.
 * [ngx-drag-resize](https://github.com/dmytro-parfenov/ngx-drag-resize) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - This Angular library provides directives that add drag and resize functionality to HTML elements.
 * [angular-drag-drop-layout](https://github.com/skutam/angular-drag-drop-layout) ⭐ 5 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-21 - A lightweight, dependency-free Angular library for creating highly customizable, responsive grid layouts with drag-and-drop functionality.
 * [ngx-draggable-dom](https://github.com/bmartinson/ngx-draggable-dom) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Angular attribute directive that causes any element to become a draggable element.
@@ -1496,17 +1452,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [domternal](https://github.com/domternal/domternal) ⭐ 234 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Lightweight, extensible rich text editor toolkit with native Angular components (Signals, OnPush, standalone), built-in toolbar and theme, and full table support.
 * [notectl](https://github.com/Samyssmile/notectl) ⭐ 213 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-17 - Modern accessible WYSIWYG rich text editor built as a framework-agnostic web component that works everywhere.
 * [ngx-tiptap](https://github.com/sibiraj-s/ngx-tiptap) ⭐ 203 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-03 - Angular bindings for [tiptap v2](https://tiptap.dev/).
-* [slate-angular](https://github.com/worktile/slate-angular) ⭐ 188 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-13 - Angular view layer for [Slate](https://github.com/ianstormtaylor/slate) ⭐ 31,752 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01.
+* [slate-angular](https://github.com/worktile/slate-angular) ⭐ 188 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-13 - Angular view layer for [Slate](https://github.com/ianstormtaylor/slate) ⭐ 31,754 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01.
 * [ngx-tinymce](https://github.com/cipchk/ngx-tinymce) ⭐ 78 | 🐛 5 | 🌐 TypeScript | 📅 2026-08-16 - `TinyMCE` components built with Angular.
-* [@bloklabs/angular](https://github.com/JackUait/blok) ⭐ 57 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-01 - Angular adapter for [Blok](https://blokeditor.com), a headless block-based rich text editor that outputs JSON instead of HTML.
+* [@bloklabs/angular](https://github.com/JackUait/blok) ⭐ 57 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Angular adapter for [Blok](https://blokeditor.com), a headless block-based rich text editor that outputs JSON instead of HTML.
 * [@acrodata/code-editor](https://github.com/acrodata/code-editor) ⭐ 54 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-17 - CodeMirror 6 wrapper for Angular.
-* [angular-tiptap-editor](https://github.com/FloGeez/angular-tiptap-editor) ⭐ 35 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-12 - A modern, customizable Angular rich-text editor, built with Tiptap.
-* [ngx-jodit](https://github.com/julianpoemp/ngx-jodit/) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-07 - Angular wrapper for [Jodit](https://github.com/xdan/jodit) ⭐ 1,972 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-30 WYSIWYG editor.
-* [qalma](https://github.com/cdskill/qalma) ⭐ 11 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-26 - Angular-first, headless rich text editor toolkit built on ProseMirror.
+* [angular-tiptap-editor](https://github.com/FloGeez/angular-tiptap-editor) ⭐ 35 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - A modern, customizable Angular rich-text editor, built with Tiptap.
+* [ngx-jodit](https://github.com/julianpoemp/ngx-jodit/) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-07 - Angular wrapper for [Jodit](https://github.com/xdan/jodit) ⭐ 1,974 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01 WYSIWYG editor.
+* [qalma](https://github.com/cdskill/qalma) ⭐ 11 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - Angular-first, headless rich text editor toolkit built on ProseMirror.
+* [upmade](https://github.com/kasual1/upmade) ⭐ 10 | 🐛 53 | 🌐 TypeScript | 📅 2026-12-02 - Open-source, framework agnostic infinite canvas development kit.
 * [ngx-simple-text-editor](https://github.com/Raiper34/ngx-simple-text-editor) ⭐ 9 | 🐛 3 | 🌐 TypeScript | 📅 2026-01-11 - A simple native text editor component for Angular 9+.
 * [MagnetarQuill](https://github.com/scherenhaenden/MagnetarQuill) ⭐ 8 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-06 - Extensible Angular WYSIWYG editor for rich text, media, and tables with a plugin architecture.
 * [ngx-editorjs2](https://github.com/Ba5ik7/ngx-editorjs2) ⭐ 8 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-15 - Extensible block editor inspired by [Editor.js](https://editorjs.io/), with customizable blocks and Angular reactive features. [ngx-editor-js2-blocks](https://github.com/Ba5ik7/ngx-editor-js2-blocks) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-15 adds support for custom content types.
-* [upmade](https://github.com/kasual1/upmade) ⭐ 8 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-30 - Open-source, framework agnostic infinite canvas development kit.
 * [nge-ide](https://github.com/cisstech/nge-ide) ⭐ 7 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-01 - Via a single `<ide-root />` component, NGE IDE embeds a full desktop editor shell into Angular apps.
 * [trevixal-editor](https://github.com/adityabhalsod/trevixal-editor) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-22 - An independent, custom-engineered WYSIWYG rich-text engine with an Angular integration.
 * [@bobbyquantum/ngx-editor](https://github.com/bobbyquantum/ngx-editor) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-01 - Angular 21+ fork of `sibiraj-s/ngx-editor`.
@@ -1525,12 +1481,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-image-editor](https://github.com/eliranbar/ngx-edit-images) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-26 - A professional image editor with a free forever tier and offline Ed25519-licensed premium tools.
 * [ngx-tiptap-editor](https://github.com/marcelinombb/ngx-tiptap-editor) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - A powerful, feature-rich Tiptap-based Rich Text Editor for Angular 18+, specifically designed for educational and technical content.
 * [ngx-editra](https://github.com/Khatri-Sanjay/ngx-editra) ⭐ 2 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-27 - A CKEditor-inspired rich text editor for Angular, featuring a customizable toolbar, tables, images, formatting, and extensible plugins.
+* [viveEditor](https://github.com/mtvrkan/viveeditor) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A free, open-source rich text editor that drops into any website.
 * [ngx-property-editor](https://github.com/heinerwalter/ngx-property-editor) ⭐ 1 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-17 - Angular library containing simple input components and a property editor component, which automatically builds a form for editing all properties of any object.
 * [ngx-ace-signal](https://github.com/WebArtWork/ngx-ace-signal) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-21 - A modern Angular signals-based wrapper for the Ace editor.
 * [ngx-mermaid-canvas](https://github.com/Nigelli/ngx-mermaid-canvas) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - A visual flowchart editor for Angular that outputs Mermaid syntax.
 * [ngx-editor-rtl-ltr-edition](https://github.com/ahpcoir-lgtm/ngx-editor-rtl-ltr-edition) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-15 - A text editor built on ProseMirror featuring native RTL/LTR support, Persian/Arabic fonts and locales, advanced tables, and media embeds.
-* [angular-mrydex-editor](https://github.com/MRydex/angular-mrydex-editor) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Generic, plugin-driven rich text editor built on Tiptap for Angular 21.2+.
-* [viveEditor](https://github.com/mtvrkan/viveeditor) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A free, open-source rich text editor that drops into any website.
+* [angular-mrydex-editor](https://github.com/MRydex/angular-mrydex-editor) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Generic, plugin-driven rich text editor built on Tiptap for Angular 21.2+.
 * [ngx-aztreya-editor](https://github.com/aztreya/ngx-aztreya-editor) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-28 - A lightweight, customizable Angular Rich Text Editor component with built-in toolbar, headings, text formatting, and alignment options.
 * [ngx-json-editor](https://github.com/RonnyValdivieso/ngx-json-editor) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-28 - A minimal, themeable JSON editor for Angular.
 * [ckeditor](https://ckeditor.com/docs/ckeditor5/latest/installation/getting-started/frameworks/angular.html) - Plugin for Angular.
@@ -1541,15 +1497,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### File Upload
 
-* [Uppy](https://github.com/transloadit/uppy) ⭐ 31,095 | 🐛 162 | 🌐 TypeScript | 📅 2026-11-30 - A sleek, modular JavaScript file uploader that [integrates seamlessly with Angular](https://uppy.io/docs/angular/).
+* [Uppy](https://github.com/transloadit/uppy) ⭐ 31,098 | 🐛 164 | 🌐 TypeScript | 📅 2026-12-02 - A sleek, modular JavaScript file uploader that [integrates seamlessly with Angular](https://uppy.io/docs/angular/).
 * [ng2-file-upload](https://github.com/valor-software/ng2-file-upload) ⭐ 1,893 | 🐛 415 | 🌐 TypeScript | 📅 2026-10-07 - Easy to use file upload directives.
-* [@georgipeltekov/ngx-file-drop](https://github.com/georgipeltekov/ngx-file-drop) ⭐ 303 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-13 - Angular module for simple desktop file and folder drag and drop. This library does not need rxjs-compat.
+* [@georgipeltekov/ngx-file-drop](https://github.com/georgipeltekov/ngx-file-drop) ⭐ 303 | 🐛 55 | 🌐 TypeScript | 📅 2026-12-02 - Angular module for simple desktop file and folder drag and drop. This library does not need rxjs-compat.
 * [file-uploader](https://github.com/uploadcare/file-uploader) ⭐ 113 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-27 - A Web Components–based file upload widget compatible with any JavaScript framework — React, Next.js, Vue, Angular, and Svelte — without adapters.
 * [file-upload](https://github.com/pIvan/file-upload) ⭐ 92 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-25 - Angular module used for file upload.
 * [ngx-flow](https://github.com/flowjs/ngx-flow) ⭐ 63 | 🐛 14 | 🌐 JavaScript | 📅 2026-05-24 - Angular7+ wrapper for [flow.js](https://github.com/flowjs/flow.js) ⭐ 2,982 | 🐛 132 | 🌐 JavaScript | 📅 2025-01-09 for file upload.
 * [ngx-uploadx](https://github.com/kukhariev/ngx-uploadx) ⭐ 44 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-28 - Angular Resumable Upload Module.
 * [ngx-file-helpers](https://github.com/fvilers/ngx-file-helpers) ⭐ 37 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-16 - Angular file helpers including a file picker and dropzone.
-* [upup](https://github.com/DevinoSolutions/upup) ⭐ 28 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-27 - A headless upload engine featuring byte-identical UI packages for six major frontend frameworks, supporting server-mode, cloud drives, and multi-source media imports.
+* [upup](https://github.com/DevinoSolutions/upup) ⭐ 28 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - A headless upload engine featuring byte-identical UI packages for six major frontend frameworks, supporting server-mode, cloud drives, and multi-source media imports.
 * [ngx-file-uploader](https://github.com/uniprank/ngx-file-uploader) ⭐ 12 | 🐛 21 | 🌐 TypeScript | 📅 2026-05-23 - Angular upload components and directives with built‑in file preview.
 * [ngx-custom-material-file-input](https://github.com/daemons88/ngx-custom-material-file-input) ⭐ 10 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-07 - File input management for Angular Material.
 * [ngx-accessible-dropzone](https://github.com/mahmoudQq2023/ngx-accessible-dropzone) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-18 - A tiny, zero-dependency, fully accessible drag-and-drop file upload component for Angular with keyboard and screen-reader support.
@@ -1561,11 +1517,11 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Forms
 
-* [@TanStack/form](https://github.com/TanStack/form) ⭐ 6,775 | 🐛 232 | 🌐 TypeScript | 📅 2026-12-01 - With TypeScript support, headless UI, and framework-agnostic design, it streamlines cross-framework form handling.
-* [maskito](https://github.com/taiga-family/maskito) ⭐ 1,675 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30 - Collection of libraries to create an input mask which ensures that user types value according to predefined format.
+* [@TanStack/form](https://github.com/TanStack/form) ⭐ 6,777 | 🐛 233 | 🌐 TypeScript | 📅 2026-12-01 - With TypeScript support, headless UI, and framework-agnostic design, it streamlines cross-framework form handling.
+* [maskito](https://github.com/taiga-family/maskito) ⭐ 1,676 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-02 - Collection of libraries to create an input mask which ensures that user types value according to predefined format.
 * [ngx-mask](https://github.com/NepipenkoIgor/ngx-mask) ⭐ 1,243 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26 - Angular Plugin to make masks on form fields and html elements.
 * [formisch](https://github.com/open-circle/formisch) ⭐ 1,234 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-29 - A schema-based, headless JS form library that delivers fast, type-safe state management and validation within a lightweight, modular bundle.
-* [GolemUI](https://github.com/golemui/golemui) ⭐ 140 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-30 - Declarative Form Engine.
+* [GolemUI](https://github.com/golemui/golemui) ⭐ 140 | 🐛 25 | 🌐 TypeScript | 📅 2026-12-02 - Declarative Form Engine.
 * [ng-forge](https://github.com/ng-forge/ng-forge) ⭐ 101 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 - A type‑safe, dynamic forms library built for Angular’s signal‑based forms.
 * [ngx-vest-forms](https://github.com/ngx-vest-forms/ngx-vest-forms) ⭐ 59 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - A lightweight, type-safe adapter linking Angular template-driven forms with [Vest.js](https://vestjs.dev/) for complex, async validation.
 * [formancy.ai](https://github.com/sharkysan/formancy.ai) ⭐ 56 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - An open-source visual form builder for Angular and React.
@@ -1603,13 +1559,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Form Controls
 
-* [ng-select](https://github.com/ng-select/ng-select) ⭐ 3,369 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-14 - All in One UI Select, Multiselect and Autocomplete.
+* [ng-select](https://github.com/ng-select/ng-select) ⭐ 3,369 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - All in One UI Select, Multiselect and Autocomplete.
 * [ngx-color-picker](https://github.com/zefoy/ngx-color-picker) ⭐ 475 | 🐛 75 | 🌐 TypeScript | 📅 2026-01-28 - Color picker widget.
 * [BlossomColorPicker](https://github.com/dayflow-js/BlossomColorPicker) ⭐ 404 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - A polished, blooming color picker for the Web, offered as a standalone JS library with lightweight wrappers for Angular, React, Vue, and Svelte.
 * [ngx-bar-rating](https://github.com/MurhafSousli/ngx-bar-rating) ⭐ 218 | 🐛 17 | 🌐 TypeScript | 📅 2026-02-07 - Angular Bar Rating.
 * [angular-code-input](https://github.com/AlexMiniApps/angular-code-input) ⭐ 185 | 🐛 31 | 🌐 TypeScript | 📅 2026-02-06 - Robust Angular input component (numbers/chars) for Angular 7–16+, with Ionic 4–7, mobile, and clipboard support.
 * [ng-otp-input](https://github.com/code-farmz/ng-otp-input) ⭐ 119 | 🐛 1 | 🌐 TypeScript | 📅 2026-04-13 - A fully customizable, one-time password (OTP) input component for the web built with Angular.
-* [ngx-ui-switch](https://github.com/webcat12345/ngx-ui-switch) ⭐ 113 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-30 - A simple iOS 7 style switch component for Angular.
+* [ngx-ui-switch](https://github.com/webcat12345/ngx-ui-switch) ⭐ 113 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-02 - A simple iOS 7 style switch component for Angular.
 * [ngx-filesaver](https://github.com/cipchk/ngx-filesaver) ⭐ 89 | 🐛 14 | 🌐 TypeScript | 📅 2026-08-16 - Simple file save with [FileSaver.js](https://github.com/eligrey/FileSaver.js) ⭐ 21,954 | 🐛 214 | 🌐 JavaScript | 📅 2023-03-01.
 * [angular-cc-library](https://github.com/timofei-iatsenko/angular-cc-library) ⭐ 88 | 🐛 14 | 🌐 TypeScript | 📅 2026-09-22 - Library to support Credit Card input masking and validation.
 * [ng-select2](https://github.com/Harvest-Dev/ng-select2) ⭐ 59 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-13 - An updated fork of [select2-component](https://github.com/plantain-00/select2-component) ⭐ 23 | 🐛 16 | 🌐 TypeScript | 📅 2021-09-14.
@@ -1627,7 +1583,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [smart-date-input](https://github.com/ngxpert/smart-date-input) ⭐ 11 | 🐛 0 | 🌐 HTML | 📅 2025-12-16 - A smart date input directive that uses the Writer API to parse natural language dates.
 * [color-picker](https://github.com/acrodata/color-picker) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-16 - Another beautiful color picker.
 * [ngx-bootstrap-icons-picker](https://github.com/gdgvda/ngx-bootstrap-icons-picker) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-30 - This icon picker manages the free, high quality, open source [Bootstrap Icons](https://icons.getbootstrap.com/) library.
-* [ngx-morse](https://github.com/monkeyscript/ngx-morse) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-15 - A simple morse code encoder and decoder for Angular.
+* [ngx-morse](https://github.com/monkeyscript/ngx-morse) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - A simple morse code encoder and decoder for Angular.
 * [nicematic-emoji-picker](https://github.com/myposty/nicematic-emoji-picker) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - High‑performance, zero‑dependency emoji picker for Angular 17+ with 929 emojis, auto‑theming, i18n, and responsive design.
 * [ngx-mat-split-button](https://github.com/feature23/ngx-mat-split-button) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2026-11-06 - Angular Material split button with a primary action and dropdown for secondary options.
 * [ngx-mat-table-multi-sort](https://github.com/lion-and-bear/ngx-mat-table-multi-sort) ⭐ 4 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-14 - Add multi-sort capability to an Angular Material table.
@@ -1662,9 +1618,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### JSON Forms
 
 * [ngx-formly](https://github.com/ngx-formly/ngx-formly) ⭐ 2,973 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29 - JSON powered / Dynamic forms for Angular.
-* [jsonforms](https://github.com/eclipsesource/jsonforms) ⭐ 2,765 | 🐛 144 | 🌐 TypeScript | 📅 2026-11-30 - Customizable JSON Schema-based forms with React, Angular and Vue support out of the box.
+* [jsonforms](https://github.com/eclipsesource/jsonforms) ⭐ 2,766 | 🐛 144 | 🌐 TypeScript | 📅 2026-11-30 - Customizable JSON Schema-based forms with React, Angular and Vue support out of the box.
 * [formio](https://github.com/formio/angular) ⭐ 706 | 🐛 76 | 🌐 TypeScript | 📅 2026-09-18 - JSON powered forms for Angular.
-* [fluent-form](https://github.com/fluent-form/fluent-form) ⭐ 52 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-24 - Building dynamic form in Angular with Fluent API or JSON.
+* [fluent-form](https://github.com/fluent-form/fluent-form) ⭐ 52 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-02 - Building dynamic form in Angular with Fluent API or JSON.
 * [jsonforms-angular-seed](https://github.com/eclipsesource/jsonforms-angular-seed) ⭐ 38 | 🐛 29 | 🌐 TypeScript | 📅 2026-06-18 - Angular-based JSON Forms seed app.
 * [dynamic-forms](https://github.com/dynamic-forms/dynamic-forms) ⭐ 24 | 🐛 11 | 🌐 TypeScript | 📅 2026-06-06 - Angular project for dynamic forms based on JSON.
 * [ngx-formbar](https://github.com/TheNordicOne/ngx-formbar) ⭐ 9 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-06 - A highly flexible framework for generating declarative reactive forms.
@@ -1679,19 +1635,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Form Validation
 
 * [ngx-valdemort](https://github.com/Ninja-Squad/ngx-valdemort) ⭐ 204 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Simpler, cleaner Angular validation error messages.
-* [angular-reactive-validation](https://github.com/davidwalschots/angular-reactive-validation) ⭐ 32 | 🐛 1 | 🌐 TypeScript | 📅 2025-10-24 - This library simplifies Reactive Forms validation by eliminating the need for extensive HTML.
 * [validointi](https://github.com/validointi/validointi) ⭐ 25 | 🐛 4 | 🌐 TypeScript | 📅 2026-02-28 - A library to help you validate your template driven forms.
-* [ngx-reactive-form-class-validator](https://github.com/abarghoud/ngx-reactive-form-class-validator) ⭐ 24 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-30 - A lightweight library for dynamically validate Angular reactive forms using [class-validator](https://github.com/typestack/class-validator) ⭐ 11,856 | 🐛 330 | 🌐 TypeScript | 📅 2026-03-25 library.
+* [ngx-reactive-form-class-validator](https://github.com/abarghoud/ngx-reactive-form-class-validator) ⭐ 24 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-30 - A lightweight library for dynamically validate Angular reactive forms using [class-validator](https://github.com/typestack/class-validator) ⭐ 11,857 | 🐛 330 | 🌐 TypeScript | 📅 2026-03-25 library.
 * [ngx-validator-pack](https://github.com/omnidyon/ngx-validator-pack) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-04 - A collection of validators designed to simplify usage and allow quick customization.
-* [ngx-mat-errors](https://github.com/Totati/ngx-mat-errors) ⭐ 13 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-13 - Offers a simple and adaptable approach to presenting error messages within a `MatFormField`.
+* [ngx-mat-errors](https://github.com/Totati/ngx-mat-errors) ⭐ 13 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Offers a simple and adaptable approach to presenting error messages within a `MatFormField`.
 * [angular-password-checker](https://github.com/akehir/angular-password-checker) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Protect your users from re-using a password known to be hacked with this simple Angular directive.
 * [translation-validation](https://github.com/RiskChallenger/translation-validation) ⭐ 4 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-30 - Automatic validation messages for Angular forms in any language.
 * [oop-validator](https://github.com/visaruruqi/oop-validator) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-21 - Powerful, flexible validation library for any UI framework—Vue, React, Angular, and more—for complete front-end validation.
 * [validonce](https://github.com/metatoy/validonce) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - A Reactive Forms group validator that applies the cross-field rules an API publishes in its OpenAPI document (required when, compare, at least one of).
 * [ng-error-tooltips](https://github.com/mkeller1992/ng-error-tooltips) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-27 - Angular reactive forms library that shows error tooltips for user-friendly validation messages.
 * [ngx-cross-field-validation](https://github.com/soc221b/ngx-cross-field-validation) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-16 - Angular library providing conditional, equality, inequality, and sequence-based validations on form controls.
-* [validauth](https://github.com/adiksuu/validauth) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2025-11-30 - Lightweight, powerful authentication validators for JavaScript applications.
-* [ngx-validation-messages](https://github.com/lagoshny/ngx-validation-messages) ⭐ 2 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-13 - This module simplifies the display of form validator messages by using a single component.
+* [ngx-validation-messages](https://github.com/lagoshny/ngx-validation-messages) ⭐ 2 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02 - This module simplifies the display of form validator messages by using a single component.
 * [ngx-validx](https://github.com/EngYouniss/ngx-validx-package) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-26 - A lightweight, high-performance, and automatic Angular form validation error handling library.
 * [ngx-forms-validation](https://github.com/such-code/ngx-workspace/blob/main/projects/ngx-forms-validation/README.md) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-21 - Validation templates, server errors, submit handling and wizards on top of a signal forms engine.
 * [polish-validators](https://github.com/joker876/polish-validators) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-04 - A validation library designed for Polish-specific formats, also available as an Angular wrapper via [ngx-polish-validators](https://www.npmjs.com/package/ngx-polish-validators).
@@ -1699,17 +1653,16 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Icons
 
-* [lucide](https://github.com/lucide-icons/lucide) ⭐ 26,164 | 🐛 262 | 🌐 TypeScript | 📅 2026-12-01 - Open-source icon library with 1000+ SVGs, featuring an [official Angular package](https://lucide.dev/guide/packages/lucide-angular) for easy integration.
+* [lucide](https://github.com/lucide-icons/lucide) ⭐ 26,212 | 🐛 236 | 🌐 TypeScript | 📅 2026-12-02 - Open-source icon library with 1000+ SVGs, featuring an [official Angular package](https://lucide.dev/guide/packages/lucide-angular) for easy integration.
 * [angular-fontawesome](https://github.com/FortAwesome/angular-fontawesome) ⭐ 1,532 | 🐛 15 | 🌐 TypeScript | 📅 2026-07-02 - Official Angular component for Font Awesome 5+.
 * [@hugeicons/angular](https://github.com/hugeicons/hugeicons/tree/main/packages/angular) ⭐ 1,245 | 🐛 2 | 🌐 Dart | 📅 2026-12-01 - 5,400+ free MIT-licensed stroke-rounded icons for Angular.
-* [ng-icons](https://github.com/ng-icons/ng-icons) ⭐ 608 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-11 - The ultimate icon library for Angular.
+* [ng-icons](https://github.com/ng-icons/ng-icons) ⭐ 608 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - The ultimate icon library for Angular.
 * [angular-svg-icon](https://github.com/czeckd/angular-svg-icon) ⭐ 264 | 🐛 16 | 🌐 TypeScript | 📅 2026-01-18 - Angular component and service for inlining SVGs allowing them to be easily styled with CSS.
 * [ngx-fluent-ui](https://github.com/bennymeg/ngx-fluent-ui) ⭐ 25 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-01 - Angular & online library for Microsoft Fluent UI icons.
-* [Semantic Icons](https://github.com/gridatek/semantic-icons) ⭐ 21 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Free, open-source icon collection for Angular projects via component selector and SVG tag.
-* [vadivam](https://github.com/praveenjuge/vadivam) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-13 - Pixel-perfect 24px outline icons for SVG, React, React Native, Vue, Svelte, Solid, Angular, Astro, and Preact.
+* [Semantic Icons](https://github.com/gridatek/semantic-icons) ⭐ 21 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 - Free, open-source icon collection for Angular projects via component selector and SVG tag.
+* [vadivam](https://github.com/praveenjuge/vadivam) ⭐ 16 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-13 - Pixel-perfect 24px outline icons for SVG, React, React Native, Vue, Svelte, Solid, Angular, Astro, and Preact.
 * [animated-icons](https://github.com/ajitzero/animated-icons) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-08 - Animated icons for Angular based on [moving icons](https://www.movingicons.dev/).
-* [GeoIcons](https://github.com/getgeoicons/geoicons) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Geographic map icons for every country, territory, and world region as tree-shakable Angular standalone components.
-* [coolshapes](https://github.com/ngxpert/coolshapes) ⭐ 10 | 🐛 5 | 🌐 TypeScript | 📅 2025-11-26 -  An Angular library aiming at allowing developers to use cool-looking abstract shapes with little grainy gradients from [coolshapes](https://coolshap.es/).
+* [GeoIcons](https://github.com/getgeoicons/geoicons) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Geographic map icons for every country, territory, and world region as tree-shakable Angular standalone components.
 * [@ngverse/icons](https://github.com/ngverse/icons) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-21 - Angular library that allows you to use popular open-source icons as regular components.
 * [ngxi](https://github.com/adrian-ub/ngxi) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - Comprehensive SVG icon set for Angular with seamless integration of thousands of popular icons.
 * [angular-line-awesome](https://github.com/marco-martins/angular-line-awesome) ⭐ 4 | 🐛 11 | 🌐 JavaScript | 📅 2026-09-04 - An Angular component to manage [Line Awesome](https://icons8.com/line-awesome) icons.
@@ -1726,19 +1679,19 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Images
 
 * [ngx-image-cropper](https://github.com/Mawi137/ngx-image-cropper) ⭐ 822 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-16 - An image cropper for Angular.
-* [ngx-img-cropper](https://github.com/web-dave/ngx-img-cropper) ⭐ 196 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-20 - Image cropping tool for Angular.
+* [ngx-img-cropper](https://github.com/web-dave/ngx-img-cropper) ⭐ 196 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Image cropping tool for Angular.
 * [ngx-pinch-zoom](https://github.com/medDV-GmbH/ngx-pinch-zoom) ⭐ 26 | 🐛 12 | 🌐 TypeScript | 📅 2026-04-04 - This module enables image zooming and positioning through touch screen gestures.
 * [ngx-avatars](https://github.com/Heatmanofurioso/ngx-avatars) ⭐ 22 | 🐛 10 | 🌐 TypeScript | 📅 2026-10-12 - Spiritual successor to [ngx-avatar](https://github.com/HaithemMosbahi/ngx-avatar) ⭐ 235 | 🐛 53 | 🌐 TypeScript | 📅 2023-01-07.
-* [DeSource Image](https://github.com/DeSource-Labs/image) ⭐ 14 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-15 - High-quality image optimization with responsive, provider-first and SSR-friendly workflow for React/Next.js, Angular, and Svelte/SvelteKit.
+* [DeSource Image](https://github.com/DeSource-Labs/image) ⭐ 14 | 🐛 34 | 🌐 TypeScript | 📅 2026-12-02 - High-quality image optimization with responsive, provider-first and SSR-friendly workflow for React/Next.js, Angular, and Svelte/SvelteKit.
 * [ngx-smart-cropper](https://github.com/kurti-vdb/ngx-smart-cropper) ⭐ 11 | 🐛 3 | 🌐 TypeScript | 📅 2026-01-16 - Angular standalone image uploader with crop, resize, drag-and-resize, grid overlays, and aspect ratio support.
 * [ng-image-optimizer](https://github.com/Hasan-Kakeh/ng-image-optimizer) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-20 - A high‑performance Angular SSR image optimizer that uses [Sharp](https://sharp.pixelplumbing.com/) to deliver a Next.js‑style experience.
 * [ngx-image-forge](https://github.com/HoplaGeiss/ngx-image-forge) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-26 - An Angular image editing library — crop, rotate, flip, and export images with zero dependencies. Signals-native.
 * [ngx-advanced-img](https://github.com/bmartinson/ngx-advanced-img) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Angular attribute directives suite that provides various HTML img feature extensions.
 * [ngx-broken-img](https://github.com/andreagrossetti/ngx-broken-img) ⭐ 1 | 🐛 4 | 🌐 TypeScript | 📅 2026-07-15 - Angular directive to fix broken url in img. If image url returns 404, a placeholder is used to fill img's src.
 * [ngx-image-magnifier](https://github.com/SeriousSez/ngx-image-magnifier) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-30 - Angular image magnifier directive with keyboard modifier support, smart positioning, mobile optimization, and smooth GPU-accelerated animations.
-* [@jjmhalew/ngx-lightbox](https://github.com/jjmhalew/ngx-lightbox) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-14 - A [lightbox2](https://github.com/lokesh/lightbox2) ⭐ 6,366 | 🐛 51 | 🌐 JavaScript | 📅 2026-04-13 implementation port to use with Angular >= 18 (zoneless).
+* [@jjmhalew/ngx-lightbox](https://github.com/jjmhalew/ngx-lightbox) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-14 - A [lightbox2](https://github.com/lokesh/lightbox2) ⭐ 6,365 | 🐛 51 | 🌐 JavaScript | 📅 2026-04-13 implementation port to use with Angular >= 18 (zoneless).
 * [ngx-image-fallback](https://github.com/joyblanks/ngx-image-fallback) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-03-07 - Image Fallback Directive for Angular.
-* [ngx-ratio-image](https://github.com/gerd-siebert/ngx-ratio-image) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-10-05 - Angular library for displaying an image with a variable aspect ratio inside a container with a fixed aspect ratio.
+* [ngx-ratio-image](https://github.com/gerd-siebert/ngx-ratio-image) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-12-01 - Angular library for displaying an image with a variable aspect ratio inside a container with a fixed aspect ratio.
 * [ng-smart-images](https://github.com/yadimon/ng-smart-images) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - CLI-first image optimization with hashed assets, runtime manifests, and optional Angular helpers.
 * [@necraidan/ngx-lightbox](https://github.com/necraidan/ngx-lightbox) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-03 - A lightweight, accessible Angular 21+ lightbox with zoom, pan, pinch‑to‑zoom, and keyboard navigation, all with zero dependencies.
 * [cloudinary](https://cloudinary.com/documentation/angular_integration) - Angular SDK from Cloudinary.
@@ -1746,52 +1699,49 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Keyboard Mouse
 
-* [@TanStack/hotkeys](https://github.com/TanStack/hotkeys) ⭐ 766 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Type-Safe keyboard shortcuts library with awesome devtools.
+* [@TanStack/hotkeys](https://github.com/TanStack/hotkeys) ⭐ 768 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Type-Safe keyboard shortcuts library with awesome devtools.
 * [angular-touch-keyboard](https://github.com/mohsen77sk/angular-touch-keyboard) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2026-04-24 - Virtual Keyboard for Angular applications.
 * [ngx-contextmenu](https://github.com/PerfectMemory/ngx-contextmenu) ⭐ 43 | 🐛 4 | 🌐 TypeScript | 📅 2026-08-07 - A context menu component for Angular.
 * [ngx-keys](https://github.com/mrivasperez/ngx-keys) ⭐ 17 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-11 - A reactive Angular library for managing keyboard shortcuts with signals based UI integration.
 * [focusly](https://github.com/mad-vx/focusly) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-25 - A lightweight Angular library that brings intuitive, keyboard-driven navigation to web applications.
 * [@theryansmee/ngx-command-palette](https://github.com/theryansmee/ngx-command-palette) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-15 - Zero-setup, keyboard-driven Angular command palette with auto-registered routes, custom commands, async search, and contextual visibility.
 * [ngx-arrow-state](https://github.com/jaychase/ngx-arrow-state) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-04 - An Angular library that provides terminal/shell-like input history navigation using arrow keys, plus Ctrl+Enter form submission for textareas.
-* [@rrstudioapps/ngx-command-palette](https://github.com/rrstudioapps/ngx-command-palette) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Accessible `Ctrl+K` command palette for Angular: fuzzy search, sections, recents, async providers. Standalone, signals, zoneless, zero dependencies.
+* [@rrstudioapps/ngx-command-palette](https://github.com/rrstudioapps/ngx-command-palette) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Accessible `Ctrl+K` command palette for Angular: fuzzy search, sections, recents, async providers. Standalone, signals, zoneless, zero dependencies.
 * [angular-onscreen-material-keyboard](https://github.com/eFaps/angular-onscreen-material-keyboard) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-13 - Onscreen virtual keyboard for Angular using Angular Material.
 * [ngx-keyboard-shortcuts](https://github.com/phalgunv/ngx-keyboard-shortcuts) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-26 - An actively maintained fork of the archived [ngx-keyboard-shortcuts](https://github.com/milestechnologies/ngx-keyboard-shortcuts) ⚠️ Archived package, adding Angular 16+ support and modern tooling.
 * [gigamenu](https://github.com/flxg-de/gigamenu) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - A keyboard-driven command palette menu for Angular applications.
 
 ### Layout
 
-* [gridstack](https://github.com/gridstack/gridstack.js/tree/master/angular/) ⭐ 9,267 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-01 - Mobile-friendly TypeScript library for drag-and-drop, multi-column responsive dashboards with Angular support.
-* [angular-gridster2](https://github.com/tiberiuzuld/angular-gridster2) ⭐ 1,347 | 🐛 367 | 🌐 TypeScript | 📅 2026-10-12 - Angular gridster 2.
+* [gridstack](https://github.com/gridstack/gridstack.js/tree/master/angular/) ⭐ 9,269 | 🐛 21 | 🌐 TypeScript | 📅 2026-12-02 - Mobile-friendly TypeScript library for drag-and-drop, multi-column responsive dashboards with Angular support.
+* [angular-gridster2](https://github.com/tiberiuzuld/angular-gridster2) ⭐ 1,348 | 🐛 367 | 🌐 TypeScript | 📅 2026-10-12 - Angular gridster 2.
 * [angular-split](https://github.com/angular-split/angular-split) ⭐ 934 | 🐛 10 | 🌐 TypeScript | 📅 2026-06-06 - Angular split component.
-* [polymorpheus](https://github.com/taiga-family/polymorpheus) ⭐ 430 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - A tiny library for polymorphic templates in Angular.
+* [polymorpheus](https://github.com/taiga-family/polymorpheus) ⭐ 430 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A tiny library for polymorphic templates in Angular.
 * [ngx-layout](https://github.com/ngbracket/ngx-layout) ⭐ 236 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - Clone of Angular FlexLayout.
 * [ng-sortgrid](https://github.com/nivekcode/ng-sortgrid) ⭐ 148 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-15 - A grid that allows you to sort all items via drag & drop.
 * [gui](https://github.com/acrodata/gui) ⭐ 132 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-23 - JSON powered GUI for configurable panels.
 * [berg-layout](https://github.com/blidblid/berg-layout) ⭐ 36 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-28 - This monorepo contains versions of the [Berg Layout for Angular](https://www.npmjs.com/package/@berg-layout/angular), React, and Web Components.
-* [LeafThrough](https://github.com/dmtrbrl/leafthrough) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - Realistic 3D page-turning magazine for the web.
+* [LeafThrough](https://github.com/dmtrbrl/leafthrough) ⭐ 28 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - Realistic 3D page-turning magazine for the web.
 * [ngx-flex-layout](https://github.com/jtc10005/ngx-flex-layout) ⭐ 23 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-26 - Port of [Angular Flex Layout](https://github.com/angular/flex-layout) ⚠️ Archived to provide support after EOL.
 * [ng-flex-layout](https://github.com/alessiobianchini/ng-flex-layout) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Angular library that provides a responsive, flexible layout API built on Flexbox and mediaQuery observables.
-* [RevoGrid Kanban](https://github.com/revolist/kanban) ⭐ 11 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Kanban boards for organizing work into columns and moving cards between them. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/kanban/).
+* [RevoGrid Kanban](https://github.com/revolist/kanban) ⭐ 11 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Kanban boards for organizing work into columns and moving cards between them. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/kanban/).
 * [ngx-material-drawer](https://github.com/ansarisufiyan777/ngx-material-drawer) ⭐ 9 | 🐛 8 | 🌐 TypeScript | 📅 2026-02-07 - Configurable Angular Material Drawer and Toolbar.
 * [masonry-angular](https://github.com/MeAkib/masonry-angular) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-03 - Zero-dependency masonry for Angular — signal-based, zoneless and SSR-safe.
-* [ng-cmdk](https://github.com/wadie/ng-cmdk) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-30 - Fast, composable, unstyled command menu for Angular — a port of [cmdk](https://github.com/dip/cmdk) ⭐ 13,285 | 🐛 88 | 🌐 TypeScript | 📅 2025-10-29.
-* [ngx-gridpattern](https://github.com/omnedia/ngx-gridpattern) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to create a container with an pattern background.
+* [ng-cmdk](https://github.com/wadie/ng-cmdk) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-30 - Fast, composable, unstyled command menu for Angular — a port of [cmdk](https://github.com/dip/cmdk) ⭐ 13,291 | 🐛 88 | 🌐 TypeScript | 📅 2025-10-29.
 * [layout-virtual](https://github.com/itihon/layout-virtual) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-06 - Framework agnostic virtualization engine for responsive list and grid layout.
-* [ngx-flickering-grid](https://github.com/omnedia/ngx-flickering-grid) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to create a container with an animated grid pattern background.
 * [ngx-swipe-menu](https://github.com/charlesschaefer/ngx-swipe-menu) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-29 - A component to create "swipe left to 'action'" experiences.
 * [ngx-compactable-row](https://github.com/MikeVensel/ngx-compactable-row) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-11 - Provides a responsive button row that moves excess buttons into a menu when space is limited.
 * [fold.js](https://github.com/christophe77/fold.js) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - An open-source JavaScript library that makes web apps work properly on foldable phones.
 * [@marxlnfcs/ngx-grid](https://github.com/marxlnfcs/ngx-grid) ⭐ 1 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-23 - Simple Angular Grid Module for modern grid layouts.
 * [ngx-dock-layout](https://github.com/mickael-pezzoni/ngx-dock-layout) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-14 - An Angular library for creating IDE-style, resizable panel layouts.
 * [ngx-magazine](https://github.com/JoseM97/ngx-magazine) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-21 - Angular components for a 3D magazine collection gallery with a modal-based, 3D page-flipping HTML reader.
-* [ngx-retro-grid](https://github.com/omnedia/ngx-retro-grid) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - 3D perspective grid component with customizable colors, rotation, and smooth animations for nostalgic or futuristic effects.
-* [static-columns](https://github.com/darekf77/static-columns) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Define columns with static width with Angular and FlexBox.
+* [static-columns](https://github.com/darekf77/static-columns) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Define columns with static width with Angular and FlexBox.
 * [dockview-angular](https://www.npmjs.com/package/dockview-angular) - Zero dependency layout manager supporting tabs, groups, grids, and splitviews.
 
 ### Loaders
 
-* [boneyard](https://github.com/0xGF/boneyard) ⭐ 7,618 | 🐛 9 | 🌐 TypeScript | 📅 2026-08-31 - Auto-generated skeleton-loading framework that works with React, Preact, Vue, Svelte, Angular, and React Native.
-* [shimmer-from-structure](https://github.com/darula-hpp/shimmer-from-structure) ⭐ 1,138 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-04 - A React, Vue, Svelte, & Angular shimmer/skeleton library that automatically adapts to your component's runtime structure.
+* [boneyard](https://github.com/0xGF/boneyard) ⭐ 7,622 | 🐛 9 | 🌐 TypeScript | 📅 2026-08-31 - Auto-generated skeleton-loading framework that works with React, Preact, Vue, Svelte, Angular, and React Native.
+* [shimmer-from-structure](https://github.com/darula-hpp/shimmer-from-structure) ⭐ 1,139 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-04 - A React, Vue, Svelte, & Angular shimmer/skeleton library that automatically adapts to your component's runtime structure.
 * [ngx-progressbar](https://github.com/MurhafSousli/ngx-progressbar) ⭐ 1,051 | 🐛 14 | 🌐 TypeScript | 📅 2026-02-07 - Nanoscopic progress bar, featuring realistic trickle animations.
 * [ngx-spinner](https://github.com/napster2210/ngx-spinner) ⭐ 871 | 🐛 16 | 🌐 CSS | 📅 2026-11-13 - A library for loading spinner for Angular.
 * [phantom-ui](https://github.com/Aejkatappaja/phantom-ui) ⭐ 818 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-27 - Structure-aware skeleton loader. One Web Component. Every framework.
@@ -1811,7 +1761,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [angular-smart-skeleton](https://github.com/Nikmakwana94/angular-smart-skeleton) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-02 - A flexible and reusable Angular skeleton loader for dynamic rows, columns, cards, lists, tables, and custom layouts.
 * [loaderx-arun](https://github.com/Arun44764/loaderx-arun) ⭐ 1 | 🐛 0 | 🌐 CSS | 📅 2026-05-30 - 500+ Next-Generation Animated UI Loaders.
 * [ng-overlay-skeleton-loader](https://github.com/ebrahim-salehipanah/ng-overlay-skeleton-loader) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-19 - A lightweight Angular directive to add customizable skeleton loading states to your components.
-* [ngxsmk-skeleton-loader](https://github.com/Cholki2025/ngxsmk-skeleton-loader) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A lightweight skeleton loader featuring SCSS animations and easy theming.
 * [shimmerkit](https://github.com/Eswar2000/shimmerkit) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-28 - Zero-dependency, framework-agnostic animated loaders & skeleton placeholders.
 * [ngx-loader](https://github.com/nisicadmir/ngx-loader) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-09 - Basic loader paired with a service for state management.
 * [ngx-promise-buttons](https://github.com/meysamsahragard/ngx-promise-buttons) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-20 - Chilled loading buttons for Angular.
@@ -1827,47 +1776,47 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [ngx-leaflet](https://github.com/bluehalo/ngx-leaflet) ⭐ 815 | 🐛 16 | 🌐 TypeScript | 📅 2026-09-11 - Core Leaflet package for Angular.
 * [ngx-mapbox-gl](https://github.com/Wykks/ngx-mapbox-gl) ⭐ 358 | 🐛 71 | 🌐 TypeScript | 📅 2026-02-14 - Angular binding of `mapbox-gl-js`.
-* [ngx-maplibre-gl](https://github.com/maplibre/ngx-maplibre-gl) ⭐ 124 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-13 - Angular binding of maplibre-gl.
+* [ngx-maplibre-gl](https://github.com/maplibre/ngx-maplibre-gl) ⭐ 124 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-02 - Angular binding of maplibre-gl.
 * [angular-yandex-maps](https://github.com/ddubrava/angular-yandex-maps) ⭐ 66 | 🐛 8 | 🌐 TypeScript | 📅 2026-08-07 - Yandex.Maps Angular components that implement the Yandex.Maps JavaScript API.
-* [ngx-leaflet-markercluster](https://github.com/bluehalo/ngx-leaflet-markercluster) ⭐ 61 | 🐛 20 | 🌐 TypeScript | 📅 2026-10-16 - Provides [leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) ⭐ 4,174 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-25 integration into Angular projects.
+* [ngx-leaflet-markercluster](https://github.com/bluehalo/ngx-leaflet-markercluster) ⭐ 61 | 🐛 20 | 🌐 TypeScript | 📅 2026-10-16 - Provides [leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) ⭐ 4,178 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-25 integration into Angular projects.
 * [cesium-angular-example](https://github.com/Developer-Plexscape/cesium-angular-example) ⭐ 53 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-20 - A simple web application that demonstrates integration of [Cesium](https://cesium.com) with the LATEST version of Angular.
 * [ng-azure-maps](https://github.com/arnaudleclerc/ng-azure-maps) ⭐ 19 | 🐛 20 | 🌐 TypeScript | 📅 2026-03-10 - Angular HTML-driven wrapper for azure-maps-controls, enabling easy integration into Angular applications.
 * [ng-mapcn](https://github.com/juanvieiraprado99/ng-mapcn) ⭐ 16 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - A set of composable MapLibre GL map components for Angular.
-* [workletjs](https://github.com/workletjs/workletjs) ⭐ 14 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - An Angular map component library that provides seamless integration with OpenLayers, enabling developers to create interactive and customizable maps.
+* [workletjs](https://github.com/workletjs/workletjs) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - An Angular map component library that provides seamless integration with OpenLayers, enabling developers to create interactive and customizable maps.
 * [ngx-google-maps-places](https://github.com/lekhmanrus/ngx-google-maps-places) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18 - Angular wrapper for Google Maps Places API, simplifying Google Places integration.
 * [ng-simple-maps](https://github.com/hanafnafs/ng-simple-maps) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-18 - Beautiful, lightweight SVG world maps for Angular applications.
 * [ngx-gaia-gis](https://github.com/Olympus-Analytics/ngx-gaia-gis) ⭐ 1 | 🐛 7 | 🌐 TypeScript | 📅 2025-12-01 - An Angular service that simplifies map creation and interaction using the powerful [OpenLayers](https://openlayers.org/) library.
 
 ### Markdown
 
-* [markstream](https://github.com/Simon-He95/markstream-vue) ⭐ 3,063 | 🐛 0 | 🌐 Vue | 📅 2026-11-27 - Render Markdown while it is still streaming.
+* [markstream](https://github.com/Simon-He95/markstream-vue) ⭐ 3,065 | 🐛 0 | 🌐 Vue | 📅 2026-11-27 - Render Markdown while it is still streaming.
 * [ngx-markdown](https://github.com/jfcere/ngx-markdown) ⭐ 1,196 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-13 - Angular library that combines Marked, Prism.js, Emoji-Toolkit, KaTeX, Mermaid and Clipboard.js.
-* [angular-markdown-editor](https://github.com/ghiscoding/angular-markdown-editor) ⭐ 177 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-15 - Angular Markdown Editor. All-in-one Markdown Editor and Preview.
-* [slide.ng](https://github.com/slide-ng/slide.ng) ⭐ 91 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-01 - Presentations written in markdown, with real Angular template syntax inside.
+* [angular-markdown-editor](https://github.com/ghiscoding/angular-markdown-editor) ⭐ 177 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 - Angular Markdown Editor. All-in-one Markdown Editor and Preview.
+* [slide.ng](https://github.com/slide-ng/slide.ng) ⭐ 92 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02 - Presentations written in markdown, with real Angular template syntax inside.
 * [ngx-remark](https://github.com/ericleib/ngx-remark) ⭐ 23 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-15 - Render markdown with custom Angular templates.
 * [m-render](https://github.com/Foblex/m-render) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-06 - A library for rendering Markdown with extended support for Angular components and code snippets.
 * [markular](https://github.com/larswaechter/markular) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-11 - A lightweight Markdown editor for Angular.
 * [md-juice](https://github.com/aruizcastillo/md-juice) ⭐ 6 | 🐛 0 | 🌐 CSS | 📅 2026-07-14 - A lightweight, tokenized CSS theme for Markdown HTML output.
-* [mdzip-editor](https://github.com/mdzip-project/mdzip-editor) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A reusable JavaScript, Angular, React and Vue viewer/editor for Markdown and MDZip (.mdz) files.
+* [mdzip-editor](https://github.com/mdzip-project/mdzip-editor) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - A reusable JavaScript, Angular, React and Vue viewer/editor for Markdown and MDZip (.mdz) files.
 * [mdbook-angular](https://github.com/bgotink/mdbook-angular) ⭐ 3 | 🐛 3 | 🌐 Rust | 📅 2026-08-05 - A renderer for [mdbook](https://rust-lang.github.io/mdBook/index.html) that turns Angular code samples into running Angular applications.
 * [ngx-md-slides](https://github.com/ngx-md-slides/ngx-md-slides) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-07-24 - Create multi-language presentations, using Markdown, HTML, and Angular components for live examples.
-* [@render-policy/angular](https://github.com/shteynu/render-policy/tree/main/packages/angular) ⭐ 2 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-25 - Renders streaming agent/LLM Markdown and HTML without `[innerHTML]` or `bypassSecurityTrustHtml`: sanitized to a fragment, image hosts allowlisted, Trusted Types-compatible.
+* [@render-policy/angular](https://github.com/shteynu/render-policy/tree/main/packages/angular) ⭐ 2 | 🐛 11 | 🌐 JavaScript | 📅 2026-12-02 - Renders streaming agent/LLM Markdown and HTML without `[innerHTML]` or `bypassSecurityTrustHtml`: sanitized to a fragment, image hosts allowlisted, Trusted Types-compatible.
 * [ngx-markdown-pages](https://github.com/jamesmandrews/ngx-markdown-pages) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-08 - An Angular library for rendering markdown files as routable pages.
-* [streamdown-angular](https://github.com/XurshidJurayev1/streamdown-angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-30 - Stream‑safe Markdown rendering for Angular, built for AI chat UIs. Angular port of [Vercel Streamdown](https://github.com/vercel/streamdown) ⭐ 5,793 | 🐛 41 | 🌐 TypeScript | 📅 2026-12-01.
+* [streamdown-angular](https://github.com/XurshidJurayev1/streamdown-angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-30 - Stream‑safe Markdown rendering for Angular, built for AI chat UIs. Angular port of [Vercel Streamdown](https://github.com/vercel/streamdown) ⭐ 5,797 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-02.
 * [mark-down](https://github.com/mzebley/mark-down) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-31 - A framework‑agnostic snippet engine with an Angular adapter that indexes Markdown at build time and renders HTML at runtime with optional sanitization.
 * [ngx-md-editable](https://codeberg.org/tomaszatoo/ngx-md-editable) - A lightweight Angular component that edits Markdown and renders expressive HTML content.
 
 ### Media
 
 * [Vidstack](https://github.com/vidstack/player) ⭐ 3,734 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-07 - Framework with UI components for custom web media players, plus a customizable Default Layout. See [installation guide](https://www.vidstack.io/docs/player/getting-started/installation/angular?styling=default-layout\&provider=video).
-* [cometchat-uikit-angular](https://github.com/cometchat/cometchat-uikit-angular) ⭐ 44 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - [CometChat](https://www.cometchat.com/) Angular UI Kit offers pre-built UI for quick, reliable, fully featured chat integration.
+* [cometchat-uikit-angular](https://github.com/cometchat/cometchat-uikit-angular) ⭐ 44 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - [CometChat](https://www.cometchat.com/) Angular UI Kit offers pre-built UI for quick, reliable, fully featured chat integration.
 * [angular-audio-context](https://github.com/chrisguttandin/angular-audio-context) ⭐ 22 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - An Angular wrapper for the Web Audio API's AudioContext.
 * [voicecapture-angular](https://github.com/angular-a11y/voicecapture-angular) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-02-04 - The library offers customizable options for handling voice input and transcription, making it a flexible solution for enhancing user interfaces.
-* [ngx-streaming-player](https://github.com/jhonsferg/ngx-streaming-player) ⭐ 5 | 🐛 24 | 🌐 TypeScript | 📅 2026-10-04 - A unified, plug-and-play video player component that handles HLS, DASH, MP4, and YouTube through a single API.
 * [ngx-audio-wave](https://github.com/joldibaev/ngx-audio-wave) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-13 - Very simple audio wave system from Silicon.
+* [ngx-streaming-player](https://github.com/jhonsferg/ngx-streaming-player) ⭐ 4 | 🐛 24 | 🌐 TypeScript | 📅 2026-10-04 - A unified, plug-and-play video player component that handles HLS, DASH, MP4, and YouTube through a single API.
 * [ngx-pro-media-player](https://github.com/kamal-dev1/ngx-pro-media-player) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-03 - Angular media player with audio, video, queue, crossfade, lyrics, and RTL support.
 * [MediaSFU-Angular](https://github.com/MediaSFU/MediaSFU-Angular) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Angular SDK for WebRTC video conferencing, webinars, livestreams, chat, screen sharing, recording, breakout rooms, whiteboards, polls, live subtitles, and translation.
-* [PanelWave Player](https://github.com/panelwave/player) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Open-source Angular library for rendering interactive graphic novels in the PanelWave JSON format.
+* [PanelWave Player](https://github.com/panelwave/player) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Open-source Angular library for rendering interactive graphic novels in the PanelWave JSON format.
 * [ng-three-model-cropper](https://github.com/AlexRynas/ng-three-model-cropper) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-17 - An Angular `Three.js` library for configurable 3D model cropping with GLB/FBX support and triangle-pruning export.
 * [@ngx-core/media-optimizer](https://github.com/barbozaa/media-optimizer-workspace) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-16 - Professional framework-agnostic library for image optimization, conversion, and compression.
 * [ngx-sync-videos](https://github.com/goodbaguette/ngx-sync-videos) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-30 - An Angular directive to simultaneously play, synchronize, and offset multiple videos.
@@ -1876,15 +1825,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Mixed Utilities
 
-* [Official Angular Components repository](https://github.com/angular/components) ⭐ 25,052 | 🐛 1,399 | 🌐 TypeScript | 📅 2026-11-30 - Component infrastructure and Material Design components for Angular.
-* [spartan](https://github.com/spartan-ng/spartan) ⭐ 3,018 | 🐛 101 | 🌐 TypeScript | 📅 2026-11-30 - Cutting-edge tools powering Angular full-stack development.
-* [rx-angular](https://github.com/rx-angular/rx-angular) ⭐ 1,964 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-30 - RxAngular toolkit for fully reactive apps focused on performance, template rendering, and developer experience.
-* [ng-web-apis](https://github.com/taiga-family/ng-web-apis) ⭐ 830 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - A set of common utils for consuming Web APIs with Angular.
-* [ngxtension-platform](https://github.com/ngxtension/ngxtension-platform) ⭐ 812 | 🐛 110 | 🌐 TypeScript | 📅 2026-11-24 - Utilities for Angular.
+* [Official Angular Components repository](https://github.com/angular/components) ⭐ 25,051 | 🐛 1,400 | 🌐 TypeScript | 📅 2026-12-02 - Component infrastructure and Material Design components for Angular.
+* [spartan](https://github.com/spartan-ng/spartan) ⭐ 3,018 | 🐛 99 | 🌐 TypeScript | 📅 2026-12-02 - Cutting-edge tools powering Angular full-stack development.
+* [rx-angular](https://github.com/rx-angular/rx-angular) ⭐ 1,964 | 🐛 169 | 🌐 TypeScript | 📅 2026-11-30 - RxAngular toolkit for fully reactive apps focused on performance, template rendering, and developer experience.
+* [ng-web-apis](https://github.com/taiga-family/ng-web-apis) ⭐ 830 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - A set of common utils for consuming Web APIs with Angular.
+* [ngxtension-platform](https://github.com/ngxtension/ngxtension-platform) ⭐ 813 | 🐛 110 | 🌐 TypeScript | 📅 2026-11-24 - Utilities for Angular.
 * [ngx-device-detector](https://github.com/AhsanAyaz/ngx-device-detector) ⭐ 560 | 🐛 33 | 🌐 TypeScript | 📅 2026-06-08 - An Angular library to detect the device, OS, and browser details.
-* [daffodil](https://github.com/graycoreio/daffodil) ⭐ 465 | 🐛 225 | 🌐 TypeScript | 📅 2026-11-30 - Angular Ecommerce PWA Framework.
+* [daffodil](https://github.com/graycoreio/daffodil) ⭐ 465 | 🐛 223 | 🌐 TypeScript | 📅 2026-12-02 - Angular Ecommerce PWA Framework.
 * [ts-cacheable](https://github.com/angelnikolov/ts-cacheable) ⭐ 353 | 🐛 7 | 🌐 TypeScript | 📅 2026-03-25 - A popular platform-agnostic caching library.
-* [jscutlery devkit](https://github.com/jscutlery/devkit) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - Tools that make Angular developer's life easier.
+* [jscutlery devkit](https://github.com/jscutlery/devkit) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - Tools that make Angular developer's life easier.
 * [signality](https://github.com/signalityjs/signality) ⭐ 215 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-10 - A collection of atomic utilities for building reactive compositions in Angular.
 * [ngx-oneforall](https://github.com/love1024/ngx-oneforall) ⭐ 189 | 🐛 5 | 🌐 TypeScript | 📅 2026-07-05 - An Angular library with reusable pipes, directives, services, decorators, constants, enums, and more.
 * [ngify](https://github.com/ngify/ngify) ⭐ 141 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30 - Use Angular features outside of Angular.
@@ -1906,24 +1855,23 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-as](https://github.com/nigrosimone/ng-as) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-26 - Angular pipe and directive for type casting template variables.
 * [ngx-lift](https://github.com/wghglory/ngx-lift-workspace) ⭐ 7 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - `clr-lift` and `ngx-lift` enhance Angular with utilities, operators, and components for simplified development.
 * [Indice.Angular](https://github.com/indice-co/Indice.Angular) ⭐ 7 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-09 - A collection of Angular libraries providing authentication, configuration, and reusable components for Angular v20+ applications.
-* [dfts-common](https://github.com/Dafnik/dfts-common) ⭐ 5 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - Collection of TypeScript libraries (icons and other utilities).
+* [dfts-common](https://github.com/Dafnik/dfts-common) ⭐ 5 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - Collection of TypeScript libraries (icons and other utilities).
 * [ng-kit](https://github.com/js-smart/ng-kit) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - Reusable Angular components built with Angular Material and Bootstrap 5.x, Utility classes/functions for Date, Form and String operations.
 * [ngx-nuts-and-bolts](https://github.com/infinum/ngx-nuts-and-bolts) ⭐ 5 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-30 - A collection of commonly used pieces of Angular-related code that are used by [Infinum](https://infinum.com/).
 * [ng-catbee](https://github.com/catbee-technologies/ng-catbee) ⭐ 5 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 - A collection of Angular libraries developed and maintained by the [Catbee](https://catbee.in/docs/@ng-catbee/) team.
-* [dasch-ng](https://github.com/DaSchTour/dasch-ng) ⭐ 5 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-30 - A collection of reusable Angular libraries and TypeScript utilities for modern web development.
+* [dasch-ng](https://github.com/DaSchTour/dasch-ng) ⭐ 5 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-02 - A collection of reusable Angular libraries and TypeScript utilities for modern web development.
 * [angular-3d](https://github.com/Hive-Academy/angular-3d) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-21 - Modern Angular libraries for building stunning 3D graphics and scroll animations.
 * [npm-ntk-cms-angular](https://github.com/akaravi/npm-ntk-cms-angular) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-17 - This monorepo contains a collection of 9 reusable Angular libraries designed for building modern CMS applications.
 * [ssv.ngx](https://github.com/sketch7/ssv.ngx) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-27 - Mono-repo of libraries from [sketch7](https://github.com/sketch7) including [ngx.command](https://github.com/sketch7/ssv.ngx/tree/master/libs/ngx.command#readme) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-27 and [ngx.ux](https://github.com/sketch7/ssv.ngx/blob/master/libs/ngx.ux/README.md) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-27.
-* [dfx-common](https://github.com/Dafnik/dfx-common) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Collection of Angular libraries including `dfx-qrcode` and more.
+* [dfx-common](https://github.com/Dafnik/dfx-common) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Collection of Angular libraries including `dfx-qrcode` and more.
 * [angular-toolbox](https://github.com/pechemann/angular-toolbox) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-27 - A library that provides useful tools for Angular apps development.
 * [ngx-signals-plus](https://github.com/dszendrei/ngx-signals-plus) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Additional Signals to improve developer experience.
 * [@everllence/ngx-tools](https://github.com/everllence/ngx-tools) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-12 - A collection of libraries designed to elevate your Angular development experience.
 * [xprng](https://github.com/ziv/xprng) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2025-12-24 - Micro packages of simple and smart components for Angular.
 * [@ibenvandeveire opensource](https://github.com/IbenTesara/opensource) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-21 - A monorepo hosting multiple packages—both Angular and non-Angular—developed and maintained by [Iben Van de Veire](https://github.com/IbenTesara).
-* [telperion](https://github.com/telperiontech/telperion) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - A collection of high-quality, framework-independent utilities and tools for modern web development, including [ng-pack](https://github.com/telperiontech/telperion/tree/main/libs/ng-pack) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30.
+* [telperion](https://github.com/telperiontech/telperion) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - A collection of high-quality, framework-independent utilities and tools for modern web development, including [ng-pack](https://github.com/telperiontech/telperion/tree/main/libs/ng-pack) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02.
 * [angular-helpers](https://github.com/Gaspar1992/angular-helpers) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - A suite of Angular libraries that help you build secure, browser-integrated applications with a clean developer experience.
 * [dgkit](https://github.com/grynyk/dgkit) ⭐ 2 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-02 - A growing collection of open-source frontend agnostic and Angular libraries, developer tools, and frontend utilities.
-* [ngx-utility](https://github.com/OPI-PIB/ngx-utility) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-27 - Various helpers for forms, zones, DOM manipulation, HTTP requests, and more.
 * [@shanieMoonlight/moonlight-repo](https://github.com/shanieMoonlight/moonlight-repo) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - Monorepo of SpiderBaby’s open-source Angular libraries, utilities, and demo applications.
 * [@jchpro/ng](https://github.com/jchpro/ng) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-17 - Monorepo of various libraries for Angular.  Visit [example page](https://ng.jchpro.pl/) for more info.
 * [ngx-primeng-toolkit](https://github.com/md-redwan-hossain/ngx-primeng-toolkit) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-10 - Comprehensive TypeScript utilities for Angular state management with PrimeNG helpers, `ng-select`, storage, and NgRx caching.
@@ -1945,10 +1893,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [strictly-typed-mat-dialog](https://github.com/JustSolve-self-serve/strictly-typed-mat-dialog) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-22 - Angular material library to improve type safety around mat dialogs.
 * [prettier-modals](https://github.com/antuuanyf/prettier-modals) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-11 - Angular directives and an injectable service for Prettier Modals — beautiful open/close animations for native `<dialog>` elements, powered by GSAP Flip.
 * [ngx-modalieur](https://github.com/kazepis/ngx-modalieur) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-11 - Bootstrap-styled modals using Angular CDK Dialog.
-* [ngx-call](https://github.com/hebus/ngx-call) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Imperative, type-safe, and promise-based dialogs for Angular, inspired by [React Call](https://github.com/desko27/react-call) ⭐ 1,380 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-01's `createCallable`.
+* [ngx-call](https://github.com/hebus/ngx-call) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Imperative, type-safe, and promise-based dialogs for Angular, inspired by [React Call](https://github.com/desko27/react-call) ⭐ 1,381 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-01's `createCallable`.
 * [ngx-dialog](https://github.com/soc221b/ngx-dialog) ⭐ 1 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-18 - Type-safe Angular Dialogs Directive for Angular 16+.
 * [ng-modal-service](https://github.com/nhusby/ng-modal-service) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-28 - A simple Angular modal Service.
-* [ngx-side-page](https://github.com/strikerh/ngx-side-page) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2025-12-01 - Versatile Angular library for slide‑out side panels with smooth, service‑based animations, like Material dialogs for side pages.
 * [async-modal-ngx](https://github.com/antonioconselheiro/async-modal-ngx) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-01-13 - This library renders Angular components with flexible data flow, while all styling and modal-host design remain your responsibility.
 * [ngx-dialog-forge](https://github.com/HoplaGeiss/ngx-dialog-forge) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-26 - Declarative, signals-native Angular dialog library built on the native dialog element.
 * [ngx-minimal-modal](https://github.com/ThePipeFox/ngx-minimal-modal) ⭐ 1 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-13 - A small, unopinionated library that provides a straightforward way to work with modals (pop-ups) in an Angular app.
@@ -1957,17 +1904,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Notifications
 
 * [ngx-sweetalert2](https://github.com/sweetalert2/ngx-sweetalert2) ⭐ 671 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - Declarative, reactive, and template-driven SweetAlert2 integration for Angular.
-* [hot-toast](https://github.com/ngxpert/hot-toast) ⭐ 222 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-23 - Smoking hot toast notifications for Angular.
-* [Kodon](https://github.com/Kokkinis99/Kodon) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-07 - Sonner-style toast notifications built on Angular Primitives.
+* [hot-toast](https://github.com/ngxpert/hot-toast) ⭐ 223 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-23 - Smoking hot toast notifications for Angular.
+* [Kodon](https://github.com/Kokkinis99/Kodon) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-07 - Sonner-style toast notifications built on Angular Primitives.
 * [angular-bootstrap-toast-service](https://github.com/svierk/angular-bootstrap-toast-service) ⭐ 18 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Angular project for sending Bootstrap based toast notifications including Vercel deployment.
 * [notifyx](https://github.com/awalhadi/notifyx) ⭐ 17 | 🐛 0 | 🌐 CSS | 📅 2026-11-25 - A simple, customizable toast library for JavaScript/TypeScript with zero dependencies.
 * [flexi-toast](https://github.com/FlexiUI-labs/flexi-toast) ⭐ 10 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-08 - Angular toast notification component with title, message, icon types, auto-dismiss, manual close, animations, theme, and positioning support.
-* [toastify](https://github.com/andreasnicolaou/toastify) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - Lightweight and customizable toast notifications for web applications.
+* [toastify](https://github.com/andreasnicolaou/toastify) ⭐ 9 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - Lightweight and customizable toast notifications for web applications.
 * [ngx-signal-toast](https://github.com/white-devil1/ngx-signal-toast-workspace) ⭐ 8 | 🐛 1 | 🌐 TypeScript | 📅 2026-03-17 - Signal-first toast notification library for Angular 21+ with zoneless support, zero dependencies, SSR safety and powerful theming.
 * [ngx-retoast](https://github.com/EliasVal/ngx-retoast) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-13 - A rewrite of the archived `ngx-toastr` library, designed for modern Angular applications.
 * [ngx-french-toast](https://github.com/thiagopg84/ngx-french-toast) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-09 - Lightweight, customizable Angular 14+ toast library for informative messages, feedback, and dynamic component support.
 * [ngx-snotifire](https://github.com/ccpatrut/ngx-snotifire) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-12 - A flexible toast library offering multiple notification types, simultaneous positions, rich configuration, full custom styling, built‑in themes, callbacks, and custom HTML support.
-* [OneSignal](https://documentation.onesignal.com/docs/angular-setup) - Integrate OneSignal into Angular apps with [onesignal-ngx](https://github.com/OneSignal/onesignal-ngx) ⭐ 5 | 🐛 2 | 🌐 Shell | 📅 2026-11-24 for push and in‑app messaging.
+* [OneSignal](https://documentation.onesignal.com/docs/angular-setup) - Integrate OneSignal into Angular apps with [onesignal-ngx](https://github.com/OneSignal/onesignal-ngx) ⭐ 5 | 🐛 2 | 🌐 Shell | 📅 2026-12-01 for push and in‑app messaging.
 * [web-notifier](https://github.com/andreasnicolaou/web-notifier) ⭐ 5 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-01 - Lightweight, flexible web notification library with simple RxJS‑based API for browser notifications.
 * [ngx-notitia](https://github.com/klajdm/ngx-notitia) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Updated fork of `ngx-toastr` with additional features, fixes, and modernizations for Angular 21+.
 * [ngx-notifier](https://github.com/sibiraj-s/ngx-notifier) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30 - A Simple Notification Service for Angular applications.
@@ -1976,7 +1923,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-toast](https://github.com/aminekun90/ngx-toast) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-20 - A lightweight, high-performance, and Zoneless-ready toast notification library for Angular 21+ and React 18+.
 * [@IQXLimited/ngx-toastr](https://github.com/IQXLimited/ngx-toastr) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-09-10 - A fork of `ngx-toastr` that adds extra features, improvements, and customizations.
 * [ngx-toastr-notifier](https://github.com/Mazen-Embaby/ngx-toastr-notifier) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-07-10 - Lightweight, customizable Angular 20+ toast notifications with Material design and flexible APIs, replacing `toastr`.
-* [ngx-dynamic-toast](https://github.com/ederjavs/ngx-dynamic-toast) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-27 - An elegant, liquid-smooth toast notification library for Angular, heavily inspired by the beautiful [Sileo](https://github.com/hiaaryan/sileo) ⭐ 1,859 | 🐛 23 | 🌐 TypeScript | 📅 2026-10-14 project.
+* [ngx-dynamic-toast](https://github.com/ederjavs/ngx-dynamic-toast) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-27 - An elegant, liquid-smooth toast notification library for Angular, heavily inspired by the beautiful [Sileo](https://github.com/hiaaryan/sileo) ⭐ 1,860 | 🐛 23 | 🌐 TypeScript | 📅 2026-10-14 project.
 * [ngx-herald](https://github.com/HoplaGeiss/ngx-herald) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-16 - A lightweight, modern Angular toast notification library. Signals-first, zoneless-compatible, zero runtime dependencies, and an easy-to-use alternative to ngx-toastr.
 * [makki-toast-package](https://github.com/DanielJimenezC/makki-toast-package) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-25 - A customizable toast component built to streamline the creation and management of tailored alerts.
 * [ngx-mat-toast](https://github.com/Robin-Bley/ngx-mat-toast) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Angular toast notification library built on top of Angular Material `MatSnackBar`.
@@ -1992,13 +1939,13 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-toastf](https://github.com/darioegb/ngx-toast) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-27 - A lightweight, standalone-first toast notification service for Angular that requires zero template markup or `ViewContainerRef`.
 * [ng-toast](https://github.com/stefankuburovic/ng-toast) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-09 - A lightweight, zoneless Angular toast notification utility powered strictly by Signals and RxJS, with zero external dependencies.
 * [ngx-callout](https://github.com/vishaalsharmaa/ngx-callout) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-13 - Beautiful, accessible callouts for Angular.
-* [toastcraft](https://github.com/AnantDuhan/toastcraft) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Toast notifications with 15 built-in designs for JavaScript, TypeScript and Angular ([ngx-toastcraft](https://www.npmjs.com/package/ngx-toastcraft)).
+* [toastcraft](https://github.com/AnantDuhan/toastcraft) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Toast notifications with 15 built-in designs for JavaScript, TypeScript and Angular ([ngx-toastcraft](https://www.npmjs.com/package/ngx-toastcraft)).
 
 ### Onboarding and Product Tours
 
-* [angular-shepherd](https://github.com/shipshapecode/angular-shepherd) ⭐ 239 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-23 - An Angular wrapper for the site tour library [Shepherd](https://github.com/shipshapecode/shepherd) ⭐ 13,842 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-23.
+* [angular-shepherd](https://github.com/shipshapecode/angular-shepherd) ⭐ 239 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02 - An Angular wrapper for the site tour library [Shepherd](https://github.com/shipshapecode/shepherd) ⭐ 13,843 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-23.
 * [ngx-ui-tour](https://github.com/hakimio/ngx-ui-tour) ⭐ 226 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-15 - A UI tour library inspired by [angular-ui-tour](https://github.com/benmarch/angular-ui-tour) ⭐ 161 | 🐛 22 | 🌐 JavaScript | 📅 2019-03-14.
-* [skyux](https://github.com/blackbaud/skyux) ⭐ 56 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - SKY UX components for Angular.
+* [skyux](https://github.com/blackbaud/skyux) ⭐ 56 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - SKY UX components for Angular.
 * [ngx-onboarding](https://github.com/rosen-group/ngx-onboarding) ⭐ 52 | 🐛 16 | 🌐 TypeScript | 📅 2026-10-22 - Onboarding library for seamless Angular tutorials, helping users quickly learn and navigate your app.
 * [ngx-custom-tour](https://github.com/miraxes/ngx-custom-tour) ⭐ 10 | 🐛 0 | 🌐 HTML | 📅 2026-03-07 - Easy to customize step-by-step tour / onboarding for Angular 15+.
 * [ngx-web-tour](https://github.com/abbas-mgz/ngx-web-tour) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-18 - A customizable product tour library for Angular applications that supports user onboarding with animations and professional UI.
@@ -2009,12 +1956,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### PDF
 
-* [embed-pdf-viewer](https://github.com/embedpdf/embed-pdf-viewer) ⭐ 4,697 | 🐛 292 | 🌐 TypeScript | 📅 2026-12-01 - Embeddable PDF viewer for plain HTML, React, Vue, Svelte, and Angular.
-* [ngx-extended-pdf-viewer](https://github.com/stephanrauh/ngx-extended-pdf-viewer) ⭐ 581 | 🐛 1 | 🌐 Fluent | 📅 2026-11-26 - A full-blown PDF viewer for Angular 16+.
-* [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) ⭐ 254 | 🐛 40 | 🌐 JavaScript | 📅 2026-11-24 - An Angular component for PDFJS and ViewerJS (Supports all versions of Angular).
+* [embed-pdf-viewer](https://github.com/embedpdf/embed-pdf-viewer) ⭐ 4,698 | 🐛 292 | 🌐 TypeScript | 📅 2026-12-01 - Embeddable PDF viewer for plain HTML, React, Vue, Svelte, and Angular.
+* [ngx-extended-pdf-viewer](https://github.com/stephanrauh/ngx-extended-pdf-viewer) ⭐ 581 | 🐛 1 | 🌐 Fluent | 📅 2026-12-01 - A full-blown PDF viewer for Angular 16+.
+* [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) ⭐ 254 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-24 - An Angular component for PDFJS and ViewerJS (Supports all versions of Angular).
 * [rm-ng-pdf-export](https://github.com/malikrajat/rm-ng-pdf-export) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-12 - Angular library for generating and exporting ultra-high-quality PDFs from HTML content with smart page breaking and crystal-clear rendering.
 * [pdf-viewer-kit](https://github.com/AmanKrr/pdf-viewer-kit) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-08 - A modern, high-performance, framework-agnostic, lightweight PDF viewer and annotation library built on top of `pdf.js`.
-* [Angular Image & PDF Viewer](https://github.com/NiranjanKushwaha/imgPdfViewer_library_Angular) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-13 - A customizable library for viewing PDFs and images using Mozilla’s [pdf.js](https://github.com/mozilla/pdf.js) ⭐ 54,209 | 🐛 460 | 🌐 JavaScript | 📅 2026-11-30 engine for smooth previews.
+* [Angular Image & PDF Viewer](https://github.com/NiranjanKushwaha/imgPdfViewer_library_Angular) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-13 - A customizable library for viewing PDFs and images using Mozilla’s [pdf.js](https://github.com/mozilla/pdf.js) ⭐ 54,220 | 🐛 456 | 🌐 JavaScript | 📅 2026-12-01 engine for smooth previews.
 * [ngpdf](https://github.com/ngpdf/ngpdf) ⭐ 4 | 🐛 101 | 🌐 TypeScript | 📅 2026-11-27 - Write PDFs as Angular components: pdf-\* elements laid out with flexbox, paginated tables with repeating headers, page numbers and selectable text, rendered in the browser.
 * [ngx-pdf-viewer](https://github.com/subedigaurav/ngx-pdf-viewer) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-05 - A lightweight PDF viewer library for Angular applications.
 * [ngx-document-signer](https://github.com/YaseenAlMufti/ngx-document-signer) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-15 - A reusable package that provides a PDF form creator and PDF signer.
@@ -2024,7 +1971,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [ng-generic-pipe](https://github.com/nigrosimone/ng-generic-pipe) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-26 - Generic pipe for Angular application.
 * [ngx-transforms](https://github.com/mofirojean/ngx-transforms) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-20 - 90+ standalone, tree-shakable pipes for strings, numbers, dates, arrays, objects, and more.
-* [ng-dompurify](https://github.com/taiga-family/ng-dompurify) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Angular Sanitizer/Pipe using [DOMPurify](https://github.com/cure53/DOMPurify) ⭐ 17,561 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28 with full configuration support.
+* [ng-dompurify](https://github.com/taiga-family/ng-dompurify) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Angular Sanitizer/Pipe using [DOMPurify](https://github.com/cure53/DOMPurify) ⭐ 17,566 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 with full configuration support.
 * [memoize-pipe](https://github.com/ngx-rock/memoize-pipe) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-02 - A universal pipe for memoizing computations in Angular templates.
 * [ngx-dynamic-search](https://github.com/mustafaer/ngx-dynamic-search) ⭐ 1 | 🐛 13 | 🌐 TypeScript | 📅 2026-06-26 - Angular pipe designed for dynamic, deep search filtering across complex nested objects and arrays.
 * [ngx-name-capitalize](https://github.com/gabo2151/ngx-name-capitalize) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-13 - Angular pipe for name capitalization that formats compound surnames, linguistic particles, hyphenated names, apostrophes, and Unicode characters.
@@ -2032,35 +1979,34 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Printing
 
-* [ngx-print](https://github.com/ngx-print/ngx-print) ⭐ 176 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-16 - A plug n' play Angular library to print your stuff.
+* [ngx-print](https://github.com/ngx-print/ngx-print) ⭐ 176 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - A plug n' play Angular library to print your stuff.
 * [ngx-printer-demo](https://github.com/plaetzchen79/ngx-printer-demo) ⭐ 34 | 🐛 15 | 🌐 TypeScript | 📅 2026-04-08 - A simple Angular service to print a window, parts of a window (div), images, HTMLElements or Angular Objects.
 * [ngx-pos-print](https://github.com/gmetenou7/NGX-POS-PRINT) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-02 - Print receipts on POS thermal printers from your Angular app.
 
 ### QR Codes
 
-* [qrcode-angular](https://github.com/selfxyz/self/tree/main/sdk/qrcode-angular) ⭐ 1,267 | 🐛 40 | 🌐 Circom | 📅 2026-11-30 - A streamlined Angular library that creates verification QR codes for [Self.xyz](https://self.xyz/).
+* [qrcode-angular](https://github.com/selfxyz/self/tree/main/sdk/qrcode-angular) ⭐ 1,267 | 🐛 40 | 🌐 Circom | 📅 2026-12-02 - A streamlined Angular library that creates verification QR codes for [Self.xyz](https://self.xyz/).
 * [ngx-scanner](https://github.com/zxing-js/ngx-scanner) ⭐ 665 | 🐛 89 | 🌐 TypeScript | 📅 2026-07-02 - Angular QR code, Barcode, DataMatrix, scanner component using ZXing.
 * [angularx-qrcode](https://github.com/cordobo/angularx-qrcode) ⭐ 512 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-17 - A fast and easy-to-use Ivy compatible Ionic and Angular QR Code Generator library.
 * [ngx-kjua](https://github.com/werthdavid/ngx-kjua) ⭐ 92 | 🐛 12 | 🌐 TypeScript | 📅 2026-03-30 - Angular QR-Code generator component using [kjua](https://github.com/lrsjng/kjua) ⭐ 287 | 🐛 6 | 🌐 JavaScript | 📅 2024-11-10.
 * [ng-qrcode](https://github.com/mnahkies/ng-qrcode) ⭐ 58 | 🐛 11 | 🌐 TypeScript | 📅 2026-08-03 - Easy to use AOT compatible QR code generator for Angular projects.
 * [qr-code-label-designer](https://github.com/shashi089/qr-code-label-designer) ⭐ 48 | 🐛 4 | 🌐 TypeScript | 📅 2026-08-31 - Framework-agnostic QR code label & badge designer for React, Angular, Vue, Svelte, & Node.js.
-* [qrdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) ⭐ 41 | 🐛 38 | 🌐 TypeScript | 📅 2026-12-01 - Standalone Angular 20+ component (`qrdx/angular`) that draws styled QR codes as SVG, with dot and eye patterns, gradients, logos, frames, signal inputs and server rendering.
-* [dfts-qrcode](https://github.com/Dafnik/dfts-common/tree/main/libs/dfts-qrcode) ⭐ 5 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 - A tiny and simple-to-use JavaScript / TypeScript QR-Code generator library. Fully type-safe and ES modules compatible.
-* [ng-qrcode-svg](https://github.com/larscom/ng-qrcode-svg) ⭐ 4 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-30 - Simple QR code generator (SVG only) for Angular.
+* [qrdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) ⭐ 41 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-01 - Standalone Angular 20+ component (`qrdx/angular`) that draws styled QR codes as SVG, with dot and eye patterns, gradients, logos, frames, signal inputs and server rendering.
+* [dfts-qrcode](https://github.com/Dafnik/dfts-common/tree/main/libs/dfts-qrcode) ⭐ 5 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - A tiny and simple-to-use JavaScript / TypeScript QR-Code generator library. Fully type-safe and ES modules compatible.
+* [ng-qrcode-svg](https://github.com/larscom/ng-qrcode-svg) ⭐ 4 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-02 - Simple QR code generator (SVG only) for Angular.
 * [angular-qr-code-scanner](https://github.com/Thai-Informatics-System/angular-qr-code-scanner) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - A lightweight Angular camera QR scanner featuring continuous scanning, touch control, and iOS recovery.
 
 ### Router
 
-* [ssgoi](https://github.com/meursyphus/ssgoi) ⭐ 1,020 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-16 - Animates the change between routes without taking over navigation.
+* [ssgoi](https://github.com/meursyphus/ssgoi) ⭐ 1,020 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-02 - Animates the change between routes without taking over navigation.
 * [ngx-quicklink](https://github.com/mgechev/ngx-quicklink) ⭐ 755 | 🐛 27 | 🌐 TypeScript | 📅 2026-08-06 - Quicklink prefetching strategy for the Angular router.
-* [ui-router](https://github.com/ui-router/angular) ⭐ 366 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - State-based routing in Angular is enabled through [UI-Router for Angular](https://ui-router.github.io).
+* [ui-router](https://github.com/ui-router/angular) ⭐ 367 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - State-based routing in Angular is enabled through [UI-Router for Angular](https://ui-router.github.io).
 * [xng-breadcrumb](https://github.com/udayvunnam/xng-breadcrumb) ⭐ 246 | 🐛 3 | 🌐 TypeScript | 📅 2026-03-09 - Zero‑config, lightweight, configurable, reactive breadcrumbs for Angular 6+.
 * [angular-typed-router](https://github.com/dominicbachmann/angular-typed-router) ⭐ 16 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-03 - Type‑safe Angular navigation from a single Routes array, yielding inferred path unions and typed navigate tuples with zero codegen or runtime cost.
-* [real-router](https://github.com/greydragon888/real-router) ⭐ 14 | 🐛 94 | 🌐 TypeScript | 📅 2026-12-01 - Data-first router for JavaScript — the most declarative router for client applications.
+* [real-router](https://github.com/greydragon888/real-router) ⭐ 14 | 🐛 86 | 🌐 TypeScript | 📅 2026-12-02 - Data-first router for JavaScript — the most declarative router for client applications.
 * [ngx-back-button](https://github.com/rbalet/ngx-back-button) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - A library for handling proper Angular back button capability.
 * [ngx-multi-level-push-menu](https://github.com/ramiz4/ngx-multi-level-push-menu) ⭐ 6 | 🐛 26 | 🌐 TypeScript | 📅 2026-10-04 - A modern, accessible Angular component for responsive multi-level push menus with extensive customization options.
 * [ngx-href](https://github.com/rbalet/ngx-href) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-01-16 - A directive that allows href to understand Angular's router while retaining its default functionality.
-* [ngx-speculation-rules](https://github.com/SkyZeroZx/ngx-speculation-rules) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - Angular library for the [Speculation Rules API](https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API) enabling prefetching and prerendering for faster, SSR- and Zoneless-compatible navigation.
 * [angular-router-menus](https://github.com/muuvmuuv/angular-router-menus) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-19 - Typed, customizable Angular route‑based menus with multi‑navigation, nested dropdowns, and injection‑token access.
 * [ngx-route-manager](https://github.com/perez247/ngx-route-manager) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-11 - A simple library to store all route urls used in the application.
 * [ngx-url-params](https://github.com/shlomog12/ngx-url-params) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-15 - Lightweight Angular service for managing and synchronizing URL query parameters with a concise, reactive API.
@@ -2070,8 +2016,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Scroll
 
-* [simplebar](https://github.com/Grsmto/simplebar) ⭐ 6,408 | 🐛 112 | 🌐 TypeScript | 📅 2025-11-09 - Custom scrollbars vanilla JavaScript library with native scroll, done simple, lightweight, easy to use and cross-browser.
-* [OverlayScrollbars](https://github.com/KingSora/OverlayScrollbars) ⭐ 5,251 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17 - JavaScript plugin for custom styleable overlay scrollbars that hide natives while preserving functionality.
+* [simplebar](https://github.com/Grsmto/simplebar) ⭐ 6,407 | 🐛 112 | 🌐 TypeScript | 📅 2025-11-09 - Custom scrollbars vanilla JavaScript library with native scroll, done simple, lightweight, easy to use and cross-browser.
+* [OverlayScrollbars](https://github.com/KingSora/OverlayScrollbars) ⭐ 5,252 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-17 - JavaScript plugin for custom styleable overlay scrollbars that hide natives while preserving functionality.
 * [ngx-scrollbar](https://github.com/MurhafSousli/ngx-scrollbar) ⭐ 653 | 🐛 7 | 🌐 TypeScript | 📅 2026-04-30 - Custom overlay-scrollbars with native scrolling mechanism.
 * [ngx-page-scroll](https://github.com/Nolanus/ngx-page-scroll) ⭐ 469 | 🐛 30 | 🌐 TypeScript | 📅 2026-07-16 - Animated scrolling functionality for Angular written in pure TypeScript.
 * [ngx-ui-scroll](https://github.com/dhilt/ngx-ui-scroll) ⭐ 231 | 🐛 9 | 🌐 TypeScript | 📅 2026-02-16 - Virtual/infinite scroll for Angular.
@@ -2086,10 +2032,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-zoneless-scrollbar](https://github.com/Legalfina/ngx-zoneless-scrollbar) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-27 - A lightweight Angular scrollbar built for zoneless mode, using native scrolling with CSS styling.
 * [ngx-responsive-virtual-scroll](https://github.com/dcbeck/ngx-responsive-virtual-scroll) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-09 - Fast, lightweight Angular virtual scrolling for single‑column lists, responsive grids, and view caching.
 * [ngx-virtual-dnd](https://github.com/gultyayev/ngx-virtual-dnd) ⭐ 5 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-21 - Angular drag and drop for virtual scrolling.
-* [ngx-tracing-beam](https://github.com/omnedia/ngx-tracing-beam) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to add an animated tracing beam to your vertical scrolling.
 * [ngx-virtual-sortable](https://github.com/mfuu/ngx-virtual-sortable) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-08-16 - A virtual scrolling list component that can be sorted by dragging.
 * [ngx-virtual-grid](https://github.com/theryansmee/ngx-virtual-grid) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-06 - A responsive, virtual‑scrolling Angular grid that supports infinite loading, uses CSS Grid, automatically measures item sizes, and renders only the visible elements.
-* [@omnedia/ngx-scrollbar](https://github.com/omnedia/ngx-scrollbar) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - Custom scrollbar with smooth scrolling and full styling control.
 * [ngx-scroll-top](https://github.com/ProAngular/ngx-scroll-top) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Configurable, lightweight back to top button for Angular projects.
 * [ngx-scrollbar-ultimate](https://github.com/andrew-dev283/ngx-scrollbar-ultimate) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-17 - A lightweight library for vertical scrolling.
 * [ngx-virtual-scroller-flexible](https://github.com/onexip/ngx-virtual-scroller-flexible) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-03 - Ultra‑fast, flexible virtual scroller rendering unlimited items with varying heights seamlessly.
@@ -2097,16 +2041,15 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Storage
 
-* [dexie](https://github.com/dexie/Dexie.js) ⭐ 14,696 | 🐛 596 | 🌐 TypeScript | 📅 2026-11-28 - A Minimalistic Wrapper for IndexedDB.
-* [signaldb](https://github.com/maxnowack/signaldb) ⭐ 690 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - Local JavaScript DB with MongoDB‑like interface, TypeScript, signal‑based reactivity, schema‑less design, and fast queries.
+* [dexie](https://github.com/dexie/Dexie.js) ⭐ 14,699 | 🐛 597 | 🌐 TypeScript | 📅 2026-11-28 - A Minimalistic Wrapper for IndexedDB.
+* [signaldb](https://github.com/maxnowack/signaldb) ⭐ 691 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - Local JavaScript DB with MongoDB‑like interface, TypeScript, signal‑based reactivity, schema‑less design, and fast queries.
 * [angular-async-local-storage](https://github.com/cyrilletuzi/angular-async-local-storage) ⭐ 676 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - Efficient client-side storage for Angular: simple API + performance + Observables + validation.
-* [ng2-webstorage](https://github.com/PillowPillow/ng2-webstorage) ⭐ 425 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-13 - LocalStorage and SessionStorage manager.
+* [ng2-webstorage](https://github.com/PillowPillow/ng2-webstorage) ⭐ 425 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - LocalStorage and SessionStorage manager.
 * [ngx-indexed-db](https://github.com/assuncaocharles/ngx-indexed-db) ⭐ 189 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27 - Wraps IndexedDB in an Angular service.
 * [ngx-reactive-storage](https://github.com/e-oz/ngx-reactive-storage) ⭐ 53 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-20 - Wrapper for IndexedDB/localStorage with promise‑based API, supporting Angular Signals and RxJS Observables.
 * [angular-web-storage](https://github.com/cipchk/angular-web-storage) ⭐ 37 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-15 - Angular decorator to save and restore of HTML5 Local & Session Storage.
 * [convex-angular](https://github.com/azhukaudev/convex-angular) ⭐ 36 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - The Angular client for Convex.
 * [@moltendb-web/angular](https://github.com/maximilian27/moltendb-web) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-19 - Rust/WebAssembly local‑first DB for Angular with Signals, OPFS, GraphQL‑style queries, and Web Workers.
-* [ngx-persist](https://github.com/khvedela/ngx-persist) ⭐ 3 | 🐛 11 | 🌐 TypeScript | 📅 2025-11-26 - A type‑safe, signal‑based persistent state utility for Angular, syncing with localStorage, sessionStorage, IndexedDB, or custom backends.
 * [ngx-secure-storage](https://github.com/MadeByRaymond/ngx-secure-storage) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-18 - SSR-compatible Angular service to securely store, retrieve, and manage encrypted data in localStorage and sessionStorage using AES encryption.
 * [ng-storage](https://github.com/edisonaugusthy/ng-storage) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2026-01-21 - A modern, reactive Angular service for browser storage management with AES-GCM encryption, TTL, change notifications, and Apollo-style providers.
 * [ngx-webstore](https://github.com/saurabh-vaish/ngx-webstore) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-07 - A comprehensive Angular library for browser storage management with TypeScript support, reactive APIs, encryption, TTL, and more.
@@ -2124,75 +2067,74 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### UI Libraries
 
-* [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd) ⭐ 9,198 | 🐛 780 | 🌐 TypeScript | 📅 2026-11-24 - An enterprise-class UI components based on Ant Design and Angular.
-* [Nebular](https://github.com/akveo/nebular) ⭐ 8,117 | 🐛 939 | 🌐 TypeScript | 📅 2026-01-15 - Customizable Angular UI Library based on Eva Design System.
+* [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd) ⭐ 9,199 | 🐛 784 | 🌐 TypeScript | 📅 2026-12-01 - An enterprise-class UI components based on Ant Design and Angular.
+* [Nebular](https://github.com/akveo/nebular) ⭐ 8,116 | 🐛 939 | 🌐 TypeScript | 📅 2026-01-15 - Customizable Angular UI Library based on Eva Design System.
 * [NG-ALAIN](https://github.com/ng-alain/ng-alain/) ⭐ 4,530 | 🐛 37 | 🌐 TypeScript | 📅 2026-10-29 - NG-ZORRO admin panel front-end framework.
-* [zardui](https://github.com/zard-ui/zardui) ⭐ 1,215 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - Collection of beautiful, accessible Angular components based on [shadcn-ui](https://github.com/shadcn-ui/ui) ⭐ 129,589 | 🐛 1,746 | 🌐 TypeScript | 📅 2026-11-30 and NG‑ZORRO, fully open source and free.
-* [po-angular](https://github.com/po-ui/po-angular) ⭐ 1,019 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-30 - Component library based on Angular. Documentation in Portuguese.
-* [optimus-ui](https://github.com/openng-org/optimus-ui) ⭐ 836 | 🐛 1,038 | 🌐 TypeScript | 📅 2026-12-01 - A fork of [PrimeNG](https://github.com/primefaces/primeng) ⭐ 12,485 | 🐛 1,185 | 🌐 TypeScript | 📅 2026-09-24.
-* [ngx-ui](https://github.com/swimlane/ngx-ui) ⭐ 735 | 🐛 64 | 🌐 TypeScript | 📅 2026-12-01 - Style and Component Library for Angular2 and beyond!
-* [carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) ⭐ 572 | 🐛 226 | 🌐 TypeScript | 📅 2026-11-26 - An Angular implementation of the Carbon Design System for IBM.
+* [zardui](https://github.com/zard-ui/zardui) ⭐ 1,215 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - Collection of beautiful, accessible Angular components based on [shadcn-ui](https://github.com/shadcn-ui/ui) ⭐ 129,763 | 🐛 1,747 | 🌐 TypeScript | 📅 2026-12-02 and NG‑ZORRO, fully open source and free.
+* [po-angular](https://github.com/po-ui/po-angular) ⭐ 1,019 | 🐛 136 | 🌐 TypeScript | 📅 2026-12-02 - Component library based on Angular. Documentation in Portuguese.
+* [optimus-ui](https://github.com/openng-org/optimus-ui) ⭐ 836 | 🐛 1,027 | 🌐 TypeScript | 📅 2026-12-02 - A fork of [PrimeNG](https://github.com/primefaces/primeng) ⭐ 12,486 | 🐛 1,185 | 🌐 TypeScript | 📅 2026-09-24.
+* [ngx-ui](https://github.com/swimlane/ngx-ui) ⭐ 735 | 🐛 63 | 🌐 TypeScript | 📅 2026-12-02 - Style and Component Library for Angular2 and beyond!
+* [carbon-components-angular](https://github.com/carbon-design-system/carbon-components-angular) ⭐ 572 | 🐛 227 | 🌐 TypeScript | 📅 2026-12-02 - An Angular implementation of the Carbon Design System for IBM.
 * [JSuites](https://github.com/jsuites/jsuites) ⭐ 513 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-21 - Collection of UI components and utilities (forms, modals, inputs) that can be integrated into Angular with custom wrappers or directives.
 * [ngx-vflow](https://github.com/artem-mangilev/ngx-vflow) ⭐ 485 | 🐛 33 | 🌐 TypeScript | 📅 2026-11-25 - An open source library to build node-based UI with Angular.
-* [ng-clarity](https://github.com/vmware-clarity/ng-clarity) ⭐ 434 | 🐛 125 | 🌐 TypeScript | 📅 2026-11-30 - A scalable, accessible, customizable, open-source design system built for Angular.
-* [fundamental-ngx](https://github.com/SAP/fundamental-ngx) ⭐ 300 | 🐛 130 | 🌐 TypeScript | 📅 2026-11-27 - SAP design system Angular component library.
+* [ng-clarity](https://github.com/vmware-clarity/ng-clarity) ⭐ 435 | 🐛 122 | 🌐 TypeScript | 📅 2026-12-02 - A scalable, accessible, customizable, open-source design system built for Angular.
+* [fundamental-ngx](https://github.com/SAP/fundamental-ngx) ⭐ 300 | 🐛 129 | 🌐 TypeScript | 📅 2026-12-02 - SAP design system Angular component library.
 * [ej2-angular-ui-components](https://github.com/syncfusion/ej2-angular-ui-components) ⭐ 294 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-01 - Syncfusion Angular UI library with 70+ lightweight, responsive, modular, touch‑friendly components.
 * [ng-aquila](https://github.com/allianz/ng-aquila) ⭐ 250 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-30 - Aquila, an open‑source Allianz GDF component library, offered here as a white‑label variant.
-* [Revo UI](https://github.com/revolist/revo-ui) ⭐ 143 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - MIT-licensed UI components for building reports and dashboards in Angular, including form controls, pickers, and dialogs. [Docs](https://ui.rv-grid.com/frameworks/angular/).
+* [Revo UI](https://github.com/revolist/revo-ui) ⭐ 145 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - MIT-licensed UI components for building reports and dashboards in Angular, including form controls, pickers, and dialogs. [Docs](https://ui.rv-grid.com/frameworks/angular/).
 * [sbb-angular](https://github.com/sbb-design-systems/sbb-angular) ⭐ 126 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-01 - Angular Library for SBB.
-* [ngx-tethys](https://github.com/atinc/ngx-tethys) ⭐ 111 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-25 - Fast and reliable Tethys Design components for Angular.
-* [gcds-components](https://github.com/cds-snc/gcds-components/tree/main/packages/angular) ⭐ 96 | 🐛 144 | 🌐 TypeScript | 📅 2026-11-30 - The `gcds-components-angular` package enables easy integration of [GC Design System](https://design-system.alpha.canada.ca/) web components into Angular.
-* [designsystem](https://github.com/kirbydesign/designsystem) ⭐ 92 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30 - UX Component library implementing the Kirby Design Philosophy.
-* [atomic-angular](https://github.com/coveo/ui-kit/tree/main/packages/atomic-angular) ⭐ 71 | 🐛 68 | 🌐 TypeScript | 📅 2026-12-01 - A component library that wraps core [Atomic](https://docs.coveo.com/en/atomic/latest/) web components to build modern Angular UIs interfacing with the Coveo platform.
+* [ngx-tethys](https://github.com/atinc/ngx-tethys) ⭐ 111 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-01 - Fast and reliable Tethys Design components for Angular.
+* [gcds-components](https://github.com/cds-snc/gcds-components/tree/main/packages/angular) ⭐ 96 | 🐛 147 | 🌐 TypeScript | 📅 2026-12-02 - The `gcds-components-angular` package enables easy integration of [GC Design System](https://design-system.alpha.canada.ca/) web components into Angular.
+* [designsystem](https://github.com/kirbydesign/designsystem) ⭐ 92 | 🐛 84 | 🌐 TypeScript | 📅 2026-12-02 - UX Component library implementing the Kirby Design Philosophy.
+* [atomic-angular](https://github.com/coveo/ui-kit/tree/main/packages/atomic-angular) ⭐ 71 | 🐛 49 | 🌐 TypeScript | 📅 2026-12-02 - A component library that wraps core [Atomic](https://docs.coveo.com/en/atomic/latest/) web components to build modern Angular UIs interfacing with the Coveo platform.
 * [flexi-ui](https://github.com/FlexiUI-labs/flexi-ui) ⭐ 49 | 🐛 2 | 🌐 JavaScript | 📅 2026-06-08 - A comprehensive and powerful UI library designed for Angular.
 * [ship-ui](https://github.com/shipuicom/core) ⭐ 48 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - A modern, signal-based, zoneless-compatible UI library for Angular. Explore its features and documentation on their [official website](https://www.shipui.com).
 * [ngx-float-ui](https://github.com/tonysamperi/ngx-float-ui) ⭐ 43 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-22 - Angular wrapper for the [Floating UI](https://floating-ui.com/) library.
-* [@koobiq/angular-components](https://github.com/koobiq/angular-components) ⭐ 43 | 🐛 22 | 🌐 TypeScript | 📅 2026-12-01 - Open‑source design system for security‑focused products, offering UI patterns, components, tools, resources, and guidelines.
-* [ng-verse](https://github.com/lukonik/ngverse) ⭐ 41 | 🐛 3 | 🌐 TypeScript | 📅 2025-11-25 - Production Ready Angular Components that you Copy/Paste.
+* [@koobiq/angular-components](https://github.com/koobiq/angular-components) ⭐ 43 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02 - Open‑source design system for security‑focused products, offering UI patterns, components, tools, resources, and guidelines.
 * [slateui](https://github.com/angularcafe/slateui) ⭐ 38 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-19 - A modern, accessible UI component library that provides directive-based components built with Angular primitives, Tailwind CSS, and signals.
 * [ui](https://github.com/alauda/ui) ⭐ 36 | 🐛 28 | 🌐 TypeScript | 📅 2026-06-09 - Enterprise level Angular UI framework from Alauda Frontend Team.
 * [frame-ui](https://github.com/Gamekohl/frame-ui) ⭐ 34 | 🐛 7 | 🌐 TypeScript | 📅 2026-08-15 - A customizable Angular component library built around modern primitives.
-* [takeoff-ui](https://github.com/turkishtechnology/takeoff-ui) ⭐ 26 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - A comprehensive design system providing framework-agnostic web components developed with Stencil.js.
+* [takeoff-ui](https://github.com/turkishtechnology/takeoff-ui) ⭐ 26 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - A comprehensive design system providing framework-agnostic web components developed with Stencil.js.
 * [ng-vcl](https://github.com/vcl/ng-vcl) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Angular component library based on the VCL CSS eco-system.
 * [antwerp-ui\_angular](https://github.com/digipolisantwerp/antwerp-ui_angular) ⭐ 13 | 🐛 49 | 🌐 TypeScript | 📅 2026-05-22 - A component interface library for building user interfaces and responsive web apps.
 * [ngxsmk-ui-kit](https://github.com/NGXSMK/ngxsmk-ui-kit) ⭐ 13 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-23 - 200+ free Angular components. Signals-native. Zoneless. Token-themed. Dark mode built in.
 * [crosskit](https://github.com/saeedkolivand/crosskit) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Framework-agnostic UI components that use a single behavior core and stylesheet with adapters for React, Vue, Svelte, and Angular.
 * [oblique](https://github.com/oblique-bit/oblique) ⭐ 12 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-24 - Angular framework with Swiss corporate design and ready‑to‑use components for branded business apps.
-* [jig](https://github.com/awdlab/jig) ⭐ 12 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-08 - A signal-based component library for Angular 22+.
+* [jig](https://github.com/awdlab/jig) ⭐ 12 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - A signal-based component library for Angular 22+.
 * [ndop-ui](https://github.com/ndop-ui/ui) ⭐ 11 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-28 - An agent-native, signals-first Angular component ecosystem.
-* [lyra-ui](https://github.com/aceshooting/lyra-ui) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A free, MIT-licensed, framework-agnostic web component library for building accessible production interfaces and chat UIs.
-* [ngx-semantic](https://github.com/ngx-semantic/ngx-semantic) ⭐ 7 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28 - A modern Angular-native idiomatic port of Semantic UI for the Angular ecosystem.
-* [Blocks](https://github.com/filipmazev/Blocks) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - A modular Angular UI library for responsive, accessible applications.
+* [lyra-ui](https://github.com/aceshooting/lyra-ui) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - A free, MIT-licensed, framework-agnostic web component library for building accessible production interfaces and chat UIs.
+* [ngx-semantic](https://github.com/ngx-semantic/ngx-semantic) ⭐ 7 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-02 - A modern Angular-native idiomatic port of Semantic UI for the Angular ecosystem.
+* [Blocks](https://github.com/filipmazev/Blocks) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - A modular Angular UI library for responsive, accessible applications.
 * [luma-ui](https://github.com/lumaui/luma-ui) ⭐ 6 | 🐛 6 | 🌐 JavaScript | 📅 2026-02-19 - Neo-Minimal design system for Angular applications.
 * [kanso-protocol](https://github.com/GregNBlack/kanso-protocol) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-13 - Open‑source, cross‑framework design system with W3C DTCG tokens, Web Components, and an AI‑ready MCP server — built around kanso (簡素), the discipline of removing the unnecessary.
 * [mk-kit](https://github.com/mk-kit/mk-kit) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-09 - MIT component library for admin panels: 180 signals-based, zoneless-ready components themed with CSS variables, WCAG 2.1 AA, with a PrimeNG migration schematic. [Documentation](https://mk-kit.dev), [npm](https://www.npmjs.com/package/@mk-kit/ui).
-* [angulux](https://github.com/anguless-com/angulux) ⭐ 4 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-01 - Angular 22 UI component library — a curated community fork of the last MIT release of PrimeNG.
-* [ngwr](https://github.com/thekhegay/ngwr) ⭐ 4 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - Angular UI kit to make stylish Angular applications.
+* [angulux](https://github.com/anguless-com/angulux) ⭐ 4 | 🐛 61 | 🌐 TypeScript | 📅 2026-12-02 - Angular 22 UI component library — a curated community fork of the last MIT release of PrimeNG.
+* [ngwr](https://github.com/thekhegay/ngwr) ⭐ 4 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 - Angular UI kit to make stylish Angular applications.
 * [mantic-ui](https://github.com/KY-Programming/mantic-ui) ⭐ 4 | 🐛 0 | 🌐 CSS | 📅 2026-12-01 - Angular components for [Semantic UI](https://semantic-ui.com/) and [Fomantic UI](https://fomantic-ui.com/).
 * [ngx-kit-ui](https://github.com/OpenKit-Labs/ngx-kit-ui) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-23 - Modern Angular UI library for mobile and web.
 * [mozek](https://github.com/thecodemeor/mozek-package) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-30 - A lightweight SCSS toolkit and UI library designed for clean, simple, non‑over‑engineered styling with consistent spacing, colors, and typography.
 * [angular-liquid-glass](https://github.com/thiagopac/angular-liquid-glass) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-17 - A standalone Angular component library for liquid glass and glassmorphism interfaces.
 * [ngx-core-components](https://github.com/prajaktadube/ngx-core-components) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-04 - Angular 19+ component library — production-ready UI components built with signals, OnPush change detection, and zero runtime dependencies.
+* [tectra-ng](https://github.com/kulakovskyi/tectra-ng) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Open-source Angular UI kit for consoles and admin apps.
 * [ng-zen](https://github.com/kstepien3/ng-zen) ⭐ 3 | 🐛 13 | 🌐 TypeScript | 📅 2026-10-27 - Create customizable, production‑ready Angular UI components seamlessly within your project.
 * [quix-quang](https://github.com/quix-it/quix-quang) ⭐ 3 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-01 - Angular component and utility library developed by [Quix Srl](https://www.quixconsulting.com/).
 * [Gleks Web UI](https://github.com/GuildOfGleks/gleks_web_ui) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-08 - Accessible, standalone Angular components using Signals, OnPush, and CSS variables, with zero Material or CDK dependencies.
 * [OGE UI](https://github.com/oge-ui/oge-ui) ⭐ 3 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - Angular components (with a React version) for data-heavy apps: data grid, inputs and forms under MIT, plus paid pivot, charts, scheduler and Gantt. [Docs and demos](https://www.ogeui.com).
 * [magary](https://github.com/JhoanGon/magary) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-20 - A modern, standalone-first Angular UI library monorepo.
 * [ngx-cupertino](https://github.com/gacc94/ngx-cupertino) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-18 - Angular components implementing Apple's iOS 26 / macOS Tahoe 26 design system.
-* [OpenMFP Web Components Library](https://github.com/openmfp/webcomponents) ⭐ 2 | 🐛 20 | 🌐 TypeScript | 📅 2026-12-01 - A modern Angular 21 web components library featuring declarative UI components built with the latest signal-based APIs.
-* [@tooark/web-components](https://github.com/Tooark/web-components) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - A framework-agnostic component library built on native Web Components with first-class wrappers for React, Vue, and Angular.
+* [OpenMFP Web Components Library](https://github.com/openmfp/webcomponents) ⭐ 2 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02 - A modern Angular 21 web components library featuring declarative UI components built with the latest signal-based APIs.
+* [@tooark/web-components](https://github.com/Tooark/web-components) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - A framework-agnostic component library built on native Web Components with first-class wrappers for React, Vue, and Angular.
 * [kiln-ui](https://github.com/arafatomer66/kiln-ui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-07 - An Angular component library inspired by Bangladeshi visual heritage.
 * [helix](https://github.com/GravionLabs/helix) ⭐ 2 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-01 - A signal-based, token-driven Angular UI ecosystem featuring plain CSS components, an application shell, Zod-powered dynamic forms, and AG Grid helpers.
-* [slotted](https://github.com/andrelopes-code/slotted) ⭐ 2 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - A UI kit engineered for information-dense, product-focused web applications, offering native React and Angular integrations.
-* [tectra-ng](https://github.com/kulakovskyi/tectra-ng) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Open-source Angular UI kit for consoles and admin apps.
-* [ExhaustiveUI](https://github.com/e-xiste/exhaustive-ui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
+* [slotted](https://github.com/andrelopes-code/slotted) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - A UI kit engineered for information-dense, product-focused web applications, offering native React and Angular integrations.
+* [ExhaustiveUI](https://github.com/e-xiste/exhaustive-ui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
 * [@nexcraft/forge](https://github.com/dev-ignis/forge) ⭐ 1 | 🐛 11 | 🌐 TypeScript | 📅 2026-07-27 - Framework-agnostic Web Components UI library. Works in Angular via custom elements.
 * [TecnualNG](https://github.com/tecnual/tecnualng) ⭐ 1 | 🐛 17 | 🌐 TypeScript | 📅 2026-01-04 - A modern Angular UI library offering reusable, customizable, and accessible components for building professional web applications.
 * [ngx-aespartal-ui](https://github.com/Aespartal/ngx-aespartal-ui) ⭐ 1 | 🐛 3 | 📅 2026-01-14 - A professional, lightweight, and customizable Angular component library built with Atomic Design principles.
 * [ngx-support-chat](https://github.com/avs2001/ngx-support-chat) ⭐ 1 | 🐛 20 | 🌐 TypeScript | 📅 2026-03-29 - A pure presentational Angular component library for customer support chat interfaces.
-* [eagami](https://github.com/mwiraszka/eagami) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Lightweight, accessible Angular UI component library built on CSS custom properties.
+* [eagami](https://github.com/mwiraszka/eagami) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Lightweight, accessible Angular UI component library built on CSS custom properties.
 * [coss-ui-angular](https://github.com/lordsarcastic/coss-ui-angular) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-27 - Accessible Angular components inspired by the public [COSS UI catalogue](https://www.coss.com/ui/docs).
-* [fold-ng](https://github.com/hugoheynard/fold-ng) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - A dark-first, accessible Angular UI library and design system. Built with modern standards: signals-first, standalone, zoneless, and SSR-ready.
+* [fold-ng](https://github.com/hugoheynard/fold-ng) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - A dark-first, accessible Angular UI library and design system. Built with modern standards: signals-first, standalone, zoneless, and SSR-ready.
 * [xiri-ng](https://github.com/xiriframework/xiri-ng) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - A configuration-driven Angular component library where a [Go backend](https://github.com/xiriframework/xiri-go) ⭐ 0 | 🐛 0 | 🌐 Go | 📅 2026-11-23 controls the UI via JSON structures.
 * [sushi-angular](https://github.com/RAMEN-Suite/sushi-angular) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - An open-source, accessible, and themeable Angular component library built on the CDK and native HTML semantics with typed signal APIs.
 * [tableau-ui-angular](https://github.com/serionist/tableau-ui-angular) ⭐ 1 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 - Tableau-style components for Angular 22: form controls, selects, a virtual table with sorting and selection, dialogs and menus, signal-based and SSR-safe.
@@ -2217,8 +2159,8 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### UI Libraries built on Bootstrap
 
-* [ngx-bootstrap](https://github.com/valor-software/ngx-bootstrap) ⭐ 5,512 | 🐛 616 | 🌐 TypeScript | 📅 2026-11-30 - Fast and reliable Bootstrap widgets in Angular (supports Ivy engine).
-* [design-angular-kit](https://github.com/italia/design-angular-kit) ⭐ 88 | 🐛 84 | 🌐 TypeScript | 📅 2026-11-23 - A toolkit based on Bootstrap Italia
+* [ngx-bootstrap](https://github.com/valor-software/ngx-bootstrap) ⭐ 5,511 | 🐛 616 | 🌐 TypeScript | 📅 2026-12-02 - Fast and reliable Bootstrap widgets in Angular (supports Ivy engine).
+* [design-angular-kit](https://github.com/italia/design-angular-kit) ⭐ 88 | 🐛 82 | 🌐 TypeScript | 📅 2026-12-02 - A toolkit based on Bootstrap Italia
   for the creation of web applications developed with Angular.
 * [ng-bootstrap-addons](https://github.com/mikaelbotassi/ng-bootstrap-addons) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-02 - Adds UI components not available in `ng-bootstrap` (e.g., input/form controls).
 * [cute-widgets](https://github.com/cute-widgets/base) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-08 - An open‑source Angular UI library that provides native directive‑based components styled with Bootstrap 5+ utilities and design classes.
@@ -2231,7 +2173,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [Covalent](https://github.com/Teradata/covalent/) ⭐ 2,221 | 🐛 133 | 🌐 TypeScript | 📅 2026-10-02 - Teradata UI Platform built on Angular Material.
 * [MDBootstrap](https://github.com/mdbootstrap/mdb-angular-ui-kit) ⭐ 1,145 | 🐛 0 | 🌐 SCSS | 📅 2026-11-30 - Bootstrap 5 & Angular 17 UI KIT - 700+ components, MIT license, simple installation.
-* [IgniteUI Angular](https://github.com/IgniteUI/igniteui-angular) ⭐ 597 | 🐛 152 | 🌐 TypeScript | 📅 2026-12-01 - A complete library of Angular-native, Material-based Angular UI components with the fastest grids, charts, and more.
+* [IgniteUI Angular](https://github.com/IgniteUI/igniteui-angular) ⭐ 597 | 🐛 148 | 🌐 TypeScript | 📅 2026-12-02 - A complete library of Angular-native, Material-based Angular UI components with the fastest grids, charts, and more.
 * [@ng-matero/extensions](https://github.com/ng-matero/extensions) ⭐ 501 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-22 - Angular Material Extensions Library.
 * [angular-material-css-vars](https://github.com/johannesjo/angular-material-css-vars) ⭐ 200 | 🐛 6 | 🌐 SCSS | 📅 2026-07-14 - Little library to use CSS variables with Angular Material.
 * [simplematcomponents](https://github.com/wobkenh/simplematcomponents) ⭐ 8 | 🐛 18 | 🌐 TypeScript | 📅 2026-08-10 - Set of Angular components that fit into or use Angular Material Design.
@@ -2240,14 +2182,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-material-auth](https://github.com/Service-Soft/ngx-material-auth) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-06 - A library for Angular which provides functionality around the frontend part of authentication and authorization.
 * [ngx-material-navigation](https://github.com/Service-Soft/ngx-material-navigation) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-06 - Creates material navigation elements like combined navbar and sidenav or footers, automatically shifting items based on breakpoints.
 * [ngx-material-entity](https://github.com/Service-Soft/ngx-material-entity) ⭐ 3 | 🐛 26 | 🌐 TypeScript | 📅 2026-10-06 - With `NgxMaterialEntity` you can create entities and define how to display them directly on their properties. It can even generate complete and highly customizable CRUD-Tables.
-* [sdcorejs-angular](https://github.com/sdcorejs/sdcorejs-angular) ⭐ 3 | 🐛 3 | 🌐 HTML | 📅 2026-11-30 - Reusable Angular UI for data-heavy business applications.
+* [sdcorejs-angular](https://github.com/sdcorejs/sdcorejs-angular) ⭐ 3 | 🐛 1 | 🌐 HTML | 📅 2026-12-01 - Reusable Angular UI for data-heavy business applications.
 * [nmce](https://github.com/zijianhuang/nmce) ⭐ 2 | 🐛 7 | 🌐 TypeScript | 📅 2026-09-08 - Suite of Angular Material extensions with reusable code and UI enhancements for complex, data‑rich business apps.
 * [angular-material-components](https://github.com/fbf-prog64/angular-material-components) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Provides extra components for Angular Material projects: Datetime picker, Time picker, Color picker, etc.
 * [c3-components](https://github.com/c3ulnta0rk/c3-components) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-02-12 - An open-source component library that extends the `@angular/material` library.
 * [NgxMatFacetToolkit](https://github.com/drsutphin/NgxMatFacetToolkit) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-28 - Angular standalone facet filtering toolkit with Material UI.
-* [angular-material-extended](https://github.com/all-the-rest/angular-material-extended) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18 - Community extensions for Angular Material (Standalone, Signals, Zoneless, SSR, M3 Theming).
+* [angular-material-extended](https://github.com/all-the-rest/angular-material-extended) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Community extensions for Angular Material (Standalone, Signals, Zoneless, SSR, M3 Theming).
 * [parl](https://github.com/Trixwell/parl) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - A backend-agnostic chat UI library for Angular 21+, featuring media previews, message reactions, pinned items, and swipe-to-reply.
-* [easy-mat-ui](https://github.com/chaibiredouane/easy-mat-ui) ⭐ 1 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Data tables and reusable UI components for Angular Material.
+* [easy-mat-ui](https://github.com/chaibiredouane/easy-mat-ui) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-02 - Data tables and reusable UI components for Angular Material.
 * [Angular Material](https://material.angular.dev/) - Material Design components for Angular.
 * [angular-jqwidgets](https://www.jqwidgets.com/angular/) - Advanced Angular Components with Material Design.
 * [Angular Material Dev UI](https://ui.angular-material.dev/home) - One place stop for developers to explore components and blocks for their Angular Material and Tailwind CSS based applications.
@@ -2255,28 +2197,27 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### UI Libraries built on Tailwind CSS
 
-* [Preline UI](https://github.com/htmlstreamofficial/preline) ⭐ 6,548 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-11 - An open-source set of prebuilt UI components based on the Tailwind CSS framework.
-* [FlyonUI](https://github.com/themeselection/flyonui) ⭐ 2,548 | 🐛 17 | 🌐 TypeScript | 📅 2026-03-20 - [Integrate](https://flyonui.com/framework-integrations/angular/) FlyonUI with Angular and Tailwind CSS to create a modern, responsive UI, streamlining your development process efficiently.
+* [Preline UI](https://github.com/htmlstreamofficial/preline) ⭐ 6,553 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-11 - An open-source set of prebuilt UI components based on the Tailwind CSS framework.
+* [FlyonUI](https://github.com/themeselection/flyonui) ⭐ 2,547 | 🐛 17 | 🌐 TypeScript | 📅 2026-03-20 - [Integrate](https://flyonui.com/framework-integrations/angular/) FlyonUI with Angular and Tailwind CSS to create a modern, responsive UI, streamlining your development process efficiently.
 * [ng-brutalism](https://github.com/khangtrannn/ng-brutalism) ⭐ 115 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-26 - Neo-brutalist Angular UI library with signals, zoneless, and Tailwind CSS v4. Bold borders, offset shadows, opinionated aesthetic end-to-end.
 * [starting-point-ui](https://github.com/gufodotdev/starting-point-ui) ⭐ 104 | 🐛 0 | 🌐 MDX | 📅 2026-11-29 - Framework‑agnostic Tailwind CSS components inspired by shadcn/ui, fully compatible with Angular.
-* [simui](https://github.com/dofu-lab/simui) ⭐ 71 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-01 - Beautiful Angular UI components built with Tailwind CSS and Spartan.
+* [simui](https://github.com/dofu-lab/simui) ⭐ 71 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Beautiful Angular UI components built with Tailwind CSS and Spartan.
 * [semantic-components](https://github.com/gridatek/semantic-components) ⭐ 23 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 - Modular Angular CDK + Tailwind UI elements with semantic HTML, full accessibility, and lightweight flexibility.
 * [zapui](https://github.com/zapuilib/zapui) ⭐ 18 | 🐛 2 | 🌐 TypeScript | 📅 2026-03-28 - Build scalable Angular apps with a Tailwind-powered design system from [zap:ui](https://zapui.togethercreative.co.uk/).
 * [TailNG](https://github.com/tailng/tailng-ui) ⭐ 15 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-17 - Angular components styled with Tailwind to achieve a Material‑like look.
-* [elbe-ui](https://github.com/marcjulian/elbe-ui) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-23 - Angular UI components built with Tailwind CSS and Spartan UI.
-* [Ply](https://github.com/ply-ui-ng/ply) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - CLI-first Angular + Tailwind copy-in component library (formerly Base UI (Angular)): `npx ply-ui-cli add` copies source into your repo. 127 free MIT components; Pro stays paid. Docs at [ply-ui.com](https://ply-ui.com). Not MUI Base UI (React).
+* [elbe-ui](https://github.com/marcjulian/elbe-ui) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Angular UI components built with Tailwind CSS and Spartan UI.
+* [Ply](https://github.com/ply-ui-ng/ply) ⭐ 10 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - CLI-first Angular + Tailwind copy-in component library (formerly Base UI (Angular)): `npx ply-ui-cli add` copies source into your repo. 127 free MIT components; Pro stays paid. Docs at [ply-ui.com](https://ply-ui.com). Not MUI Base UI (React).
 * [ngx-tailwind-ui](https://github.com/quedicesebas/ngx-tailwind-ui) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - A collection of easy-to-use Angular components, directives, and services built with Angular and Tailwind CSS.
 * [bpdm/ng](https://github.com/bpdm-hq/bpdm-ui) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - Accessible, themeable Angular component library on the Angular CDK and Tailwind CSS, driven by a shared design-token set with a native React version.
 * [koala-ui](https://github.com/igordrangel/koala-ui) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - A modern and accessible component library designed to speed up interface development.
 * [ngx-tailwindcss](https://github.com/quinnjr/ngx-tailwindcss) ⭐ 3 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-23 - A customizable Angular UI library for Tailwind CSS 4+, offering accessible, beautifully designed components with full styling control.
-* [ivorie](https://github.com/Inlaylab/ivorie) ⭐ 3 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Angular UI components with the `shadcn/ui` look and behavior.
-* [Arena by Dravensoft](https://github.com/dravensoft-dev/arena) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Token-driven Angular and React components sharing a Tailwind layer, governed by strict API and accessibility contract files, with no built-in palette or fonts.
+* [ivorie](https://github.com/Inlaylab/ivorie) ⭐ 3 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - Angular UI components with the `shadcn/ui` look and behavior.
+* [Arena by Dravensoft](https://github.com/dravensoft-dev/arena) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Token-driven Angular and React components sharing a Tailwind layer, governed by strict API and accessibility contract files, with no built-in palette or fonts.
 * [seacotools](https://github.com/Seacotec/seacotools) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-25 - A library designed for modern Angular applications, offering a suite of reusable UI components and services compatible with Tailwind CSS.
 * [shadcn-angular](https://github.com/gilav21/shadcn-angular) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Beautifully designed components built with Angular and Tailwind CSS.
 * [volt-ui](https://github.com/Andersseen/volt-ui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Fully accessible, themeable Angular components built with signals, Tailwind CSS v4, CVA, and `ng-primitives`.
 * [ngnova-ui](https://github.com/chiragpatel273/ngnova-ui) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-22 - Angular 22 component library built with standalone components, focused package entry points, accessible interaction contracts, and Tailwind CSS theming.
 * [Galaxy UI](https://github.com/galaxy-nebula/galaxy-design) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-02 - Beautiful, accessible components for Vue 3, React 18, Angular 20+, React Native, and Flutter — built on Radix primitives with Tailwind CSS v3/v4 support, from web to mobile.
-* [ngx-lite-suite](https://github.com/michaelsch72/ngx-lite-suite) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-01 - Angular UI library with a "Lite Suite" design system of glassmorphism, gradients, and fluid animations.
 * [ngx-tw](https://github.com/bugMaker-237/ngx-tw) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-03 - A comprehensive component library built with Tailwind CSS, providing a modern and customizable set of UI components for Angular applications.
 * [Flowbite](https://flowbite.com/docs/getting-started/angular/) - Open-source UI components built with Tailwind CSS with support for Angular.
 * [Metronic](https://keenthemes.com/metronic/tailwind/docs/getting-started/integration/angular) - Comprehensive Tailwind CSS UI toolkit for building modern, scalable web applications efficiently.
@@ -2286,25 +2227,25 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### UI Primitives
 
-* [ng-primitives](https://github.com/ng-primitives/ng-primitives) ⭐ 621 | 🐛 102 | 🌐 TypeScript | 📅 2026-11-19 - A low-level UI component library with a focus on accessibility, customization, and developer experience.
-* [primitives](https://github.com/radix-ng/primitives) ⭐ 278 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Angular port of [Radix UI](https://www.radix-ui.com/) Primitives. Accessible. Customizable.
+* [ng-primitives](https://github.com/ng-primitives/ng-primitives) ⭐ 621 | 🐛 106 | 🌐 TypeScript | 📅 2026-11-19 - A low-level UI component library with a focus on accessibility, customization, and developer experience.
+* [primitives](https://github.com/radix-ng/primitives) ⭐ 278 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-01 - Angular port of [Radix UI](https://www.radix-ui.com/) Primitives. Accessible. Customizable.
 * [NeuralTech](https://github.com/hasanaydin7/NeuralTech) ⭐ 11 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-01 - AI-first, headless and Signal-native Angular UI components with machine-readable contracts.
 * [Clean Architecture Frontend](https://github.com/ialiaslani/caf) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-25 - Domain-agnostic primitives for building frontend applications with Clean Architecture. Works with React, Vue, Angular, or any future framework.
 * [Bloc UI](https://github.com/debasish1996/BLOC-UI) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-17 - Lightweight, accessible Angular components with zero design opinions. Use your own styles or the optional theme package.
-* [ui-sdk-angular](https://github.com/efuturetoday/ui-sdk-angular) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Headless Angular directives for [ui-sdk](https://github.com/vercel-labs/ui) ⭐ 8,178 | 🐛 199 | 🌐 TypeScript | 📅 2026-12-01—bring your own markup and styles while it handles ARIA, focus, keyboard navigation, popups, and dismissal.
-* [lily-design-system](https://github.com/LilyDesignSystem/lily-design-system) ⭐ 4 | 🐛 0 | 🌐 CSS | 📅 2026-11-30 - A free, headless design system with hundreds of accessible components across seven frameworks, complete with themes and example apps.
+* [ui-sdk-angular](https://github.com/efuturetoday/ui-sdk-angular) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Headless Angular directives for [ui-sdk](https://github.com/vercel-labs/ui) ⭐ 8,319 | 🐛 206 | 🌐 TypeScript | 📅 2026-12-02—bring your own markup and styles while it handles ARIA, focus, keyboard navigation, popups, and dismissal.
+* [lily-design-system](https://github.com/LilyDesignSystem/lily-design-system) ⭐ 4 | 🐛 39 | 🌐 CSS | 📅 2026-12-02 - A free, headless design system with hundreds of accessible components across seven frameworks, complete with themes and example apps.
 * [@luminacn/ui](https://github.com/luminacn/ui) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-16 - Signal-first, headless UI primitives for Angular.
 * [aria-ng-ui](https://github.com/phalla-doll/aria-ng-ui) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-29 - A modern, accessible Angular component library inspired by `shadcn/ui` — built with Angular-native patterns, Tailwind CSS, and accessibility-first primitives.
-* [Kirana UI](https://github.com/kirana-style/primitives) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-01 - Framework-agnostic headless components with an idiomatic Angular adapter, backed by a single core that also targets React, Vue, Svelte, Solid, and Custom Elements.
+* [Kirana UI](https://github.com/kirana-style/primitives) ⭐ 1 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Framework-agnostic headless components with an idiomatic Angular adapter, backed by a single core that also targets React, Vue, Svelte, Solid, and Custom Elements.
 * [angular-primitives](https://github.com/snatuva/angular-primitives) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-15 - Signal-first Angular primitives for building scalable, accessible UI systems.
 
 ### Viewers
 
-* [ooxml](https://github.com/ChristopherVR/ooxml) ⭐ 46 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - A client-side TypeScript library and Angular editors to open, edit, validate, and save Office and limited Visio documents entirely in the browser.
+* [ooxml](https://github.com/ChristopherVR/ooxml) ⭐ 49 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-02 - A client-side TypeScript library and Angular editors to open, edit, validate, and save Office and limited Visio documents entirely in the browser.
 * [ngx-diff](https://github.com/rars/ngx-diff) ⭐ 39 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-31 - Angular component library for displaying diffs of text.
 * [ngx-json-treeview](https://github.com/MichaelDoyle/ngx-json-treeview) ⭐ 10 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-27 - A collapsible JSON tree view for Angular.
 * [ngx-gist](https://github.com/ProAngular/ngx-gist) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - An Angular Material and highlightjs styled display box for GitHub gist and local code snippets.
-* [file-preview-viewer](https://github.com/patelsumit5192/file-preview-viewer) ⭐ 3 | 🐛 0 | 🌐 Rich Text Format | 📅 2026-09-30 - Universal client-side file preview library for web, React, Angular, and Vue.
+* [file-preview-viewer](https://github.com/patelsumit5192/file-preview-viewer) ⭐ 4 | 🐛 0 | 🌐 Rich Text Format | 📅 2026-09-30 - Universal client-side file preview library for web, React, Angular, and Vue.
 * [ngx-json-schema-viewer](https://github.com/jy95/ngx-json-schema-viewer) ⭐ 2 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - JSON Schema Viewer in Angular.
 * [ngx-serial-console](https://github.com/binuud/ngx-serial-console) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-23 - Angular component and service to monitor output from a serial device.
 * [ngx-json-explorer](https://github.com/Swaraj55/ngx-json-explorer) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-12 - An interactive, fully-customizable Angular JSON tree component featuring inline editing, search, and comprehensive option-based configuration.
@@ -2329,10 +2270,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-color-scheme](https://github.com/rbalet/ngx-color-scheme) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-16 - Add dark mode to your Angular applications with ease.
 * [ngx-fancy](https://github.com/ineam/ngx-fancy) ⭐ 1 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 - Fancy divider between template elements.
 * [ngx-glassy-effect](https://github.com/anassmdi/ngx-glassy-effect) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - An Angular directive that applies a glassy effect to your HTML elements.
-* [ngx-globe](https://github.com/omnedia/ngx-globe) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-29 - A simple component library to create a container with an animated globe.
-* [ngx-neon-underline](https://github.com/omnedia/ngx-neon-underline) ⭐ 1 | 🐛 0 | 🌐 SCSS | 📅 2025-11-29 - An Angular library that provides a glowing neon underline effect for your components.
-* [openTagCloud](https://github.com/hkoren/openTagCloud) ⭐ 1 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-30 - A dependency-free, self-packing, SSR-friendly tag cloud — a framework-agnostic core with thin adapters for React, Angular, and more.
-* [ngx-lamp](https://github.com/omnedia/ngx-lamp) ⭐ 0 | 🐛 0 | 🌐 SCSS | 📅 2025-11-29 - A simple component library to create a lamp.
+* [openTagCloud](https://github.com/hkoren/openTagCloud) ⭐ 1 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - A dependency-free, self-packing, SSR-friendly tag cloud — a framework-agnostic core with thin adapters for React, Angular, and more.
 
 ## Underlying Technologies
 
@@ -2340,33 +2278,32 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [redux-observable](https://github.com/redux-observable/redux-observable) ⭐ 7,803 | 🐛 54 | 🌐 TypeScript | 📅 2026-08-11 - RxJS middleware for action side effects in Redux using "Epics".
 * [learn-rxjs](https://github.com/btroncone/learn-rxjs) ⭐ 3,660 | 🐛 21 | 🌐 TypeScript | 📅 2025-10-17 - Clear examples, explanations, and resources for RxJS.
-* [rxjs-challenge](https://github.com/AngularWave/rxjs-challenge) ⭐ 631 | 🐛 0 | 📅 2021-10-19 - A set of little RxJS puzzles to practice your Observable skills.
 * [rxjs-course](https://github.com/angular-university/rxjs-course) ⭐ 388 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-30 - RxJS course from Angular University.
-* [operators](https://github.com/jscutlery/devkit/tree/main/packages/operators) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - This package regroups a couple of RxJS operators meant to simplify some common patterns.
-* [rx-computed](https://github.com/jscutlery/devkit/tree/main/packages/rx-computed) ⭐ 268 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-30 - The async RxJS-based version of signals' `computed()`.
+* [operators](https://github.com/jscutlery/devkit/tree/main/packages/operators) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - This package regroups a couple of RxJS operators meant to simplify some common patterns.
+* [rx-computed](https://github.com/jscutlery/devkit/tree/main/packages/rx-computed) ⭐ 268 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02 - The async RxJS-based version of signals' `computed()`.
 * [ngx-operators](https://github.com/nilsmehlhorn/ngx-operators) ⭐ 139 | 🐛 6 | 🌐 TypeScript | 📅 2025-04-20 - RxJS operators for Angular.
 * [ng-event-bus](https://github.com/cristiammercado/ng-event-bus) ⭐ 54 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-26 - RxJS-based message bus service for Angular.
 * [subscribable-things](https://github.com/chrisguttandin/subscribable-things) ⭐ 48 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-01 - A collection of reactive wrappers for various browser APIs.
 * [eslint-plugin-rxjs-x](https://github.com/JasonWeinzierl/eslint-plugin-rxjs-x) ⭐ 41 | 🐛 23 | 🌐 TypeScript | 📅 2026-12-01 - Fork of [eslint-plugin-rxjs](https://github.com/cartant/eslint-plugin-rxjs) ⭐ 315 | 🐛 38 | 🌐 TypeScript | 📅 2024-08-20 adding ESLint flat config support with breaking changes and improvements.
 * [rxjs-common](https://github.com/paddls/rxjs-common) ⭐ 31 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-21 - A collection of useful RxJS operators.
 * [rxjs-broker](https://github.com/chrisguttandin/rxjs-broker) ⭐ 28 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-27 - An RxJS message broker for WebRTC DataChannels and WebSockets.
-* [reactive-event-source](https://github.com/andreasnicolaou/reactive-event-source) ⭐ 3 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-01 - Lightweight RxJS-based EventSource wrapper with auto-reconnect, leak prevention, and reactive state management.
+* [reactive-event-source](https://github.com/andreasnicolaou/reactive-event-source) ⭐ 3 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-02 - Lightweight RxJS-based EventSource wrapper with auto-reconnect, leak prevention, and reactive state management.
 * [web-serial-rxjs](https://github.com/gurezo/web-serial-rxjs) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - A TypeScript library that provides a reactive RxJS-based wrapper for the Web Serial API, enabling easy serial port communication in web applications.
 * [Official website](https://rxjs.dev/) - Reactive Extensions Library for JavaScript.
 
 ### TypeScript
 
-* [Official GitHub repository](https://github.com/Microsoft/TypeScript) ⭐ 111,952 | 🐛 5,291 | 🌐 Go | 📅 2026-12-01
-* [DefinitelyTyped GitHub repository](https://github.com/DefinitelyTyped/DefinitelyTyped) ⭐ 51,492 | 🐛 834 | 🌐 TypeScript | 📅 2026-11-30 - The repository for high quality TypeScript type definitions.
-* [type-challenges](https://github.com/type-challenges/type-challenges) ⭐ 48,577 | 🐛 33,347 | 🌐 TypeScript | 📅 2026-10-26 - Collection of TypeScript type challenges with online judge.
-* [zod](https://github.com/colinhacks/zod) ⭐ 44,531 | 🐛 136 | 🌐 TypeScript | 📅 2026-11-22 - TypeScript-first schema validation with static type inference.
-* [trpc](https://github.com/trpc/trpc) ⭐ 40,929 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30 - Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
-* [type-fest](https://github.com/sindresorhus/type-fest) ⭐ 17,567 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-19 - A collection of essential TypeScript types. Either add the package as a dependency or copy-paste the needed types.
-* [ts-pattern](https://github.com/gvergnaud/ts-pattern) ⭐ 15,226 | 🐛 88 | 🌐 TypeScript | 📅 2026-11-20 - The exhaustive Pattern Matching library for TypeScript, with smart type inference.
-* [quicktype](https://github.com/glideapps/quicktype) ⭐ 13,919 | 🐛 250 | 🌐 TypeScript | 📅 2026-10-30 - Generate types and converters from JSON, Schema, and GraphQL.
-* [typescript-book](https://github.com/gibbok/typescript-book) ⭐ 10,372 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-26 - A concise guide to effective development in TypeScript.
-* [valibot](https://github.com/open-circle/valibot) ⭐ 9,132 | 🐛 216 | 🌐 TypeScript | 📅 2026-11-30 - The modular and type safe schema library for validating structural data.
-* [typebox](https://github.com/sinclairzx81/typebox) ⭐ 7,041 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-16 - JSON Schema Type Builder with Static Type Resolution for TypeScript.
+* [Official GitHub repository](https://github.com/Microsoft/TypeScript) ⭐ 111,972 | 🐛 5,294 | 🌐 Go | 📅 2026-12-02
+* [DefinitelyTyped GitHub repository](https://github.com/DefinitelyTyped/DefinitelyTyped) ⭐ 51,495 | 🐛 837 | 🌐 TypeScript | 📅 2026-12-02 - The repository for high quality TypeScript type definitions.
+* [type-challenges](https://github.com/type-challenges/type-challenges) ⭐ 48,576 | 🐛 33,347 | 🌐 TypeScript | 📅 2026-10-26 - Collection of TypeScript type challenges with online judge.
+* [zod](https://github.com/colinhacks/zod) ⭐ 44,572 | 🐛 136 | 🌐 TypeScript | 📅 2026-12-02 - TypeScript-first schema validation with static type inference.
+* [trpc](https://github.com/trpc/trpc) ⭐ 40,971 | 🐛 95 | 🌐 TypeScript | 📅 2026-12-01 - Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
+* [type-fest](https://github.com/sindresorhus/type-fest) ⭐ 17,572 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - A collection of essential TypeScript types. Either add the package as a dependency or copy-paste the needed types.
+* [ts-pattern](https://github.com/gvergnaud/ts-pattern) ⭐ 15,225 | 🐛 90 | 🌐 TypeScript | 📅 2026-11-20 - The exhaustive Pattern Matching library for TypeScript, with smart type inference.
+* [quicktype](https://github.com/glideapps/quicktype) ⭐ 13,922 | 🐛 250 | 🌐 TypeScript | 📅 2026-10-30 - Generate types and converters from JSON, Schema, and GraphQL.
+* [typescript-book](https://github.com/gibbok/typescript-book) ⭐ 10,373 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - A concise guide to effective development in TypeScript.
+* [valibot](https://github.com/open-circle/valibot) ⭐ 9,145 | 🐛 215 | 🌐 TypeScript | 📅 2026-12-02 - The modular and type safe schema library for validating structural data.
+* [typebox](https://github.com/sinclairzx81/typebox) ⭐ 7,043 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-16 - JSON Schema Type Builder with Static Type Resolution for TypeScript.
 * [typehero](https://github.com/typehero/typehero) ⭐ 6,640 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-21 - Connect, collaborate, and grow with a community of TypeScript developers.
 * [ts-essentials](https://github.com/ts-essentials/ts-essentials) ⭐ 4,079 | 🐛 18 | 🌐 TypeScript | 📅 2026-06-03 - All essential TypeScript types in one place.
 * [Total TypeScript Book](https://github.com/total-typescript/total-typescript-book) ⭐ 1,802 | 🐛 19 | 🌐 TypeScript | 📅 2026-06-24 - The companion repository for the upcoming Total TypeScript book.
@@ -2382,13 +2319,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Cross-Framework Integration
 
-* [@retejs/angular-plugin](https://github.com/retejs/angular-plugin) ⭐ 67 | 🐛 144 | 🌐 TypeScript | 📅 2026-12-01 - Angular plugin with a classic preset of node, connection, socket, and control components, built on [Rete.js](https://retejs.org/).
-* [gong](https://github.com/fullstack-lang/gong) ⭐ 16 | 🐛 92 | 🌐 Go | 📅 2026-12-01 - Full‑stack framework with Go (Gin, Gorm, pure SQLite) backend and Angular Material frontend.
+* [@retejs/angular-plugin](https://github.com/retejs/angular-plugin) ⭐ 67 | 🐛 150 | 🌐 TypeScript | 📅 2026-12-02 - Angular plugin with a classic preset of node, connection, socket, and control components, built on [Rete.js](https://retejs.org/).
+* [gong](https://github.com/fullstack-lang/gong) ⭐ 16 | 🐛 89 | 🌐 Go | 📅 2026-12-02 - Full‑stack framework with Go (Gin, Gorm, pure SQLite) backend and Angular Material frontend.
 * [@oguimbal/ngx-react](https://github.com/oguimbal/ngx-react) ⭐ 15 | 🐛 1 | 🌐 TypeScript | 📅 2026-03-19 - Enables smooth integration of React and Angular components, or effortless migration between the two.
 * [ngx-reactify](https://github.com/knackstedt/ngx-reactify) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-09 - Library to make running Angular and React applications together easy.
 * [wolf-tui](https://github.com/OneEyed1366/wolf-tui) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-17 - Write CLI apps with your web framework — React, Vue, Angular, Solid, or Svelte.
 * [aktion](https://github.com/asfand-dev/aktion) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-25 - A single web component that turns a compact, streaming-first DSL into a rich, interactive UI inside its shadow DOM.
-* [detector](https://github.com/kitium-ai/detector) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-01 - A zero-dependency, TypeScript-first library for fast, universal detection of platforms, frameworks, browsers, and capabilities.
 * [AnQst](https://github.com/DusteDdk/AnQst) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-01 - Generates Angular services and native Qt widgets from a shared DSL, letting Angular apps compile into QWidget‑based C++ UIs via the AnQst CLI and host libraries.
 * [rozie.js](https://github.com/One-Learning-Community/rozie.js) ⭐ 1 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-12 - A cross-framework compiler that transforms single Vue/Alpine-flavored component files into native Angular code without runtime overhead or wrapper boilerplate.
 * [Stencil](https://stenciljs.com/docs/angular) - Generate Angular component wrappers for your web components.
@@ -2396,17 +2332,17 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### External Integration
 
-* [Postcat](https://github.com/Postcatlab/postcat) ⭐ 5,527 | 🐛 149 | 🌐 JavaScript | 📅 2026-02-27 - A lightweight, extensible API tool based on Angular and Electron.
-* [stream-chat-angular](https://github.com/GetStream/stream-chat-angular) ⭐ 67 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-30 - Angular Chat SDK ➜ Stream Chat. Build a chat app with ease.
-* [Otter](https://github.com/AmadeusITGroup/otter) ⭐ 60 | 🐛 56 | 🌐 TypeScript | 📅 2026-12-01 - Highly modular Angular framework with units for localization, testing, customization, and CMS-driven dynamic configuration.
+* [Postcat](https://github.com/Postcatlab/postcat) ⭐ 5,526 | 🐛 149 | 🌐 JavaScript | 📅 2026-02-27 - A lightweight, extensible API tool based on Angular and Electron.
+* [stream-chat-angular](https://github.com/GetStream/stream-chat-angular) ⭐ 67 | 🐛 63 | 🌐 TypeScript | 📅 2026-12-02 - Angular Chat SDK ➜ Stream Chat. Build a chat app with ease.
+* [Otter](https://github.com/AmadeusITGroup/otter) ⭐ 60 | 🐛 70 | 🌐 TypeScript | 📅 2026-12-02 - Highly modular Angular framework with units for localization, testing, customization, and CMS-driven dynamic configuration.
 * [Bloomreach Angular SDK](https://github.com/bloomreach/spa-sdk/blob/main/packages/ng-sdk/README.md) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02 - Provides simplified headless integration with [Bloomreach Content](https://www.bloomreach.com/en/products/content) for Angular-based applications.
 * [limitless-angular](https://github.com/limitless-angular/limitless-angular) ⭐ 17 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-12 - A collection of powerful Angular libraries designed to enhance the Angular ecosystem and help developers build better applications with a focus on `Sanity.io` integration.
 * [alterior](https://github.com/alterior-mvc/alterior) ⭐ 16 | 🐛 13 | 🌐 TypeScript | 📅 2026-08-01 - Isomorphic TypeScript framework for building modular services with seamless Angular integration.
 * [AngularDart](https://github.com/flutterdocteur/angulardart) ⭐ 8 | 🐛 3 | 🌐 Dart | 📅 2026-08-18 - A web framework that separates cleanly into a template language and a component model, making it easy to build complex, maintainable web applications.
-* [LogBrew](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-angular) ⭐ 7 | 🐛 38 | 🌐 JavaScript | 📅 2026-11-30 - Angular providers and optional ErrorHandler capture that send errors, logs, and traces to LogBrew, which has a free plan.
+* [LogBrew](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-angular) ⭐ 7 | 🐛 43 | 🌐 JavaScript | 📅 2026-12-02 - Angular providers and optional ErrorHandler capture that send errors, logs, and traces to LogBrew, which has a free plan.
 * [ngx-notion-cms](https://github.com/borjamrd/ngx-notion-cms) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-10 - Render your Notion content through your Angular application as a CMS.
 * [foblex2D](https://github.com/siarheihuzarevich/foblex2D) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-06 - Angular library for 2D geometry with utilities for points, lines, vectors, shapes, and transformations, used in `Foblex Flow`.
-* [fusio-sdk-javascript-angular](https://github.com/apioo/fusio-sdk-javascript-angular) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-31 - This SDK enables Angular apps to integrate with [Fusio](https://www.fusio-project.org/), used by projects like the [backend](https://github.com/apioo/fusio-apps-backend) ⭐ 11 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-29 and [developer](https://github.com/apioo/fusio-apps-developer) ⭐ 5 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-04.
+* [fusio-sdk-javascript-angular](https://github.com/apioo/fusio-sdk-javascript-angular) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-31 - This SDK enables Angular apps to integrate with [Fusio](https://www.fusio-project.org/), used by projects like the [backend](https://github.com/apioo/fusio-apps-backend) ⭐ 11 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-02 and [developer](https://github.com/apioo/fusio-apps-developer) ⭐ 5 | 🐛 12 | 🌐 TypeScript | 📅 2026-10-04.
 * [23blocks SDK](https://github.com/23blocks-OS/frontend-sdk) ⭐ 4 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-06 - Build full-stack apps 10x faster with modular backend blocks.
 * [angular-twitter-timeline](https://github.com/mustafaer/angular-twitter-timeline) ⭐ 3 | 🐛 10 | 🌐 TypeScript | 📅 2026-06-26 - Angular Public Twitter Timeline Widget.
 * [ng-xtend](https://github.com/dont-code/ng-xtend) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Empower your Angular applications with a flexible, scalable plugin ecosystem.
@@ -2428,49 +2364,48 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Wrappers
 
-* [angular-three](https://github.com/angular-threejs/angular-three) ⭐ 303 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-27 - Angular Renderer for [THREE.js](https://github.com/mrdoob/three.js) ⭐ 119,935 | 🐛 406 | 🌐 JavaScript | 📅 2026-12-01.
+* [angular-three](https://github.com/angular-threejs/angular-three) ⭐ 303 | 🐛 9 | 🌐 TypeScript | 📅 2026-09-27 - Angular Renderer for [THREE.js](https://github.com/mrdoob/three.js) ⭐ 120,061 | 🐛 409 | 🌐 JavaScript | 📅 2026-12-02.
 * [ngx-socket-io](https://github.com/rodgc/ngx-socket-io) ⭐ 273 | 🐛 10 | 🌐 TypeScript | 📅 2026-10-29 - [Socket.IO](https://socket.io/) module for Angular.
 * [angular-email-editor](https://github.com/unlayer/angular-email-editor) ⭐ 230 | 🐛 92 | 🌐 TypeScript | 📅 2026-03-27 - Drag-n-drop email editor by [Unlayer](https://unlayer.com/embed) as an Angular wrapper component.
-* [ckeditor5-angular](https://github.com/ckeditor/ckeditor5-angular) ⭐ 215 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-24 - An official CKEditor 5 rich text editor component for Angular 2+.
+* [ckeditor5-angular](https://github.com/ckeditor/ckeditor5-angular) ⭐ 215 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02 - An official CKEditor 5 rich text editor component for Angular 2+.
 * [ngx-three](https://github.com/demike/ngx-three) ⭐ 83 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-09 - Use [Three.js](https://threejs.org) with your Angular project in a declarative way.
-* [ngx-vis](https://github.com/visjs/ngx-vis) ⭐ 72 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - Angular wrapper for [vis.js](https://visjs.org/).
+* [ngx-vis](https://github.com/visjs/ngx-vis) ⭐ 72 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-02 - Angular wrapper for [vis.js](https://visjs.org/).
 * [gojs-angular](https://github.com/NorthwoodsSoftware/gojs-angular) ⭐ 68 | 🐛 12 | 🌐 TypeScript | 📅 2026-04-02 - A set of Angular components to manage [GoJS](https://gojs.net/latest/index.html) Diagrams, Palettes, and Overviews.
-* [ngx-xyflow](https://github.com/knackstedt/ngx-xyflow) ⭐ 61 | 🐛 3 | 🌐 TypeScript | 📅 2026-07-01 - Angular wrapper of [xyflow](https://github.com/xyflow/xyflow) ⭐ 39,214 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-23.
-* [ngx-barcode6](https://github.com/efgiese/ngx-barcode6) ⭐ 35 | 🐛 5 | 🌐 TypeScript | 📅 2026-02-20 - An Angular component for Angular 9+ for creating 1-D barcodes based on [JsBarcode](https://github.com/lindell/JsBarcode) ⭐ 5,903 | 🐛 135 | 🌐 JavaScript | 📅 2026-06-23.
-* [ngx-filesize](https://github.com/amitdahan/ngx-filesize) ⭐ 34 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-30 - Angular wrapper for [filesize.js](https://filesizejs.com/).
+* [ngx-xyflow](https://github.com/knackstedt/ngx-xyflow) ⭐ 61 | 🐛 3 | 🌐 TypeScript | 📅 2026-07-01 - Angular wrapper of [xyflow](https://github.com/xyflow/xyflow) ⭐ 39,240 | 🐛 130 | 🌐 TypeScript | 📅 2026-12-02.
+* [ngx-barcode6](https://github.com/efgiese/ngx-barcode6) ⭐ 35 | 🐛 5 | 🌐 TypeScript | 📅 2026-02-20 - An Angular component for Angular 9+ for creating 1-D barcodes based on [JsBarcode](https://github.com/lindell/JsBarcode) ⭐ 5,903 | 🐛 134 | 🌐 JavaScript | 📅 2026-06-23.
+* [ngx-filesize](https://github.com/amitdahan/ngx-filesize) ⭐ 34 | 🐛 25 | 🌐 TypeScript | 📅 2026-12-02 - Angular wrapper for [filesize.js](https://filesizejs.com/).
 * [chat-widget-adapters](https://github.com/livechat/chat-widget-adapters) ⭐ 32 | 🐛 14 | 🌐 TypeScript | 📅 2026-10-22 - Angular wrapper for the [LiveChat](https://developers.livechat.com/) Chat Widget (JavaScript API).
 * [ngx-highlight-js](https://github.com/cipchk/ngx-highlight-js) ⭐ 28 | 🐛 6 | 🌐 TypeScript | 📅 2026-08-15 - Angular wrapper around [highlight.js](https://highlightjs.org/) for syntax highlighting.
 * [ngx-fabric-wrapper](https://github.com/zefoy/ngx-fabric-wrapper) ⭐ 27 | 🐛 10 | 🌐 TypeScript | 📅 2026-02-20 - Angular wrapper library for [Fabric](http://fabricjs.com/).
-* [ngx-tagify](https://github.com/Brakebein/ngx-tagify) ⭐ 26 | 🐛 3 | 🌐 TypeScript | 📅 2025-12-13 - Angular library that wraps [Tagify](https://github.com/yaireo/tagify/) ⭐ 3,889 | 🐛 75 | 🌐 HTML | 📅 2026-11-30.
+* [ngx-tagify](https://github.com/Brakebein/ngx-tagify) ⭐ 26 | 🐛 3 | 🌐 TypeScript | 📅 2025-12-13 - Angular library that wraps [Tagify](https://github.com/yaireo/tagify/) ⭐ 3,890 | 🐛 76 | 🌐 HTML | 📅 2026-12-01.
 * [ngx-grapesjs](https://github.com/Developer-Plexscape/ngx-grapesjs) ⭐ 25 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-15 - Angular wrapper library for [GrapesJS](https://grapesjs.com).
-* [ngx-pendo](https://github.com/yociduo/ngx-pendo) ⭐ 15 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - A simple wrapper to load Pendo in Angular.
-* [ngx-chessground](https://github.com/topce/ngx-chessground) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Angular wrapper for [Chessground](https://github.com/lichess-org/chessground) ⭐ 1,394 | 🐛 29 | 🌐 TypeScript | 📅 2026-10-20.
-* [ng-number-flow](https://github.com/phalla-doll/ng-number-flow) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-16 - Angular wrapper around [number-flow](https://github.com/barvian/number-flow) ⭐ 7,854 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-20 — an accessible, animated number component.
-* [seatsio-angular](https://github.com/seatsio/seatsio-angular) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-18 - Angular wrapper for rendering [Seats.io](https://www.seats.io/) seating charts.
+* [ngx-pendo](https://github.com/yociduo/ngx-pendo) ⭐ 15 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - A simple wrapper to load Pendo in Angular.
+* [ngx-chessground](https://github.com/topce/ngx-chessground) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Angular wrapper for [Chessground](https://github.com/lichess-org/chessground) ⭐ 1,395 | 🐛 29 | 🌐 TypeScript | 📅 2026-10-20.
+* [ng-number-flow](https://github.com/phalla-doll/ng-number-flow) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-16 - Angular wrapper around [number-flow](https://github.com/barvian/number-flow) ⭐ 7,856 | 🐛 18 | 🌐 TypeScript | 📅 2026-09-20 — an accessible, animated number component.
+* [seatsio-angular](https://github.com/seatsio/seatsio-angular) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Angular wrapper for rendering [Seats.io](https://www.seats.io/) seating charts.
 * [rive-angular](https://github.com/Grandgular/rive) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-27 - Modern Angular wrapper for [Rive](https://rive.app/) animations with reactive state management, built with Angular signals and zoneless architecture.
-* [lyne-angular](https://github.com/sbb-design-systems/lyne-angular) ⭐ 7 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - Angular wrapper for the [Lyne Web Components](https://github.com/sbb-design-systems/lyne-components) ⭐ 71 | 🐛 61 | 🌐 TypeScript | 📅 2026-12-01.
+* [lyne-angular](https://github.com/sbb-design-systems/lyne-angular) ⭐ 7 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Angular wrapper for the [Lyne Web Components](https://github.com/sbb-design-systems/lyne-components) ⭐ 71 | 🐛 65 | 🌐 TypeScript | 📅 2026-12-02.
 * [ngfire](https://github.com/qarapace/ngfire) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-06 - A minimal Angular wrapper around the Firebase JS SDK.
 * [ngx-open-web-ui-chat](https://github.com/micode-ai/ngx-open-web-ui-chat) ⭐ 7 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-17 - Angular component library for embedding [Open WebUI](https://openwebui.com/) chat with Socket.IO streaming, conversation history and markdown support.
 * [ng-elementum](https://github.com/MillerSvt/ng-elementum) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-24 - A modern fork of `@angular/elements` that enhances the integration of Angular components with the Web Components standard.
 * [simplyfire](https://github.com/coturiv/simplyfire) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-26 - A lightweight Firestore API for Firebase cloud functions & Angular.
-* [zag-angular](https://github.com/makuko/zag-angular) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-26 - Angular wrapper for [zag](https://github.com/chakra-ui/zag) ⭐ 5,295 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-01.
+* [zag-angular](https://github.com/makuko/zag-angular) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-26 - Angular wrapper for [zag](https://github.com/chakra-ui/zag) ⭐ 5,296 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-02.
 * [d3-cloud-angular](https://github.com/maitrungduc1410/d3-cloud-angular) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-10 - D3 Cloud component for Angular built upon [d3-cloud](https://github.com/jasondavies/d3-cloud) ⭐ 3,951 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27.
 * [@foisit/angular-wrapper](https://github.com/boluwatifee4/foisit/tree/main/libs/angular-wrapper) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-12 - The AI-Powered Conversational Assistant for Angular Applications.
-* [ngx-sentry](https://github.com/DSI-HUG/ngx-sentry) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-24 - Angular wrapper for [Sentry JavaScript SDK](https://github.com/getsentry/sentry-javascript) ⭐ 8,790 | 🐛 398 | 🌐 TypeScript | 📅 2026-12-01.
-* [ngx-webdatarocks](https://github.com/WebDataRocks/ngx-webdatarocks) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-13 - Angular wrapper for [WebDataRocks](https://www.webdatarocks.com/). Follow this [example](https://github.com/WebDataRocks/pivot-angular) ⭐ 33 | 🐛 2 | 🌐 CSS | 📅 2025-09-12 to integrate the WebDataRocks web reporting tool.
+* [ngx-sentry](https://github.com/DSI-HUG/ngx-sentry) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-24 - Angular wrapper for [Sentry JavaScript SDK](https://github.com/getsentry/sentry-javascript) ⭐ 8,792 | 🐛 394 | 🌐 TypeScript | 📅 2026-12-02.
+* [ngx-webdatarocks](https://github.com/WebDataRocks/ngx-webdatarocks) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-13 - Angular wrapper for [WebDataRocks](https://www.webdatarocks.com/).
 * [ngx-three-globe](https://github.com/omnedia/ngx-three-globe) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-17 - An Angular library that provides an interactive, 3D globe visualization built using `Three.js`.
-* [ngx-viz](https://github.com/vedph/ngx-viz) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-24 - Simple Angular [viz.js](https://viz-js.com/) wrapper to render [DOT graphs](https://graphviz.org/doc/info/lang.html).
 * [atlas-editor](https://github.com/sumanthnagireddi/atlas-editor) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-08 - Angular wrappers that dynamically load the React‑based Atlaskit editor and side‑navigation web components.
 * [flowchart-sequence-designer-angular](https://github.com/ag-gr-hub/flowchart-sequence-designer-angular) ⭐ 1 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-23 - Angular wrapper for [flowchart-sequence-designer](https://github.com/ag-gr-hub/flowchart-sequence-designer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-29.
 * [ngx-apexsankey](https://github.com/apexcharts/ngx-apexsankey) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Angular wrapper for [ApexSankey](https://github.com/apexcharts/apexsankey) ⭐ 1 | 🐛 1 | 📅 2026-11-30 - A JavaScript library to create Sankey diagrams.
 * [ngx-apextree](https://github.com/apexcharts/ngx-apextree) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Angular wrapper for [ApexTree](https://github.com/apexcharts/apextree) ⭐ 18 | 🐛 1 | 📅 2026-11-27 - a JavaScript library for creating organizational and hierarchical charts.
 * [ngx-boomerangjs](https://github.com/mcvendrell/ngx-boomerangjs) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-01 - An Angular 21+ wrapper for [boomerangjs](https://github.com/akamai/boomerang) ⭐ 1,927 | 🐛 15 | 🌐 JavaScript | 📅 2026-07-10 that provides automatic script loading and Real User Monitoring (RUM) support via Angular's dependency injection system.
 * [ngx-d3](https://github.com/simonegosetto/ngx-d3) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-24 - A [D3](https://d3js.org/) wrapper service for Angular applications inspired by [d3-ng2-service](https://github.com/tomwanzek/d3-ng2-service) ⭐ 204 | 🐛 15 | 🌐 TypeScript | 📅 2020-03-26.
-* [ngx-kel-agent](https://github.com/k0swe/ngx-kel-agent) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Client library for Angular applications to integrate with [kel-agent](https://github.com/k0swe/kel-agent) ⭐ 12 | 🐛 7 | 🌐 Go | 📅 2026-10-18.
+* [ngx-kel-agent](https://github.com/k0swe/ngx-kel-agent) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Client library for Angular applications to integrate with [kel-agent](https://github.com/k0swe/kel-agent) ⭐ 12 | 🐛 7 | 🌐 Go | 📅 2026-10-18.
 * [ngx-pixel-code](https://github.com/Dev-AlienX/ngx-pixel-code/tree/main/ngx-pixel-code) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-15 - Standalone Angular `highlight.js` wrapper featuring dynamic theme loading and custom styles.
 * [ngx-simple-text-diff](https://github.com/jjtortosa/ngx-simple-text-diff) ⭐ 1 | 🐛 7 | 🌐 TypeScript | 📅 2026-01-28 - Angular library for displaying text differences using the [diff](https://www.npmjs.com/package/diff) library.
 * [ngx-apexgantt](https://github.com/apexcharts/ngx-apexgantt) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27 - Angular wrapper for [ApexGantt](https://github.com/apexcharts/apexgantt) ⭐ 2 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-29, a JavaScript library to create Gantt diagrams built on SVG.
-* [ngx-linkifyjs](https://github.com/code-name-jack/ngx-linkifyjs) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-27 - Angular [Linkify](https://github.com/nfrasser/linkifyjs) ⭐ 2,049 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-05 wrapper to auto-detect URLs, emails, hashtags, and mentions and convert them into HTML links.
+* [ngx-linkifyjs](https://github.com/code-name-jack/ngx-linkifyjs) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-27 - Angular [Linkify](https://github.com/nfrasser/linkifyjs) ⭐ 2,050 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-05 wrapper to auto-detect URLs, emails, hashtags, and mentions and convert them into HTML links.
 * [@interopio/ng](https://www.npmjs.com/package/@interopio/ng) - [IO Connect](https://interop.io/) Angular wrapper to simplify initializing and using IO Connect libraries in projects.
 
 ## Angular-Inspired Solutions
@@ -2494,7 +2429,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [UnReact.js](https://github.com/arnvjshi/unreactpjs) ⭐ 3 | 🐛 2 | 🌐 JavaScript | 📅 2026-01-29 - A modern framework combining the best of Angular and React for enhanced component communication.
 * [x-injection-reactjs](https://github.com/AdiMarianMutu/x-injection-reactjs) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-18 - Powerful IoC library built on-top of InversifyJS inspired by Angular's DI for ReactJS.
 * [angular-style-injector](https://github.com/emmat-york/angular-style-injector) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-22 - A lightweight dependency injection container inspired by Angular's Injector.
-* [di](https://github.com/kaokei/di) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-11 - A lightweight dependency injection library, similar to [InversifyJS](https://github.com/inversify/InversifyJS) ⭐ 12,041 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-19 and [typedi](https://github.com/typestack/typedi) ⭐ 4,239 | 🐛 59 | 🌐 TypeScript | 📅 2025-10-29.
+* [di](https://github.com/kaokei/di) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-11 - A lightweight dependency injection library, similar to [InversifyJS](https://github.com/inversify/InversifyJS) ⭐ 12,042 | 🐛 2 | 🌐 TypeScript | 📅 2025-11-19 and [typedi](https://github.com/typestack/typedi) ⭐ 4,239 | 🐛 59 | 🌐 TypeScript | 📅 2025-10-29.
 * [GTPL](https://github.com/garag-lib/GTPL) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - TypeScript library for reactive templates using Direct DOM and Proxy, inspired by Vue, Angular AOT, and JSX, in a compact 9KB package.
 * [rgenex](https://github.com/asengar14/rgenex) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-04-27 - An Angular‑CLI–style generator for React that instantly scaffolds components, hooks, and pages.
 * [Socketeer](https://github.com/lookMyCode/Socketeer) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-24 - Structured, decorator-free WebSocket framework featuring native typing and an architecture inspired by NestJS and Angular patterns (controllers, pipes, guards).
@@ -2507,9 +2442,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ## External Lists
 
-* [awesome-utils-dev](https://github.com/pegaltier/awesome-utils-dev/blob/master/utils-coding/utils-angular-list.md) ⭐ 312 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-27 - Exhaustive Angular resources—your fallback if you still need more.
+* [awesome-utils-dev](https://github.com/pegaltier/awesome-utils-dev/blob/master/utils-coding/utils-angular-list.md) ⭐ 313 | 🐛 51 | 🌐 JavaScript | 📅 2026-11-27 - Exhaustive Angular resources—your fallback if you still need more.
 * [awesome-angular](https://github.com/DaanDeSmedt/awesome-angular) ⭐ 103 | 🐛 0 | 📅 2026-10-14
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
